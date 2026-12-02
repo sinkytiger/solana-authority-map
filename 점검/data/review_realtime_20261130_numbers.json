@@ -1,0 +1,533 @@
+{
+ "checked_at": "2026-12-01T07:55:55",
+ "n": 47,
+ "mismatch": 0,
+ "rows": [
+  {
+   "where": "README·발표 prewarn·대시보드",
+   "claim": "실행된 제안 112건 모두 읽음",
+   "expected": [
+    112,
+    112,
+    0
+   ],
+   "actual": [
+    112,
+    112,
+    0
+   ],
+   "ok": true,
+   "note": ""
+  },
+  {
+   "where": "README·발표 prewarn·대시보드",
+   "claim": "5분 안 실행 14건",
+   "expected": 14,
+   "actual": 14,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "where": "README·대시보드",
+   "claim": "1분 안 10건",
+   "expected": 10,
+   "actual": 10,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "where": "README·발표 prewarn·대시보드",
+   "claim": "가장 짧은 간격 12초",
+   "expected": 12,
+   "actual": 12,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "where": "README",
+   "claim": "가장 짧은 것은 PEAQ 업그레이드 권한 1/1 Squads(G97eJF)",
+   "expected": "G97eJF",
+   "actual": "G97eJF",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "where": "README·발표 prewarn·대시보드",
+   "claim": "한 거래로 만들기~실행 0건",
+   "expected": 0,
+   "actual": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "where": "README",
+   "claim": "139건 다시 해독, 못 읽음 0",
+   "expected": [
+    139,
+    0
+   ],
+   "actual": [
+    139,
+    0
+   ],
+   "ok": true,
+   "note": ""
+  },
+  {
+   "where": "README",
+   "claim": "등급 바뀜 29건",
+   "expected": 29,
+   "actual": 29,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "where": "README",
+   "claim": "실행된 것 정보→높음 12·정보→중간 16, 진행 중 정보→중간 1",
+   "expected": [
+    12,
+    16,
+    1
+   ],
+   "actual": [
+    12,
+    16,
+    1
+   ],
+   "ok": true,
+   "note": ""
+  },
+  {
+   "where": "발표 dvn",
+   "claim": "높음 12건 모두 받기 검증자·받기 라이브러리 변경 포함",
+   "expected": 12,
+   "actual": 12,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "where": "README·발표 메모·대시보드",
+   "claim": "진행 중 높음·중간 18건(높음 15·중간 3)",
+   "expected": [
+    18,
+    15,
+    3
+   ],
+   "actual": [
+    18,
+    15,
+    3
+   ],
+   "ok": true,
+   "note": "감시 상태 2026-12-01T07:55"
+  },
+  {
+   "where": "README·발표 how·dvn",
+   "claim": "검증 경로 계정 285개",
+   "expected": 285,
+   "actual": 285,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "where": "README",
+   "claim": "검증 경로 계정 모두 있음·해독 실패 0",
+   "expected": [
+    285,
+    0
+   ],
+   "actual": [
+    285,
+    0
+   ],
+   "ok": true,
+   "note": ""
+  },
+  {
+   "where": "README·발표 dvn·대시보드",
+   "claim": "LayerZero 받기 경로 93개",
+   "expected": 93,
+   "actual": 93,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "where": "README·발표 dvn·대시보드",
+   "claim": "모두 ULN302",
+   "expected": 93,
+   "actual": 93,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "where": "README·발표 dvn·대시보드",
+   "claim": "필요 검증자 2곳 45·3곳 40·4곳 8",
+   "expected": {
+    "2": 45,
+    "3": 40,
+    "4": 8
+   },
+   "actual": {
+    "2": 45,
+    "3": 40,
+    "4": 8
+   },
+   "ok": true,
+   "note": ""
+  },
+  {
+   "where": "README·발표 dvn·대시보드",
+   "claim": "검증자 1곳뿐인 경로 0",
+   "expected": 0,
+   "actual": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "where": "README·발표 dvn·대시보드",
+   "claim": "위임자가 개인 키 하나인 토큰 8개",
+   "expected": [
+    "BMT",
+    "CAKE",
+    "CARV",
+    "PAXG",
+    "PYBOBO",
+    "PYUSD",
+    "USDG",
+    "WOO"
+   ],
+   "actual": [
+    "BMT",
+    "CAKE",
+    "CARV",
+    "PAXG",
+    "PYBOBO",
+    "PYUSD",
+    "USDG",
+    "WOO"
+   ],
+   "ok": true,
+   "note": ""
+  },
+  {
+   "where": "README·발표 dvn",
+   "claim": "그중 CAKE·CARV·PYBOBO는 OFT 관리자가 키가 아님",
+   "expected": [
+    "CAKE",
+    "CARV",
+    "PYBOBO"
+   ],
+   "actual": [
+    "CAKE",
+    "CARV",
+    "PYBOBO"
+   ],
+   "ok": true,
+   "note": ""
+  },
+  {
+   "where": "README·대시보드",
+   "claim": "NTT 중계기 상대 주소 11개",
+   "expected": 11,
+   "actual": 11,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "where": "README·발표 prewarn·대시보드",
+   "claim": "devnet 제안 2초",
+   "expected": 2,
+   "actual": 2,
+   "ok": true,
+   "note": "16:21:47 → 16:21:49"
+  },
+  {
+   "where": "README·발표 prewarn·대시보드",
+   "claim": "devnet 승인 1명 3초",
+   "expected": 3,
+   "actual": 3,
+   "ok": true,
+   "note": "16:22:11 → 16:22:14"
+  },
+  {
+   "where": "README·발표 prewarn·대시보드",
+   "claim": "devnet 승인 완료 3초",
+   "expected": 3,
+   "actual": 3,
+   "ok": true,
+   "note": "16:22:17 → 16:22:20"
+  },
+  {
+   "where": "README·발표 prewarn·대시보드",
+   "claim": "devnet 실행 뒤 권한 변화 4초",
+   "expected": 4,
+   "actual": 4,
+   "ok": true,
+   "note": "16:22:34 → 16:22:38"
+  },
+  {
+   "where": "README·발표 prewarn·대시보드",
+   "claim": "devnet 한 거래 2초",
+   "expected": 2,
+   "actual": 2,
+   "ok": true,
+   "note": "16:28:56 → 16:28:58"
+  },
+  {
+   "where": "README·발표 prewarn·대시보드",
+   "claim": "devnet 한 거래 권한 변화 5초",
+   "expected": 5,
+   "actual": 5,
+   "ok": true,
+   "note": "16:28:56 → 16:29:01"
+  },
+  {
+   "where": "발표 prewarn",
+   "claim": "한 거래 사건 문구",
+   "expected": true,
+   "actual": true,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "where": "README",
+   "claim": "실시간 구독 25개 연결(메인넷 감시 로그)",
+   "expected": true,
+   "actual": true,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "where": "발표 verify",
+   "claim": "감시 규칙 시험 98개 통과(실패 0)",
+   "expected": [
+    98,
+    false
+   ],
+   "actual": [
+    98,
+    false
+   ],
+   "ok": true,
+   "note": ""
+  },
+  {
+   "where": "README·발표 numbers·dvn",
+   "claim": "최소 서명 1명 토큰 13개(99개 중)",
+   "expected": 13,
+   "actual": 13,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "where": "README",
+   "claim": "넣기 전 11개",
+   "expected": 11,
+   "actual": 11,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "where": "README·발표 dvn·개선",
+   "claim": "CAKE·PYBOBO 최소 서명 3→1, 위임자 경로",
+   "expected": [
+    [
+     3,
+     1,
+     "위임자"
+    ],
+    [
+     3,
+     1,
+     "위임자"
+    ]
+   ],
+   "actual": [
+    [
+     3,
+     1,
+     "위임자"
+    ],
+    [
+     3,
+     1,
+     "위임자"
+    ]
+   ],
+   "ok": true,
+   "note": ""
+  },
+  {
+   "where": "README",
+   "claim": "살아 있는 권한 67, 미확인 26 그대로",
+   "expected": [
+    67,
+    26
+   ],
+   "actual": [
+    67,
+    26
+   ],
+   "ok": true,
+   "note": ""
+  },
+  {
+   "where": "대시보드·README",
+   "claim": "OFT 설정 22개, 모양 미확인 ORDER·USDS",
+   "expected": [
+    22,
+    [
+     "ORDER",
+     "USDS"
+    ]
+   ],
+   "actual": [
+    22,
+    [
+     "ORDER",
+     "USDS"
+    ]
+   ],
+   "ok": true,
+   "note": ""
+  },
+  {
+   "where": "발표 numbers",
+   "claim": "45개 숫자 상자 그대로(12·2·1·1)",
+   "expected": true,
+   "actual": true,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "where": "README·대시보드·요약",
+   "claim": "devnet 내장 멀티시그 1/5로 권한 이전 3초",
+   "expected": 3,
+   "actual": 3,
+   "ok": true,
+   "note": "18:40:53 → 18:40:56"
+  },
+  {
+   "where": "README·대시보드·요약",
+   "claim": "devnet 50% 발행 13초",
+   "expected": 13,
+   "actual": 13,
+   "ok": true,
+   "note": "18:41:02 → 18:41:15"
+  },
+  {
+   "where": "README·대시보드·요약",
+   "claim": "devnet 되돌리기 11초",
+   "expected": 11,
+   "actual": 11,
+   "ok": true,
+   "note": "18:41:24 → 18:41:35"
+  },
+  {
+   "where": "README·영상·발표",
+   "claim": "메인넷 실시간 구독 176/176(세 연결)",
+   "expected": true,
+   "actual": true,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "where": "발표 dvn",
+   "claim": "받기 검증자·라이브러리 변경 든 실행 제안 15건(감시 OFT 것 12건)",
+   "expected": [
+    15,
+    12
+   ],
+   "actual": [
+    15,
+    12
+   ],
+   "ok": true,
+   "note": ""
+  },
+  {
+   "where": "README·발표·대시보드·자막",
+   "claim": "확정부터 검토 자료 완료까지 약 9~21초",
+   "expected": [
+    9,
+    21
+   ],
+   "actual": [
+    9,
+    21
+   ],
+   "ok": true,
+   "note": "{'제안': 9, '승인 완료': 9, '실행': 13, '한 거래': 21, '권한 이전': 10, '50% 발행': 21}"
+  },
+  {
+   "where": "자막 v5",
+   "claim": "실행 뒤 검토 자료 13초(50% 발행 13초는 위 devnet 점검)",
+   "expected": 13,
+   "actual": 13,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "where": "README",
+   "claim": "11-30 끊김 17:53·18:21·19:11·19:24",
+   "expected": [
+    "17:53",
+    "18:21",
+    "19:11",
+    "19:24"
+   ],
+   "actual": [
+    "17:53",
+    "18:21",
+    "19:11",
+    "19:24"
+   ],
+   "ok": true,
+   "note": ""
+  },
+  {
+   "where": "README",
+   "claim": "19:11 세 번째 연결 HTTP 429로 약 34초",
+   "expected": 34,
+   "actual": 34,
+   "ok": true,
+   "note": "19:11:12 → 19:11:46"
+  },
+  {
+   "where": "대시보드",
+   "claim": "META 1/1이지만 혼자 다 하는 구성원 없음, PEAQ는 있음",
+   "expected": [
+    false,
+    true
+   ],
+   "actual": [
+    false,
+    true
+   ],
+   "ok": true,
+   "note": ""
+  },
+  {
+   "where": "사건 자료",
+   "claim": "「이번 사건 거래」 중 직전 비교 전 거래 0건(38개 고친 뒤)",
+   "expected": 0,
+   "actual": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "where": "발표 verify·README",
+   "claim": "11/27~30 사건 42건 재조회",
+   "expected": 42,
+   "actual": 42,
+   "ok": true,
+   "note": ""
+  }
+ ],
+ "recheck_verdicts": {
+  "발행 합 ≥ 증가(차이는 소각일 수 있음, 소각 미대조)": 9,
+  "미대조(거래 많음)": 12,
+  "일치": 19,
+  "일치(발행 쪽)": 2
+ }
+}

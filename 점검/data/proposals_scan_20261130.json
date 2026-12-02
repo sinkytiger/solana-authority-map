@@ -1,0 +1,2004 @@
+{
+ "checked_at": "2026-11-30T10:56:14+09:00",
+ "window": 10,
+ "multisigs": 25,
+ "tx_index": {
+  "2BKH1GkYDFpW573cqzdUe2YZbGpFEPVXmPsT1FYQPMcj": {
+   "tx_index": 11,
+   "stale": 7
+  },
+  "5Hxbuf296gP8P51Yx2cbji6TYpDrCU9z7Whsd38F1WvT": {
+   "tx_index": 18,
+   "stale": 17
+  },
+  "73qS84UTSpVjua5wuBME8PsSZUH4tV1C8641dWY1Vuoi": {
+   "tx_index": 154,
+   "stale": 154
+  },
+  "7AyrFeSL72DCB98knQh33hHre1sUmBAQodwmHfX5qP7D": {
+   "tx_index": 123,
+   "stale": 109
+  },
+  "7MTrMJbvLpv1682WxQfJpLAvUMM94WTgdQLsJ37rBYJ8": {
+   "tx_index": 7,
+   "stale": 6
+  },
+  "7dmYoorhTDsz85mEbYpg7vzGXf48kcCe7bT15RP437bi": {
+   "tx_index": 36,
+   "stale": 9
+  },
+  "8yzfALr4rnNxVtmy26Up538EQEon7s9qTbareCUv465k": {
+   "tx_index": 7,
+   "stale": 4
+  },
+  "A86dDwR2PX2peGddJg7BajRBfriRWm3iqJgpm7sn9UGV": {
+   "tx_index": 210,
+   "stale": 208
+  },
+  "AxhjTdxccnc8Za6tvwTZN3Eznk2rbKiVNrhPghzNydn6": {
+   "tx_index": 9,
+   "stale": 9
+  },
+  "BGia6cEAXaSyT7yQvRWPTc1LmEF9bC7hh2Efo4JC1KN4": {
+   "tx_index": 315,
+   "stale": 285
+  },
+  "BQsDWkL417U4tVE2sDnPks469pKdm6YzFgKH77doiEjF": {
+   "tx_index": 103,
+   "stale": 99
+  },
+  "Bins1KqA8Eq5mJGz85FHm9phe3YhPVvsS2nVwpe8EsaN": {
+   "tx_index": 279,
+   "stale": 212
+  },
+  "Bwp3EMRE3KfmDnhFEwtZ8hty1EhneKLnMczZAu1MQzry": {
+   "tx_index": 53,
+   "stale": 23
+  },
+  "BxYpchCWkKmpXhQYgdxLqSdcBBjEWY2ZCX35xJNnvxeA": {
+   "tx_index": 26,
+   "stale": 24
+  },
+  "C9sTdCdun5UHmK3PG9u8A3Jf2i8KnPYCbgirnBvrGEzP": {
+   "tx_index": 245,
+   "stale": 86
+  },
+  "D9hCYgC6pvjnMiyvWh1dYDShVyRarvzE9wJ6h48dEYbC": {
+   "tx_index": 251,
+   "stale": 184
+  },
+  "EyP54gErz7Z5t1ifLnr8DnKhxuK8zReKoS1bDVJPBe4W": {
+   "tx_index": 6,
+   "stale": 2
+  },
+  "F7itfPsEQcprTYTbz41QGNW4BXMVGhhYBymgxUjXjRSL": {
+   "tx_index": 23,
+   "stale": 18
+  },
+  "FXyzyVsmPRuZjbe97tsCpDqPAPPhBny4dr2hemo8XmL1": {
+   "tx_index": 190,
+   "stale": 160
+  },
+  "FzUCNVYb78WqNZwdhrLtbauJS3EeDkXkLEnVbEswN69U": {
+   "tx_index": 0,
+   "stale": 0
+  },
+  "G97eJFX7rsdYRUQDWyV75Y9paLKwGKeAReBncRSTqBSs": {
+   "tx_index": 41,
+   "stale": 0
+  },
+  "GPuMML3FeJXTr948CvTwSYANHm74RSW5iUibw5T6vSfa": {
+   "tx_index": 68,
+   "stale": 58
+  },
+  "H3vvWhKW6xPn9JVg8HMGPduSwciWRRadFTFjkUFAibud": {
+   "tx_index": 11,
+   "stale": 4
+  },
+  "HB3boZwyCUmjCo2uPWfVS2WKYmdgGv2XVpRgUaX5CkxC": {
+   "tx_index": 5,
+   "stale": 0
+  },
+  "HrBPcYsPnqtcZnY5NS12gQUAZD7JwLA3j3b9azwRWNnU": {
+   "tx_index": 9,
+   "stale": 0
+  }
+ },
+ "counts": {
+  "상태": {
+   "Executed": 112,
+   "Active": 24,
+   "Approved": 2,
+   "제안 없음": 1
+  },
+  "종류": {
+   "vault": 119,
+   "config": 12,
+   "batch": 8
+  },
+  "등급": {
+   "높음": 35,
+   "정보": 86,
+   "중간": 18
+  }
+ },
+ "result": {
+  "2BKH1GkYDFpW573cqzdUe2YZbGpFEPVXmPsT1FYQPMcj": {
+   "tx_index": 11,
+   "stale": 7,
+   "items": {
+    "8": {
+     "status": "Executed",
+     "status_ts": 1777358479,
+     "approved": 2,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "높음",
+     "lines": [
+      "프로그램 8hQ8…xiMv(CPOOL): 상대 체인 설정 변경(set_peer_config)"
+     ],
+     "proposal": "523fnxpF59UwaqvXV3Za8gLgJB9kxH2ffZApTJLXbpvn"
+    },
+    "9": {
+     "status": "Executed",
+     "status_ts": 1778079322,
+     "approved": 2,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "높음",
+     "lines": [
+      "프로그램 8hQ8…xiMv(CPOOL): 상대 체인 설정 변경(set_peer_config)"
+     ],
+     "proposal": "7cmzMH84BNkzRWDttt1WNWac5dAikmEAh6qkv7tU8Ykn"
+    },
+    "10": {
+     "status": "Active",
+     "status_ts": 1790260257,
+     "approved": 1,
+     "rejected": 1,
+     "kind": "vault",
+     "level": "높음",
+     "lines": [
+      "프로그램 8hQ8…xiMv(CPOOL): 상대 체인 설정 변경(set_peer_config)"
+     ],
+     "proposal": "73wuCFCb4rBvQeTZ2Meiw3pb87195VgphYvjz19X2gAz"
+    },
+    "11": {
+     "status": "Executed",
+     "status_ts": 1790303363,
+     "approved": 2,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "높음",
+     "lines": [
+      "프로그램 8hQ8…xiMv(CPOOL): 상대 체인 설정 변경(set_peer_config)"
+     ],
+     "proposal": "2vhU8TBYXMb8oVanmGF2gbhqevHqejTqyggK2f4aKVBu"
+    }
+   }
+  },
+  "5Hxbuf296gP8P51Yx2cbji6TYpDrCU9z7Whsd38F1WvT": {
+   "tx_index": 18,
+   "stale": 17,
+   "items": {
+    "18": {
+     "status": "Executed",
+     "status_ts": 1794217807,
+     "approved": 3,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "높음",
+     "lines": [
+      "프로그램 ntt1…Qs1H(BIO): 소유권 받기(claim_ownership)"
+     ],
+     "proposal": "EcsFQhWCAtszaHoXKaVBugJUfK71czCNW3Ssn2xSdcUL"
+    }
+   }
+  },
+  "73qS84UTSpVjua5wuBME8PsSZUH4tV1C8641dWY1Vuoi": {
+   "tx_index": 154,
+   "stale": 154,
+   "items": {}
+  },
+  "7AyrFeSL72DCB98knQh33hHre1sUmBAQodwmHfX5qP7D": {
+   "tx_index": 123,
+   "stale": 109,
+   "items": {
+    "114": {
+     "status": "Executed",
+     "status_ts": 1785929622,
+     "approved": 4,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "정보",
+     "lines": [
+      "기타 프로그램 76y7…jEn6 명령"
+     ],
+     "proposal": "EoC5fPHtUjAPsQdBXUWYENZr2x653G4NVkoDLj7U8aPH"
+    },
+    "115": {
+     "status": "Executed",
+     "status_ts": 1785929641,
+     "approved": 4,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "정보",
+     "lines": [
+      "기타 프로그램 76y7…jEn6 명령"
+     ],
+     "proposal": "7wjrgaqnFapuHPWp771MgCJk8SMWAsVfSTw3dChYKky1"
+    },
+    "116": {
+     "status": "Executed",
+     "status_ts": 1791359755,
+     "approved": 4,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "중간",
+     "lines": [
+      "프로그램 oft(USDE): 명령(이름 미확인)"
+     ],
+     "proposal": "EmWAtiyaaYXg8P3CPXSqJENb484E6wo3twM6AsAx4BtE"
+    },
+    "117": {
+     "status": "Executed",
+     "status_ts": 1791971517,
+     "approved": 4,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "정보",
+     "lines": [
+      "기타 프로그램 76y7…jEn6 명령"
+     ],
+     "proposal": "4Ev5uFxYPA6ANgrpRyU2iEvBTYD1zhuRW5AvppAREUCX"
+    },
+    "118": {
+     "status": "Executed",
+     "status_ts": 1791971548,
+     "approved": 4,
+     "rejected": 1,
+     "kind": "vault",
+     "level": "정보",
+     "lines": [
+      "기타 프로그램 76y7…jEn6 명령"
+     ],
+     "proposal": "Gv4sAcYCdeJgaoUoMLoViPuJjRAUnzUNFWf6pjfiZVkv"
+    },
+    "119": {
+     "status": "Executed",
+     "status_ts": 1791971575,
+     "approved": 4,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "정보",
+     "lines": [
+      "기타 프로그램 76y7…jEn6 명령"
+     ],
+     "proposal": "83Ua94DSCJC4vBA5vGckVBEzmZzxYS9aVdh4Em1UrfsR"
+    },
+    "120": {
+     "status": "Executed",
+     "status_ts": 1791971610,
+     "approved": 4,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "정보",
+     "lines": [
+      "기타 프로그램 76y7…jEn6 명령"
+     ],
+     "proposal": "J57wk9SFv6VXjTLrTT97gP6b81sGpsfhz641ZCQLnczx"
+    },
+    "121": {
+     "status": "Executed",
+     "status_ts": 1791971633,
+     "approved": 4,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "정보",
+     "lines": [
+      "기타 프로그램 76y7…jEn6 명령"
+     ],
+     "proposal": "DDisJ1fypeq8sqyquwumn8fAtGJ7TqoNbqYis3PEXisA"
+    },
+    "122": {
+     "status": "Executed",
+     "status_ts": 1791971657,
+     "approved": 4,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "정보",
+     "lines": [
+      "기타 프로그램 76y7…jEn6 명령"
+     ],
+     "proposal": "8LaKC7KJBihVpx5EJjLy9bqYTkifocttC4S6Z96NE4Nw"
+    },
+    "123": {
+     "status": "Executed",
+     "status_ts": 1792490362,
+     "approved": 4,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "높음",
+     "lines": [
+      "프로그램 oft(USDE): 상대 체인 주소 변경(set_peer)"
+     ],
+     "proposal": "ASfTSfy4rMuxvRvE5rdHyZ86AShgU3chAFg79GS9zC11"
+    }
+   }
+  },
+  "7MTrMJbvLpv1682WxQfJpLAvUMM94WTgdQLsJ37rBYJ8": {
+   "tx_index": 7,
+   "stale": 6,
+   "items": {
+    "7": {
+     "status": "Executed",
+     "status_ts": 1783418785,
+     "approved": 2,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "중간",
+     "lines": [
+      "프로그램 NtTt…U17p(REZ): 받기 한도 변경(set_inbound_limit)"
+     ],
+     "proposal": "A2YnKbsTLy3ebAFczqG8YbUmDfrRScneXXQQmbiK4hSN"
+    }
+   }
+  },
+  "7dmYoorhTDsz85mEbYpg7vzGXf48kcCe7bT15RP437bi": {
+   "tx_index": 36,
+   "stale": 9,
+   "items": {
+    "27": {
+     "status": "Executed",
+     "status_ts": 1783694086,
+     "approved": 2,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "정보",
+     "lines": [
+      "기타 프로그램 76y7…jEn6 명령 × 3"
+     ],
+     "proposal": "5K9ZgU2owWpWHa2XCGxRxEEeuD3RNH6XNpUxq13tmf6R"
+    },
+    "28": {
+     "status": "Executed",
+     "status_ts": 1783694105,
+     "approved": 2,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "정보",
+     "lines": [
+      "기타 프로그램 BcRp…xjHo 명령 × 3",
+      "기타 프로그램 76y7…jEn6 명령"
+     ],
+     "proposal": "DqzdnaqkLSZpMsjD47bztfMaywHWnGcgQrjPUYFYy23s"
+    },
+    "29": {
+     "status": "Executed",
+     "status_ts": 1783694123,
+     "approved": 2,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "정보",
+     "lines": [
+      "기타 프로그램 76y7…jEn6 명령"
+     ],
+     "proposal": "6gazfpK9hUhoxzBEqeUGsy89y4USkZUzuR6zTWhoXbVX"
+    },
+    "30": {
+     "status": "Executed",
+     "status_ts": 1783694143,
+     "approved": 2,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "정보",
+     "lines": [
+      "기타 프로그램 76y7…jEn6 명령"
+     ],
+     "proposal": "4z4CDxDUwUUT8L57M8cCiiGGA2AxFXQ1jeiL8NFWTbXx"
+    },
+    "31": {
+     "status": "Executed",
+     "status_ts": 1783694159,
+     "approved": 2,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "정보",
+     "lines": [
+      "기타 프로그램 76y7…jEn6 명령 × 2"
+     ],
+     "proposal": "72pyDpvJJKsRTUpz58MhnmQEbJ4Cf71s7qCnkr8Ja2zK"
+    },
+    "32": {
+     "status": "Executed",
+     "status_ts": 1783694176,
+     "approved": 2,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "정보",
+     "lines": [
+      "기타 프로그램 76y7…jEn6 명령 × 2"
+     ],
+     "proposal": "3XQ8YYMj3MdS5nTSMNVgEuW1FhadFN9Kr77FmLAXcmgj"
+    },
+    "33": {
+     "status": "Executed",
+     "status_ts": 1783694200,
+     "approved": 2,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "정보",
+     "lines": [
+      "기타 프로그램 76y7…jEn6 명령"
+     ],
+     "proposal": "67vgaCssDGWpMLfnx8G2Di1fq6CojMdDo5oLAZCRfMuV"
+    },
+    "34": {
+     "status": "Executed",
+     "status_ts": 1783694216,
+     "approved": 2,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "정보",
+     "lines": [
+      "기타 프로그램 BcRp…xjHo 명령"
+     ],
+     "proposal": "6obqFcJ38Aw495YwRkknETYqMsDo2NQQkiT5XWVMdtwQ"
+    },
+    "35": {
+     "status": "Executed",
+     "status_ts": 1783695905,
+     "approved": 2,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "정보",
+     "lines": [
+      "기타 프로그램 76y7…jEn6 명령 × 2"
+     ],
+     "proposal": "HbH3g6Nzq7q42er9SKTwKmbZhMXpYcKBZ7tw1EzKQUBt"
+    },
+    "36": {
+     "status": "Executed",
+     "status_ts": 1783695927,
+     "approved": 2,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "정보",
+     "lines": [
+      "기타 프로그램 76y7…jEn6 명령"
+     ],
+     "proposal": "htqorJSEqEh6bGX2aiTtTGSQpFZUKnLoTZFMfaswcCs"
+    }
+   }
+  },
+  "8yzfALr4rnNxVtmy26Up538EQEon7s9qTbareCUv465k": {
+   "tx_index": 7,
+   "stale": 4,
+   "items": {
+    "5": {
+     "status": "Active",
+     "status_ts": 1773082512,
+     "approved": 4,
+     "rejected": 0,
+     "kind": "config",
+     "level": "높음",
+     "lines": [
+      "멀티시그 구성원 제거",
+      "멀티시그 승인 기준 변경 → 4"
+     ],
+     "proposal": "DiJubYukkaWJoverSqL13poq4w9gZct6os11qHmP8jV9"
+    },
+    "6": {
+     "status": "Executed",
+     "status_ts": 1779463112,
+     "approved": 5,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "정보",
+     "lines": [
+      "기타 프로그램 76y7…jEn6 명령"
+     ],
+     "proposal": "BJth4V2q1gKPbTPawKHxeztSoQF1DbWDvWfEuKiDskTd"
+    },
+    "7": {
+     "status": "Executed",
+     "status_ts": 1779463219,
+     "approved": 5,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "정보",
+     "lines": [
+      "기타 프로그램 76y7…jEn6 명령"
+     ],
+     "proposal": "EKG2vwt5kTqdRCnt9hndkTerpY1S1wJmidE4HXuSemeK"
+    }
+   }
+  },
+  "A86dDwR2PX2peGddJg7BajRBfriRWm3iqJgpm7sn9UGV": {
+   "tx_index": 210,
+   "stale": 208,
+   "items": {
+    "209": {
+     "status": "Executed",
+     "status_ts": 1793936746,
+     "approved": 2,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "정보",
+     "lines": [
+      "SOL 보내기·계정 만들기"
+     ],
+     "proposal": "3b7Jj8exYfN9wHm3NUYsUdeHyhfQVvr8jYbu5bKiTGAX"
+    },
+    "210": {
+     "status": "Executed",
+     "status_ts": 1793936731,
+     "approved": 2,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "정보",
+     "lines": [
+      "SOL 보내기·계정 만들기"
+     ],
+     "proposal": "EEiGfonyeaHPmC6ky1jdQmxTrwSxN4vqkcLrKBFQVfqS"
+    }
+   }
+  },
+  "AxhjTdxccnc8Za6tvwTZN3Eznk2rbKiVNrhPghzNydn6": {
+   "tx_index": 9,
+   "stale": 9,
+   "items": {}
+  },
+  "BGia6cEAXaSyT7yQvRWPTc1LmEF9bC7hh2Efo4JC1KN4": {
+   "tx_index": 315,
+   "stale": 285,
+   "items": {
+    "306": {
+     "status": "Executed",
+     "status_ts": 1788491876,
+     "approved": 3,
+     "rejected": 0,
+     "kind": "batch",
+     "level": "중간",
+     "lines": [
+      "배치 거래 3건(하위 거래는 따로 읽음)",
+      "[1] 기타 프로그램 HpNf…jxFq 명령 × 3",
+      "[2] 기타 프로그램 HpNf…jxFq 명령 × 3",
+      "[3] 기타 프로그램 HpNf…jxFq 명령 × 2"
+     ],
+     "proposal": "BZPkP7cRSb3KcJGBsBac2muA6t33NpAk7TNpSu7KKfRL"
+    },
+    "307": {
+     "status": "Executed",
+     "status_ts": 1789095109,
+     "approved": 3,
+     "rejected": 0,
+     "kind": "batch",
+     "level": "중간",
+     "lines": [
+      "배치 거래 3건(하위 거래는 따로 읽음)",
+      "[1] 기타 프로그램 HpNf…jxFq 명령 × 3",
+      "[2] 기타 프로그램 HpNf…jxFq 명령 × 3",
+      "[3] 기타 프로그램 HpNf…jxFq 명령 × 2"
+     ],
+     "proposal": "X8iXChpX6NhQHrmmfYbw1LgJcX4KUchXhxAppXbDYnC"
+    },
+    "308": {
+     "status": "Executed",
+     "status_ts": 1789699681,
+     "approved": 3,
+     "rejected": 0,
+     "kind": "batch",
+     "level": "중간",
+     "lines": [
+      "배치 거래 3건(하위 거래는 따로 읽음)",
+      "[1] 기타 프로그램 HpNf…jxFq 명령 × 3",
+      "[2] 기타 프로그램 HpNf…jxFq 명령 × 3",
+      "[3] 기타 프로그램 HpNf…jxFq 명령 × 2"
+     ],
+     "proposal": "4JF2WQAQQRmsHb1mt6Amd6UypmA3ibXgbjGaSdSotVoY"
+    },
+    "309": {
+     "status": "Executed",
+     "status_ts": 1790911714,
+     "approved": 3,
+     "rejected": 0,
+     "kind": "batch",
+     "level": "중간",
+     "lines": [
+      "배치 거래 3건(하위 거래는 따로 읽음)",
+      "[1] 기타 프로그램 HpNf…jxFq 명령 × 3",
+      "[2] 기타 프로그램 HpNf…jxFq 명령 × 3",
+      "[3] 기타 프로그램 HpNf…jxFq 명령 × 2"
+     ],
+     "proposal": "DFuLnVqwh3b5j353nux5VjDVcjE1Nvy3BvcPrALdR7C2"
+    },
+    "310": {
+     "status": "Executed",
+     "status_ts": 1792121123,
+     "approved": 3,
+     "rejected": 0,
+     "kind": "batch",
+     "level": "중간",
+     "lines": [
+      "배치 거래 3건(하위 거래는 따로 읽음)",
+      "[1] 기타 프로그램 HpNf…jxFq 명령 × 3",
+      "[2] 기타 프로그램 HpNf…jxFq 명령 × 3",
+      "[3] 기타 프로그램 HpNf…jxFq 명령"
+     ],
+     "proposal": "APwZxjDNwk1K3MvcpmEJbGP7nPS6bK86ewEABYZpGDPk"
+    },
+    "311": {
+     "status": "Executed",
+     "status_ts": 1793277128,
+     "approved": 3,
+     "rejected": 0,
+     "kind": "batch",
+     "level": "중간",
+     "lines": [
+      "배치 거래 3건(하위 거래는 따로 읽음)",
+      "[1] 기타 프로그램 HpNf…jxFq 명령 × 3",
+      "[2] 기타 프로그램 HpNf…jxFq 명령 × 3",
+      "[3] 기타 프로그램 HpNf…jxFq 명령"
+     ],
+     "proposal": "f44qo4LtboEC97NUFxb7xQTJUoLSJzHdptQWmGCi91D"
+    },
+    "312": {
+     "status": "Executed",
+     "status_ts": 1794480811,
+     "approved": 3,
+     "rejected": 0,
+     "kind": "batch",
+     "level": "중간",
+     "lines": [
+      "배치 거래 3건(하위 거래는 따로 읽음)",
+      "[1] 기타 프로그램 HpNf…jxFq 명령 × 3",
+      "[2] 기타 프로그램 HpNf…jxFq 명령 × 3",
+      "[3] 기타 프로그램 HpNf…jxFq 명령"
+     ],
+     "proposal": "BVRHnkiw5aP2b9UP9rVGWHMTtRVzad9xUW9TEqzJfCgx"
+    },
+    "313": {
+     "status": "Executed",
+     "status_ts": 1795059421,
+     "approved": 3,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "높음",
+     "lines": [
+      "프로그램 4S4v…M4dS(CAKE): 상대 체인 설정 변경(set_peer_config)"
+     ],
+     "proposal": "Ga4qmLMKfxfgq9DWzVvCNKSXL35qKWmr1BEgAKMNkW5Y"
+    },
+    "314": {
+     "status": "Executed",
+     "status_ts": 1795059453,
+     "approved": 3,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "높음",
+     "lines": [
+      "프로그램 4S4v…M4dS(CAKE): 상대 체인 설정 변경(set_peer_config) × 2"
+     ],
+     "proposal": "9u4QL8uMGaUQgJ94R5aP51YRDjooKhjSBmxGMCqPA5i7"
+    },
+    "315": {
+     "status": "Active",
+     "status_ts": 1795136537,
+     "approved": 0,
+     "rejected": 0,
+     "kind": "batch",
+     "level": "중간",
+     "lines": [
+      "배치 거래 2건(하위 거래는 따로 읽음)",
+      "[1] 기타 프로그램 HpNf…jxFq 명령 × 15",
+      "[2] 기타 프로그램 HpNf…jxFq 명령 × 7"
+     ],
+     "proposal": "Ckx5YqN3N6LXPM3y399UYSksQDeU3EyQE2SSEu6WpKsv"
+    }
+   }
+  },
+  "BQsDWkL417U4tVE2sDnPks469pKdm6YzFgKH77doiEjF": {
+   "tx_index": 103,
+   "stale": 99,
+   "items": {
+    "100": {
+     "status": "Active",
+     "status_ts": 1795761921,
+     "approved": 0,
+     "rejected": 0,
+     "kind": "config",
+     "level": "높음",
+     "lines": [
+      "멀티시그 구성원 제거 × 4",
+      "멀티시그 구성원 추가 × 3"
+     ],
+     "proposal": "2AHf6E7VWpq9oweVGc8NUpuUPLMQXWnLeEWYsVq64o4o"
+    },
+    "101": {
+     "status": "Active",
+     "status_ts": 1795762101,
+     "approved": 0,
+     "rejected": 0,
+     "kind": "config",
+     "level": "높음",
+     "lines": [
+      "멀티시그 구성원 제거 × 4",
+      "멀티시그 구성원 추가 × 3"
+     ],
+     "proposal": "3XFZW32wUY4DHiE2WXGMH1UohT32x55ytFFTP2ztxjw9"
+    },
+    "102": {
+     "status": "Active",
+     "status_ts": 1795762267,
+     "approved": 0,
+     "rejected": 0,
+     "kind": "config",
+     "level": "높음",
+     "lines": [
+      "멀티시그 구성원 제거 × 4",
+      "멀티시그 구성원 추가 × 3"
+     ],
+     "proposal": "HtsQprsHgsN6gvuRoKdt2GqBVY9Xzes75a4q8Vn78K4"
+    },
+    "103": {
+     "status": "Active",
+     "status_ts": 1795786935,
+     "approved": 0,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "정보",
+     "lines": [
+      "기타 프로그램 whir…tyCc 명령"
+     ],
+     "proposal": "35tfj4W27tNJAiW8DzgQFvZJgVuprnWGuzE7RfZ7oK8B"
+    }
+   }
+  },
+  "Bins1KqA8Eq5mJGz85FHm9phe3YhPVvsS2nVwpe8EsaN": {
+   "tx_index": 279,
+   "stale": 212,
+   "items": {
+    "270": {
+     "status": "Executed",
+     "status_ts": 1793796481,
+     "approved": 4,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "높음",
+     "lines": [
+      "프로그램 emission_distributor(RENDER) 업그레이드(다시 배포)"
+     ],
+     "proposal": "J79VJCA3gcyge4jFiV6J1a95mKWxXFsJmkugaewArUa7"
+    },
+    "271": {
+     "status": "Executed",
+     "status_ts": 1793796703,
+     "approved": 4,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "중간",
+     "lines": [
+      "프로그램 emission_distributor(RENDER): 명령(이름 미확인)"
+     ],
+     "proposal": "XgCh9pAP2GZSzbveP3C52vq9GegJWu4dFxDEKqEH1C2"
+    },
+    "272": {
+     "status": "Executed",
+     "status_ts": 1793922143,
+     "approved": 4,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "높음",
+     "lines": [
+      "프로그램 emission_distributor(RENDER) 업그레이드(다시 배포)"
+     ],
+     "proposal": "5HyM8CeZTz2ZHsWuxX9oMZxjcmnD1AguWx4se5X7xyKu"
+    },
+    "273": {
+     "status": "Executed",
+     "status_ts": 1793922188,
+     "approved": 4,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "중간",
+     "lines": [
+      "프로그램 emission_distributor(RENDER): 명령(이름 미확인)"
+     ],
+     "proposal": "4ZeRqWpvVqC6S4wiWNohJevEkW14JfFtbD3osVrdaLLo"
+    },
+    "274": {
+     "status": "Executed",
+     "status_ts": 1793922202,
+     "approved": 4,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "중간",
+     "lines": [
+      "프로그램 emission_distributor(RENDER): 명령(이름 미확인)"
+     ],
+     "proposal": "BZZRaqQEeP9ykxgLEZt4S6PpGi7iMXW352PDArCxZBfC"
+    },
+    "275": {
+     "status": "Executed",
+     "status_ts": 1794301962,
+     "approved": 4,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "중간",
+     "lines": [
+      "프로그램 emission_distributor(RENDER): 명령(이름 미확인)"
+     ],
+     "proposal": "2NYqiYwVPDX1e1XpGpNBkQH4ZkwQWGmCWDr3DDuyHHtq"
+    },
+    "276": {
+     "status": "Executed",
+     "status_ts": 1794994299,
+     "approved": 4,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "정보",
+     "lines": [
+      "연결 토큰 계정 만들기",
+      "토큰 보내기(확인)"
+     ],
+     "proposal": "4nBVudkBZTBp6TDUCrPQhEEthrtoNeDMn1Su8vP4K3S9"
+    },
+    "277": {
+     "status": "Executed",
+     "status_ts": 1795442863,
+     "approved": 4,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "정보",
+     "lines": [
+      "연결 토큰 계정 만들기",
+      "토큰 보내기(확인)"
+     ],
+     "proposal": "6g7GuPgX2uMouTrPHWUUJ9rZ1e5s2JpvUzsGxKftL5ti"
+    },
+    "278": {
+     "status": "Active",
+     "status_ts": 1795391511,
+     "approved": 2,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "중간",
+     "lines": [
+      "프로그램 emission_distributor(RENDER): 명령(이름 미확인)"
+     ],
+     "proposal": "A7S7Mdqe2aZ5XevqEKUsBExPCCys2TAc9umfMX9wamN2"
+    },
+    "279": {
+     "status": "Executed",
+     "status_ts": 1795442595,
+     "approved": 4,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "중간",
+     "lines": [
+      "수수료 설정",
+      "프로그램 emission_distributor(RENDER): 명령(이름 미확인)"
+     ],
+     "proposal": "E6VHntDe7Kb8iXn8nTbRtARcFRAQaoqG6s2zBZ4o7Qnx"
+    }
+   }
+  },
+  "Bwp3EMRE3KfmDnhFEwtZ8hty1EhneKLnMczZAu1MQzry": {
+   "tx_index": 53,
+   "stale": 23,
+   "items": {
+    "44": {
+     "status": "Executed",
+     "status_ts": 1764206947,
+     "approved": 3,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "정보",
+     "lines": [
+      "토큰 계정 동결"
+     ],
+     "proposal": "3hNK5r8cbhHNugGqGBfTUvdpvDMCtqjoD25jEVacgUcM"
+    },
+    "45": {
+     "status": "Executed",
+     "status_ts": 1776456696,
+     "approved": 3,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "정보",
+     "lines": [
+      "다른 프로그램의 업그레이드(다시 배포)"
+     ],
+     "proposal": "9rPMFZqGxZAzx51TnE43YC3bDkoAaqcVKvKDozkcQjye"
+    },
+    "46": {
+     "status": "Executed",
+     "status_ts": 1777914266,
+     "approved": 3,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "정보",
+     "lines": [
+      "다른 프로그램의 업그레이드(다시 배포)"
+     ],
+     "proposal": "499dnXATpbJ8iyYAnYTBLZ3AbmgPKs9R9ZkHHiRjXk1k"
+    },
+    "47": {
+     "status": "Active",
+     "status_ts": 1781048366,
+     "approved": 2,
+     "rejected": 1,
+     "kind": "vault",
+     "level": "정보",
+     "lines": [
+      "다른 프로그램의 업그레이드(다시 배포)"
+     ],
+     "proposal": "3Z6faSSVBH3652JqxSSxXxTKPYyvoLjpyeqxUExXdPTK"
+    },
+    "48": {
+     "status": "Active",
+     "status_ts": 1789682354,
+     "approved": 2,
+     "rejected": 1,
+     "kind": "vault",
+     "level": "정보",
+     "lines": [
+      "다른 프로그램의 업그레이드(다시 배포)"
+     ],
+     "proposal": "FSwLfmBXaGcmqemg3cJPaRyNWoee6SXtrQCkYNAvPheq"
+    },
+    "49": {
+     "status": "Executed",
+     "status_ts": 1789845610,
+     "approved": 3,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "정보",
+     "lines": [
+      "다른 프로그램의 업그레이드(다시 배포)"
+     ],
+     "proposal": "3Ccgvz6r14LjpK5fa8BPM8ibjD2gpB5aZCH1bK9XJ3vQ"
+    },
+    "50": {
+     "status": "Executed",
+     "status_ts": 1789845603,
+     "approved": 3,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "정보",
+     "lines": [
+      "다른 프로그램의 업그레이드(다시 배포)"
+     ],
+     "proposal": "HA8pHLaACEEesWtqiWfVLLB4tFjSYQXdrgs5qaGrn4mP"
+    },
+    "51": {
+     "status": "Executed",
+     "status_ts": 1792617421,
+     "approved": 3,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "정보",
+     "lines": [
+      "다른 프로그램의 업그레이드(다시 배포)"
+     ],
+     "proposal": "7WMKCoeVB787EdEUMR2myhZqxvYQTnuydK92oqipM2oR"
+    },
+    "52": {
+     "status": "Executed",
+     "status_ts": 1792742981,
+     "approved": 3,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "정보",
+     "lines": [
+      "기타 프로그램 s1ay…SWJA 명령"
+     ],
+     "proposal": "DBJ6e3QzAqSUYCvAELDFEP6tAERSrNebHqAuWvbijaen"
+    },
+    "53": {
+     "status": "Executed",
+     "status_ts": 1792786031,
+     "approved": 3,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "정보",
+     "lines": [
+      "기타 프로그램 s1ay…SWJA 명령"
+     ],
+     "proposal": "8ukHhSPFWqhGRzx9ycC241HRByoSxzEZf1MEjLRPJ1kf"
+    }
+   }
+  },
+  "BxYpchCWkKmpXhQYgdxLqSdcBBjEWY2ZCX35xJNnvxeA": {
+   "tx_index": 26,
+   "stale": 24,
+   "items": {
+    "25": {
+     "status": "Executed",
+     "status_ts": 1793275630,
+     "approved": 3,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "정보",
+     "lines": [
+      "연결 토큰 계정 만들기",
+      "토큰 보내기(확인)"
+     ],
+     "proposal": "6crkS8E2HCoERDGrxK2ZuaeGCibqQwSpMWJjiocSEeoN"
+    },
+    "26": {
+     "status": "Executed",
+     "status_ts": 1795595213,
+     "approved": 3,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "정보",
+     "lines": [
+      "연결 토큰 계정 만들기",
+      "토큰 보내기(확인)"
+     ],
+     "proposal": "7guVNCSwofLmgNRrNSxsnPt4gkaoGknwf64diuCa14Ck"
+    }
+   }
+  },
+  "C9sTdCdun5UHmK3PG9u8A3Jf2i8KnPYCbgirnBvrGEzP": {
+   "tx_index": 245,
+   "stale": 86,
+   "items": {
+    "236": {
+     "status": "Executed",
+     "status_ts": 1781097173,
+     "approved": 2,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "정보",
+     "lines": [
+      "연결 토큰 계정 만들기",
+      "토큰 보내기(확인)"
+     ],
+     "proposal": "DutR97aMi7BC77hAWxWaPJCnGZtdRUNZYSxCWag4SGXq"
+    },
+    "237": {
+     "status": "Executed",
+     "status_ts": 1782245480,
+     "approved": 2,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "정보",
+     "lines": [
+      "연결 토큰 계정 만들기",
+      "토큰 보내기(확인)"
+     ],
+     "proposal": "8Nhc2ejszQtqnrJZw45qKQEkFKvjUFQp77rUVHSmgME2"
+    },
+    "238": {
+     "status": "Executed",
+     "status_ts": 1785166781,
+     "approved": 2,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "정보",
+     "lines": [
+      "연결 토큰 계정 만들기",
+      "토큰 보내기(확인)"
+     ],
+     "proposal": "V86f5ShWgnb9Cgw4qQauFTy3fAA5tr8LfV8r64yBDJV"
+    },
+    "239": {
+     "status": "Executed",
+     "status_ts": 1787604209,
+     "approved": 2,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "정보",
+     "lines": [
+      "연결 토큰 계정 만들기",
+      "토큰 보내기(확인)"
+     ],
+     "proposal": "HwhRRLE2LSm7QBcgKDTthkJJqZy5KDZ7JoSdcqU4q4g"
+    },
+    "240": {
+     "status": "Executed",
+     "status_ts": 1790267119,
+     "approved": 2,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "정보",
+     "lines": [
+      "연결 토큰 계정 만들기",
+      "토큰 보내기(확인)"
+     ],
+     "proposal": "E3Kge7Yy2tQ5LJUN8UXn2nGyP1MLRvZwTPvjub9LRf1y"
+    },
+    "241": {
+     "status": "Active",
+     "status_ts": 1790261993,
+     "approved": 0,
+     "rejected": 1,
+     "kind": "vault",
+     "level": "정보",
+     "lines": [
+      "연결 토큰 계정 만들기",
+      "토큰 보내기(확인)"
+     ],
+     "proposal": "Gftcw5DrG9A9drFnQAhcD5wGB8AdSwK2xDKikPtLftpV"
+    },
+    "242": {
+     "status": "Executed",
+     "status_ts": 1791845451,
+     "approved": 2,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "정보",
+     "lines": [
+      "연결 토큰 계정 만들기",
+      "토큰 보내기(확인)"
+     ],
+     "proposal": "dduJWVGRF1dhbpBPm9KZfFkskHK7QjeTq9fXeHTzWm8"
+    },
+    "243": {
+     "status": "Executed",
+     "status_ts": 1791858460,
+     "approved": 2,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "정보",
+     "lines": [
+      "연결 토큰 계정 만들기",
+      "토큰 보내기(확인)"
+     ],
+     "proposal": "AohHpCFrmA6GUSCHUVLzWCRwmeeCLzSUdQ1hGW1RqHhf"
+    },
+    "244": {
+     "status": "Executed",
+     "status_ts": 1791858394,
+     "approved": 2,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "정보",
+     "lines": [
+      "연결 토큰 계정 만들기",
+      "토큰 보내기(확인)"
+     ],
+     "proposal": "Ej3S4BrfVZE1DGciR6A6UUthL9Bfg8EJqRMBba8VZPuD"
+    },
+    "245": {
+     "status": "Executed",
+     "status_ts": 1793027780,
+     "approved": 2,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "정보",
+     "lines": [
+      "연결 토큰 계정 만들기",
+      "토큰 보내기(확인)"
+     ],
+     "proposal": "5q1iXTW1vvaJHoYSJbVPD11Dr2dvFQoHyCZHj35vSXKA"
+    }
+   }
+  },
+  "D9hCYgC6pvjnMiyvWh1dYDShVyRarvzE9wJ6h48dEYbC": {
+   "tx_index": 251,
+   "stale": 184,
+   "items": {
+    "248": {
+     "status": "Executed",
+     "status_ts": 1792427532,
+     "approved": 3,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "정보",
+     "lines": [
+      "연결 토큰 계정 만들기",
+      "토큰 보내기(확인)"
+     ],
+     "proposal": "9Ln33EJRjeKcppxBd2fHDurP1PPbTP9BGs526mdv3PQi"
+    },
+    "251": {
+     "status": "Approved",
+     "status_ts": 1795728116,
+     "approved": 3,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "정보",
+     "lines": [
+      "연결 토큰 계정 만들기",
+      "토큰 보내기(확인)"
+     ],
+     "proposal": "35eUvurBQ5eLhbkzUqDDxZDAj2jVjVQfZbwQ8e3P3KGc"
+    }
+   }
+  },
+  "EyP54gErz7Z5t1ifLnr8DnKhxuK8zReKoS1bDVJPBe4W": {
+   "tx_index": 6,
+   "stale": 2,
+   "items": {
+    "3": {
+     "status": "Executed",
+     "status_ts": 1738948890,
+     "approved": 3,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "높음",
+     "lines": [
+      "프로그램 dahPEoZG(STRK) 업그레이드(다시 배포)"
+     ],
+     "proposal": "FdSv7haRsJXv962CB96oYjuRJYPtNSey5kzcMm5Zp569"
+    },
+    "4": {
+     "status": "Executed",
+     "status_ts": 1740669160,
+     "approved": 3,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "높음",
+     "lines": [
+      "프로그램 dahPEoZG(STRK) 업그레이드(다시 배포)"
+     ],
+     "proposal": "DSTtkWgMC5VxtAwYfFpYixEA8FtmjrAue5WhuBkgUrdw"
+    },
+    "5": {
+     "status": "Executed",
+     "status_ts": 1757085433,
+     "approved": 3,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "높음",
+     "lines": [
+      "프로그램 dahPEoZG(STRK) 업그레이드(다시 배포)"
+     ],
+     "proposal": "CCJx1jmroVAPriu38V4jftts36KggJGxkJN93TvECHkw"
+    },
+    "6": {
+     "status": "Executed",
+     "status_ts": 1782392532,
+     "approved": 3,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "높음",
+     "lines": [
+      "프로그램 dahPEoZG(STRK) 업그레이드(다시 배포)"
+     ],
+     "proposal": "HZth266wanWNmXQEXKxdFAiQdr8q8p6DXuSSTqvrJmGA"
+    }
+   }
+  },
+  "F7itfPsEQcprTYTbz41QGNW4BXMVGhhYBymgxUjXjRSL": {
+   "tx_index": 23,
+   "stale": 18,
+   "items": {
+    "19": {
+     "status": "Executed",
+     "status_ts": 1758118790,
+     "approved": 4,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "높음",
+     "lines": [
+      "프로그램 nttL…sntA(WCT): 상대 체인 주소 변경(set_peer)",
+      "프로그램 nttL…sntA(WCT): 명령(이름 미확인)"
+     ],
+     "proposal": "Ccv55txvpXvHpiir8C2B1k5GyKVDurXf7w8aZHVyLVQD"
+    },
+    "20": {
+     "status": "Executed",
+     "status_ts": 1760461141,
+     "approved": 4,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "중간",
+     "lines": [
+      "프로그램 nttL…sntA(WCT): 받기 한도 변경(set_inbound_limit)"
+     ],
+     "proposal": "3b5Xrg99j3pDDu8qcNTC5hc3ZrCNg5bcPbBWkA66LQyK"
+    },
+    "21": {
+     "status": "Active",
+     "status_ts": 1779117829,
+     "approved": 2,
+     "rejected": 0,
+     "kind": "config",
+     "level": "높음",
+     "lines": [
+      "멀티시그 구성원 제거"
+     ],
+     "proposal": "4qfzA1njhqge7Er5Njn6g7HDv8rL6WpGJjfXsKDrUG1M"
+    },
+    "22": {
+     "status": "Active",
+     "status_ts": 1779117866,
+     "approved": 2,
+     "rejected": 0,
+     "kind": "config",
+     "level": "높음",
+     "lines": [
+      "멀티시그 구성원 추가"
+     ],
+     "proposal": "74my4UFBbJ6MyCf465ZiNgodzEuDCDKAfRA4T4YWcKro"
+    },
+    "23": {
+     "status": "Active",
+     "status_ts": 1783981533,
+     "approved": 0,
+     "rejected": 1,
+     "kind": "config",
+     "level": "높음",
+     "lines": [
+      "멀티시그 구성원 추가"
+     ],
+     "proposal": "BW72fcR5YZoK1WTo5as3BYhL2MiDb7UijVn2LioDts64"
+    }
+   }
+  },
+  "FXyzyVsmPRuZjbe97tsCpDqPAPPhBny4dr2hemo8XmL1": {
+   "tx_index": 190,
+   "stale": 160,
+   "items": {
+    "181": {
+     "status": "Executed",
+     "status_ts": 1792080870,
+     "approved": 3,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "정보",
+     "lines": [
+      "기타 프로그램 tukt…7zVA 명령",
+      "다른 프로그램의 업그레이드(다시 배포)"
+     ],
+     "proposal": "AeS9LFvFscuUeNrSHoSawnUXVaPkt4c9p87PsjchtYBK"
+    },
+    "182": {
+     "status": "Executed",
+     "status_ts": 1792692902,
+     "approved": 3,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "정보",
+     "lines": [
+      "기타 프로그램 tukt…7zVA 명령",
+      "다른 프로그램의 업그레이드(다시 배포)"
+     ],
+     "proposal": "DME4KvK3bY75NHoxJLrQPdpZAtyGfTo8iVGp54gtAXc7"
+    },
+    "183": {
+     "status": "Executed",
+     "status_ts": 1792692911,
+     "approved": 3,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "정보",
+     "lines": [
+      "기타 프로그램 cron…4grM 명령",
+      "다른 프로그램의 업그레이드(다시 배포)"
+     ],
+     "proposal": "HTU75A1LSAu9njLnJ4TRe8prvfzJoQ9usyZrGgtzpghZ"
+    },
+    "184": {
+     "status": "Executed",
+     "status_ts": 1792692921,
+     "approved": 3,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "정보",
+     "lines": [
+      "기타 프로그램 1azy…XU7w 명령",
+      "다른 프로그램의 업그레이드(다시 배포)"
+     ],
+     "proposal": "4NXj1iVcpuDjNGaNt12Nz2Eod8YGXmWv5j4Gtm1AELnA"
+    },
+    "185": {
+     "status": "Executed",
+     "status_ts": 1792692931,
+     "approved": 3,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "정보",
+     "lines": [
+      "기타 프로그램 mfan…i9Gn 명령",
+      "다른 프로그램의 업그레이드(다시 배포)"
+     ],
+     "proposal": "DucEhNTEimwtZHaxE2PkfPAu6KdEScpqQhycP99xefy2"
+    },
+    "186": {
+     "status": "Executed",
+     "status_ts": 1792692941,
+     "approved": 3,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "정보",
+     "lines": [
+      "기타 프로그램 hexb…NPqJ 명령",
+      "다른 프로그램의 업그레이드(다시 배포)"
+     ],
+     "proposal": "3pwrePahVGnYKUJu2gQShx1nKeikQ9ih1snJ2hQxzXBd"
+    },
+    "187": {
+     "status": "Executed",
+     "status_ts": 1792692951,
+     "approved": 3,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "정보",
+     "lines": [
+      "기타 프로그램 porc…Begy 명령",
+      "다른 프로그램의 업그레이드(다시 배포)"
+     ],
+     "proposal": "56Ytev5skM2fnT9cJcpsjtqP6YvrCNPZUwnWuxHRdPd2"
+    },
+    "188": {
+     "status": "Executed",
+     "status_ts": 1794423776,
+     "approved": 3,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "정보",
+     "lines": [
+      "기타 프로그램 hcrL…9AHu 명령",
+      "다른 프로그램의 업그레이드(다시 배포)"
+     ],
+     "proposal": "67hvMRX3YdCWeoPGHHEi9DHDxXhPj9CAfxXqRcBQQAJB"
+    },
+    "189": {
+     "status": "Executed",
+     "status_ts": 1794862572,
+     "approved": 3,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "정보",
+     "lines": [
+      "다른 프로그램의 업그레이드(다시 배포)"
+     ],
+     "proposal": "GqjLsCXXH41wrTsrrZRzv8qArA43DnLVKNzA1CRkcLb6"
+    },
+    "190": {
+     "status": "Executed",
+     "status_ts": 1795449704,
+     "approved": 3,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "중간",
+     "lines": [
+      "프로그램 Helium Circuit Breaker(HNT): 명령(이름 미확인) × 4"
+     ],
+     "proposal": "Gvyu6V7vukJjiN3yyAuYRvb5Yi2HdxxPGthyyiqPcc47"
+    }
+   }
+  },
+  "FzUCNVYb78WqNZwdhrLtbauJS3EeDkXkLEnVbEswN69U": {
+   "tx_index": 0,
+   "stale": 0,
+   "items": {}
+  },
+  "G97eJFX7rsdYRUQDWyV75Y9paLKwGKeAReBncRSTqBSs": {
+   "tx_index": 41,
+   "stale": 0,
+   "items": {
+    "32": {
+     "status": "Executed",
+     "status_ts": 1788803536,
+     "approved": 1,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "높음",
+     "lines": [
+      "프로그램 3nuw…QZf9(PEAQ): 상대 체인 설정 변경(set_peer_config) × 2"
+     ],
+     "proposal": "CdQQFyoCuXktUMrXzbfe5pa35uBEn5rz9oh4vP3AofEY"
+    },
+    "33": {
+     "status": "Executed",
+     "status_ts": 1788803736,
+     "approved": 1,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "정보",
+     "lines": [
+      "기타 프로그램 76y7…jEn6 명령 × 5"
+     ],
+     "proposal": "7VpJ5JHReuLDey4BtTdbehvDzruAmLekeozZ3BCisDMo"
+    },
+    "34": {
+     "status": "Executed",
+     "status_ts": 1788804071,
+     "approved": 1,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "정보",
+     "lines": [
+      "기타 프로그램 76y7…jEn6 명령 × 2"
+     ],
+     "proposal": "2HbtvT9sRnw4aknTxfrHERdTazo8R3qwJjyGK4Hqjs59"
+    },
+    "35": {
+     "status": "Executed",
+     "status_ts": 1788804280,
+     "approved": 1,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "정보",
+     "lines": [
+      "기타 프로그램 76y7…jEn6 명령 × 2"
+     ],
+     "proposal": "93Fh42ShWyFtNL9mW4DPizLT6mmk8Zn4Wb5CGzLS3KAk"
+    },
+    "36": {
+     "status": "Executed",
+     "status_ts": 1788804493,
+     "approved": 1,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "높음",
+     "lines": [
+      "프로그램 3nuw…QZf9(PEAQ): 상대 체인 설정 변경(set_peer_config) × 2"
+     ],
+     "proposal": "2cVvZfuob5dSvuFFtSAE3LznBB7EgJZbuanTF5iD7AFx"
+    },
+    "37": {
+     "status": "Executed",
+     "status_ts": 1790598648,
+     "approved": 1,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "정보",
+     "lines": [
+      "기타 프로그램 76y7…jEn6 명령 × 5"
+     ],
+     "proposal": "2YAkuSbUrLMyHrJ4Spj69ivAeGFrWVfhCpSVpoMk6tcU"
+    },
+    "38": {
+     "status": "Executed",
+     "status_ts": 1790599374,
+     "approved": 1,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "정보",
+     "lines": [
+      "기타 프로그램 76y7…jEn6 명령 × 2"
+     ],
+     "proposal": "2uqNyzvR6BiAvB4UVbA9v6dwBZFg4sUjKMvtTPHMwwmn"
+    },
+    "39": {
+     "status": "Executed",
+     "status_ts": 1790599749,
+     "approved": 1,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "정보",
+     "lines": [
+      "기타 프로그램 76y7…jEn6 명령 × 2"
+     ],
+     "proposal": "7GzcbwtDRfpMxLtTAV93dbMaR8YbtY6nXH8i4jMzA73"
+    },
+    "40": {
+     "status": "Executed",
+     "status_ts": 1790600066,
+     "approved": 1,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "정보",
+     "lines": [
+      "기타 프로그램 AQQP…U9Zz 명령 × 2"
+     ],
+     "proposal": "DVQhgnMRQcHbx2R6XvuVJLDonsLV6d6gsBD2HkF2iJQ4"
+    },
+    "41": {
+     "status": "Executed",
+     "status_ts": 1790773284,
+     "approved": 1,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "정보",
+     "lines": [
+      "기타 프로그램 AQQP…U9Zz 명령"
+     ],
+     "proposal": "5BS9pZsvY2Y8yVSBoa3iESKLeUvtWw46cHaR69sp8vUz"
+    }
+   }
+  },
+  "GPuMML3FeJXTr948CvTwSYANHm74RSW5iUibw5T6vSfa": {
+   "tx_index": 68,
+   "stale": 58,
+   "items": {
+    "59": {
+     "status": "Active",
+     "status_ts": 1784323526,
+     "approved": 2,
+     "rejected": 0,
+     "kind": "config",
+     "level": "높음",
+     "lines": [
+      "멀티시그 구성원 추가"
+     ],
+     "proposal": "AeoDscks2qxA4hULVQDJyaRgfzXH1ALFivhnSjmzdqea"
+    },
+    "60": {
+     "status": "Executed",
+     "status_ts": 1784485384,
+     "approved": 3,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "정보",
+     "lines": [
+      "기타 프로그램 76y7…jEn6 명령"
+     ],
+     "proposal": "p7qMsmF6teykzcAe86JbpGDDXQj9h9ZBmJUpM8Qg6RQ"
+    },
+    "61": {
+     "status": "Executed",
+     "status_ts": 1784485391,
+     "approved": 3,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "정보",
+     "lines": [
+      "기타 프로그램 76y7…jEn6 명령"
+     ],
+     "proposal": "DUEmM9H2nCc2MS4wiTdjpFdhg6raciQAyoyhBVvx2PeJ"
+    },
+    "62": {
+     "status": "Executed",
+     "status_ts": 1793807979,
+     "approved": 3,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "정보",
+     "lines": [
+      "기타 프로그램 76y7…jEn6 명령 × 3"
+     ],
+     "proposal": "H1XBnphCU5HuU2MgYhraiMMWjYGpDetRadMi5MHZdv4k"
+    },
+    "63": {
+     "status": "Executed",
+     "status_ts": 1793871810,
+     "approved": 3,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "높음",
+     "lines": [
+      "프로그램 6U1g…49EE(APE): 상대 체인 설정 변경(set_peer_config) × 3",
+      "기타 프로그램 76y7…jEn6 명령",
+      "프로그램 6U1g…49EE(APE): 상대 체인 설정 변경(set_peer_config)"
+     ],
+     "proposal": "3Vvw3NZ6qiCsQnHp9VRVScjg8p2bmEXkcvoctRhPHzB7"
+    },
+    "64": {
+     "status": "Executed",
+     "status_ts": 1793872821,
+     "approved": 3,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "정보",
+     "lines": [
+      "기타 프로그램 76y7…jEn6 명령 × 2"
+     ],
+     "proposal": "DqdpkvGHiBKq9XUGLphbXhD4cHDPe3Ri5MJRaMM9eUtt"
+    },
+    "65": {
+     "status": "Executed",
+     "status_ts": 1793872837,
+     "approved": 3,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "정보",
+     "lines": [
+      "기타 프로그램 76y7…jEn6 명령 × 2"
+     ],
+     "proposal": "HxpTN49ozGsqY5kamH4QKeRb2nPghuXy91HsBWVRYtei"
+    },
+    "66": {
+     "status": "Executed",
+     "status_ts": 1793872850,
+     "approved": 3,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "정보",
+     "lines": [
+      "기타 프로그램 76y7…jEn6 명령"
+     ],
+     "proposal": "6fcxce5yA5eNXwovRYZeniskoybty92Fy9qF6xV3cRuZ"
+    },
+    "67": {
+     "status": "Executed",
+     "status_ts": 1793872869,
+     "approved": 3,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "높음",
+     "lines": [
+      "프로그램 6U1g…49EE(APE): 상대 체인 설정 변경(set_peer_config)"
+     ],
+     "proposal": "6dT19T4D6GxZRpHTxqUpJMBfQGFnMmTGuTA5s2PifA96"
+    },
+    "68": {
+     "status": "Active",
+     "status_ts": 1793849897,
+     "approved": 1,
+     "rejected": 0,
+     "kind": "config",
+     "level": "정보",
+     "lines": [
+      "멀티시그 임대료 수거자 변경"
+     ],
+     "proposal": "3cMJkwaRviEX3H6Y87X93bcQMW7papU8iH9ekPoWavAd"
+    }
+   }
+  },
+  "H3vvWhKW6xPn9JVg8HMGPduSwciWRRadFTFjkUFAibud": {
+   "tx_index": 11,
+   "stale": 4,
+   "items": {
+    "5": {
+     "status": "Active",
+     "status_ts": 1767085257,
+     "approved": 0,
+     "rejected": 1,
+     "kind": "vault",
+     "level": "정보",
+     "lines": [
+      "기타 프로그램 76y7…jEn6 명령"
+     ],
+     "proposal": "GamHFiGu4NCE9UmgipDQt53o33UZ2BNs1717i1chG4JY"
+    },
+    "6": {
+     "status": "Active",
+     "status_ts": 1767090509,
+     "approved": 0,
+     "rejected": 1,
+     "kind": "vault",
+     "level": "높음",
+     "lines": [
+      "프로그램 SOON LayerZero OFT(SOON): OFT 설정 변경(관리자 포함)(set_oft_config) × 2"
+     ],
+     "proposal": "2od5r2J9q3JAQNW8MTXs3LzrmzqxSKYzeqsEAVTEbcjZ"
+    },
+    "7": {
+     "status": "Active",
+     "status_ts": 1767096362,
+     "approved": 0,
+     "rejected": 1,
+     "kind": "vault",
+     "level": "높음",
+     "lines": [
+      "프로그램 SOON LayerZero OFT(SOON): OFT 설정 변경(관리자 포함)(set_oft_config) × 2"
+     ],
+     "proposal": "GTdNnEWifc3s9FMDdAfZY9R499A81qx2p8uo18ekJffx"
+    },
+    "8": {
+     "status": "Active",
+     "status_ts": 1767096825,
+     "approved": 0,
+     "rejected": 1,
+     "kind": "vault",
+     "level": "높음",
+     "lines": [
+      "프로그램 SOON LayerZero OFT(SOON): OFT 설정 변경(관리자 포함)(set_oft_config) × 2"
+     ],
+     "proposal": "A8S9Rb28dxsv9p3rJgeKXVgp4gmBZJcxEafTfoDU1LmU"
+    },
+    "9": {
+     "status": "Executed",
+     "status_ts": 1767533854,
+     "approved": 3,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "높음",
+     "lines": [
+      "프로그램 SOON LayerZero OFT(SOON): OFT 설정 변경(관리자 포함)(set_oft_config) × 2"
+     ],
+     "proposal": "FfkraexzaTRerGiUh6FrZmSRQ7diZGso5JUPJqErdFNR"
+    },
+    "10": {
+     "status": "Executed",
+     "status_ts": 1790778102,
+     "approved": 3,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "정보",
+     "lines": [
+      "연결 토큰 계정 만들기",
+      "토큰 보내기(확인)"
+     ],
+     "proposal": "Dm26vuvRnCZWE4np2dpWE2wJ4NFi3EYMDm2L1JMS8bkK"
+    },
+    "11": {
+     "status": "Executed",
+     "status_ts": 1791085956,
+     "approved": 3,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "정보",
+     "lines": [
+      "연결 토큰 계정 만들기",
+      "토큰 보내기(확인)"
+     ],
+     "proposal": "idKgf5dWGkBppWg9SBaA9NJLnuHtqxWybGnjhD4nnsD"
+    }
+   }
+  },
+  "HB3boZwyCUmjCo2uPWfVS2WKYmdgGv2XVpRgUaX5CkxC": {
+   "tx_index": 5,
+   "stale": 0,
+   "items": {
+    "1": {
+     "status": "Executed",
+     "status_ts": 1769606249,
+     "approved": 4,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "정보",
+     "lines": [
+      "SOL 보내기·계정 만들기"
+     ],
+     "proposal": "DiWNDmL6Ato5wL39a5L7oWv43DZ99MHTSRtxBdQqidBS"
+    },
+    "2": {
+     "status": "Executed",
+     "status_ts": 1769775728,
+     "approved": 4,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "정보",
+     "lines": [
+      "수수료 설정",
+      "기타 프로그램 veri…b9fC 명령"
+     ],
+     "proposal": "9sVycF2dgiHGvDypPjhiDBwunSynE6T83mgJkLWCnhjY"
+    },
+    "3": {
+     "status": "Active",
+     "status_ts": 1795781810,
+     "approved": 1,
+     "rejected": 0,
+     "kind": "config",
+     "level": "높음",
+     "lines": [
+      "멀티시그 구성원 제거",
+      "멀티시그 구성원 추가"
+     ],
+     "proposal": "BgcBQ9AtkshhxBgELiXCWLMrfsmgcw9peoiPkyhdUkPR"
+    },
+    "4": {
+     "status": "Active",
+     "status_ts": 1795781893,
+     "approved": 1,
+     "rejected": 0,
+     "kind": "config",
+     "level": "높음",
+     "lines": [
+      "멀티시그 구성원 제거",
+      "멀티시그 구성원 추가"
+     ],
+     "proposal": "58RphfrWtEWvVWyNbYxWQvv8WKeLknZbgPC9NsQVxWBk"
+    },
+    "5": {
+     "status": "Active",
+     "status_ts": 1795782064,
+     "approved": 1,
+     "rejected": 0,
+     "kind": "config",
+     "level": "높음",
+     "lines": [
+      "멀티시그 구성원 추가"
+     ],
+     "proposal": "Dpr6tCR4NXNSjhDxkNwA2WLH62Yi2LrzV8bZpf99oGjX"
+    }
+   }
+  },
+  "HrBPcYsPnqtcZnY5NS12gQUAZD7JwLA3j3b9azwRWNnU": {
+   "tx_index": 9,
+   "stale": 0,
+   "items": {
+    "1": {
+     "status": "Executed",
+     "status_ts": 1769463415,
+     "approved": 1,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "높음",
+     "lines": [
+      "META 발행 600,000,000,000(최소 단위)",
+      "토큰 보내기"
+     ],
+     "proposal": "DjrETjqLoAWUyXr3rG1aXchS7egm5tzSt5hreHTi78iv"
+    },
+    "2": {
+     "status": "Executed",
+     "status_ts": 1774563624,
+     "approved": 1,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "정보",
+     "lines": [
+      "메모"
+     ],
+     "proposal": "9EtDwYyuUL2nznKkhzXoftRTv1k39ZRzVg4Cee2V6Wp3"
+    },
+    "3": {
+     "status": "제안 없음",
+     "status_ts": null,
+     "approved": 0,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "정보",
+     "lines": [
+      "토큰 보내기(확인)"
+     ],
+     "proposal": "EQziYt9hTLgrzwTeMVFwa63qQcGiYzP44LzC23n3dmp4"
+    },
+    "4": {
+     "status": "Active",
+     "status_ts": 1777169294,
+     "approved": 0,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "정보",
+     "lines": [
+      "토큰 보내기(확인)"
+     ],
+     "proposal": "2ALgYp5VYSgt8GTC9AVRX62aNdbSL2rEQJBJayC5KCho"
+    },
+    "5": {
+     "status": "Executed",
+     "status_ts": 1779169212,
+     "approved": 1,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "정보",
+     "lines": [
+      "토큰 보내기"
+     ],
+     "proposal": "GxEMmwL83Zt6AgWUjpjjvfXFswoS5cYyePv8sg6R6H8a"
+    },
+    "6": {
+     "status": "Executed",
+     "status_ts": 1781715182,
+     "approved": 1,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "정보",
+     "lines": [
+      "토큰 보내기"
+     ],
+     "proposal": "6Xs9p4XokKGL6DWcbaE8ubwNuHqGYDLVWbZnYx53w8D9"
+    },
+    "7": {
+     "status": "Executed",
+     "status_ts": 1787465520,
+     "approved": 1,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "정보",
+     "lines": [
+      "토큰 보내기"
+     ],
+     "proposal": "2DFE1krGAjxemDPCDS2EU7hKoCm4ZjkPTcFxNqKDWfWz"
+    },
+    "8": {
+     "status": "Approved",
+     "status_ts": 1788925141,
+     "approved": 1,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "정보",
+     "lines": [
+      "메모"
+     ],
+     "proposal": "Dp2VvZ8Xg4SZoKPftJD4vi11WecG8dfL1hWE6M6Mg7Rt"
+    },
+    "9": {
+     "status": "Executed",
+     "status_ts": 1793239440,
+     "approved": 1,
+     "rejected": 0,
+     "kind": "vault",
+     "level": "정보",
+     "lines": [
+      "메모"
+     ],
+     "proposal": "CRKEYHYFEm1UoytDxxdpCJBbrxGG7hCSdXH1xMeWg5dL"
+    }
+   }
+  }
+ }
+}

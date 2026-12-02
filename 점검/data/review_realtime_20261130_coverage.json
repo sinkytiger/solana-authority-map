@@ -1,0 +1,154 @@
+{
+ "checked_at": "2026-11-30T19:30:06",
+ "chain": {
+  "verify_reread": {
+   "accounts": 285,
+   "read_now": 285,
+   "unread_now": 0,
+   "differs_from_state": 0,
+   "diff": [],
+   "state_taken_at": "2026-11-30T19:25:18+09:00"
+  },
+  "uln302_lib_pda": {
+   "computed": "2XgGZG4oP29U3w5h4nTk1V2LFHL23zKDPJjs3psGzLKQ",
+   "default_lib_values": {
+    "2XgGZG4oP29U3w5h4nTk1V2LFHL23zKDPJjs3psGzLKQ": 33
+   },
+   "all_match": true
+  },
+  "delegate_key_now": [
+   "BMT",
+   "CAKE",
+   "CARV",
+   "PAXG",
+   "PYBOBO",
+   "PYUSD",
+   "USDG",
+   "WOO"
+  ]
+ },
+ "coverage": [
+  {
+   "target": "squads_history.py",
+   "unit": "실행된 제안",
+   "expected": 112,
+   "read": 112,
+   "failed": 0,
+   "per_multisig": {
+    "2BKH1G": 3,
+    "5Hxbuf": 1,
+    "7AyrFe": 10,
+    "7MTrMJ": 1,
+    "7dmYoo": 10,
+    "8yzfAL": 2,
+    "A86dDw": 2,
+    "BGia6c": 9,
+    "Bins1K": 9,
+    "Bwp3EM": 8,
+    "BxYpch": 2,
+    "C9sTdC": 9,
+    "D9hCYg": 1,
+    "EyP54g": 4,
+    "F7itfP": 2,
+    "FXyzyV": 10,
+    "G97eJF": 10,
+    "GPuMML": 8,
+    "H3vvWh": 3,
+    "HB3boZ": 2,
+    "HrBPcY": 6
+   }
+  },
+  {
+   "target": "squads_history.py relevel",
+   "unit": "제안(139건 창)",
+   "expected": 139,
+   "read": 139,
+   "missing": []
+  },
+  {
+   "target": "read_program_settings.scan_verify",
+   "unit": "LayerZero 받기 경로(소속 확인된 상대 주소)",
+   "owned_peers": 103,
+   "with_chain": 93,
+   "recv_config_paths": 93,
+   "no_chain_by_token": {
+    "CAKE": 10
+   },
+   "oapp_registry": 22,
+   "lz_targets": 22
+  },
+  {
+   "target": "read_program_settings.scan_verify",
+   "unit": "NTT 중계기 상대 주소(토큰별: 관리자 상대 수 / 중계기 상대 수)",
+   "per_token": {
+    "AAVE": [
+     1,
+     1
+    ],
+    "BILL": [
+     1,
+     1
+    ],
+    "BIO": [
+     3,
+     3
+    ],
+    "CHIP": [
+     1,
+     1
+    ],
+    "GEOD": [
+     1,
+     1
+    ],
+    "REZ": [
+     1,
+     1
+    ],
+    "WCT": [
+     3,
+     3
+    ]
+   },
+   "zero_tpeer": []
+  },
+  {
+   "target": "oft_paths.py",
+   "unit": "OFT 설정",
+   "expected": 22,
+   "read": 22,
+   "shape_unknown": {
+    "admin": [
+     "ORDER",
+     "USDS"
+    ],
+    "delegate": [
+     "ORDER",
+     "USDS"
+    ]
+   }
+  },
+  {
+   "target": "recheck_events_20261130.py",
+   "unit": "사건",
+   "expected": 42,
+   "read": 42,
+   "unread": 0,
+   "verdicts": {
+    "발행 합 ≥ 증가(차이는 소각일 수 있음, 소각 미대조)": 9,
+    "미대조(거래 많음)": 12,
+    "일치": 19,
+    "일치(발행 쪽)": 2
+   }
+  },
+  {
+   "target": "squads_ws(메인넷 감시)",
+   "unit": "구독",
+   "expected": 176,
+   "log_176_ok": true,
+   "mints": 99,
+   "token_multisigs": 15,
+   "programs": 37
+  }
+ ]
+}

@@ -1,0 +1,2 @@
+  장면 3: 공급량 50% 추가 발행(1,687,500개): https://explorer.solana.com/tx/5oRgindo4AseT4naZvg3DZkMVRJUhsGQ8uxkV8APmdWoAn4f1W1gPgmA9NpUmdvEKHjLBDq4FHpY3Hrt574F8FD3?cluster=devnet
+보냄 완료 18:41:02

@@ -1,0 +1,45 @@
+{
+ "run_at": "2026-12-01T16:54:17+09:00",
+ "mint": "5ZKvJDK6ALKEAVEFP1snw7nMN1zxMS4hUwJfKt1Q8rH2",
+ "squads": "5gM7LLDE6omH7RdNCW11HfRFhjNFZHPZqx6mHe3WgbTC",
+ "vault": "E4GkTMbU6LDJ8mNAjm2YJGmgB62q4HbTu7AZsZToS3US",
+ "resumed": 8,
+ "before_exec": {
+  "index": 8,
+  "effects": [
+   {
+    "t": "mint_auth",
+    "mint": "5ZKvJDK6ALKEAVEFP1snw7nMN1zxMS4hUwJfKt1Q8rH2",
+    "field": "mintAuthority",
+    "new": "CXQrJzFYC1fGbg3i22kDVRguE2yXovN11jf3iHAzyHWj"
+   }
+  ],
+  "sim": {
+   "at": 1796111659,
+   "ok": true,
+   "err": null,
+   "payer": "후보 4번째(EgAJ…)",
+   "post": {
+    "checked": 1,
+    "same": 1,
+    "diff": []
+   }
+  }
+ },
+ "actual_after_exec": "CXQrJzFYC1fGbg3i22kDVRguE2yXovN11jf3iHAzyHWj",
+ "after_exec_resim": {
+  "at": 1796111673,
+  "ok": false,
+  "err": "명령 1번째 Custom 4",
+  "payer": "후보 4번째(EgAJ…)",
+  "log": "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 242 of 200000 compute units / Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA failed: custom program error: 0x4"
+ },
+ "restored": true,
+ "result": {
+  "sim_ok_before": true,
+  "sim_post_matches_preview": true,
+  "actual_equals_sim": true,
+  "resim_fails_after_exec": true,
+  "restored": true
+ }
+}

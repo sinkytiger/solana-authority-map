@@ -1,0 +1,1 @@
+  장면: 발행 권한을 B(1/5)로 넘기자는 제안(제안 #1): https://explorer.solana.com/tx/52K8AjBuSKrWjbY2Da4qyfoR6nEWdwcPZ27kTcpZVsZXa2RnpMPEKgrpVsAxQwte1Y5Kk7ipWBtWdMVkmDvErvgd?cluster=devnet

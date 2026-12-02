@@ -1,0 +1,110 @@
+{
+ "auditor": "independent_subagent",
+ "auditor_note": "general-purpose 서브에이전트 1개(OFT 관리자 미리보기·SOON 문장 담당), 산출물을 쓰지 않은 에이전트. 메인넷 RPC 9회(모의 실행 4회 포함, 보낸 거래 없음). 지적 7건은 체인·코드로 직접 다시 확인",
+ "date": "2026-12-01",
+ "claims": [
+  {
+   "file": "발표 prewarn 노트",
+   "text": "SOON 제안 3건 … 실행되면 SOON의 최소 서명이 3명에서 1명(공개 소스 기준 해석). 실행될지는 알 수 없음",
+   "type": "과장·누락",
+   "verdict": "fixed",
+   "finding": "A1",
+   "recheck": "체인 직접: #6~#8 Active·승인 0·거부 1(만든 HSdg5A), 위임자 명령 계정 순서 다름. 감사자 sim_soon.py를 읽고 다시 돌려 3건 모두 Custom 2012 ConstraintAddress. 순서를 고친 sim_soon2.py는 성공(관리자·위임자 → Ae8HGs). #9 Executed 2026-01-04 22:37·승인 3. 지금 관리자·위임자 Au79(H3vv 금고 0)",
+   "fix": "「승인 0, 만든 사람의 거부 1 … 내용대로면 3명→1명이지만 계정 순서가 달라 이대로는 실행 실패(메인넷 모의 실행) … 미리보기도 적고 치명으로 올리지 않음 … 같은 변경은 2026-01-04 다른 제안으로 실행, 지금 관리자·위임자는 다시 이 Squads」. 코드: read_proposals.lz_delegate_accounts로 계정 순서 점검, build_dashboard.will_fail이면 치명 안 올림"
+  },
+  {
+   "file": "조사/개선_20261201_미리보기_지연.md 34행",
+   "text": "SOON: 3건 모두 3명 → 1명 … 대시보드 등급 칸은 치명",
+   "type": "누락",
+   "verdict": "fixed",
+   "finding": "A2",
+   "recheck": "A1과 같음. 대시보드 치명 3개가 #6~#8이었음(13:26판)",
+   "fix": "모의 실행 실패·#9 실행·지금 상태·계정 순서 점검 추가를 적고, 감사 전 치명 표시는 과장이었다고 적음. 13:49판 등급 칸은 높음"
+  },
+  {
+   "file": "발표 prewarn 노트",
+   "text": "받기 검증자 설정 제안이면 … 최소 서명이 몇 명이 되는지 다시 셉니다",
+   "type": "사실 오류(경미)",
+   "verdict": "fixed",
+   "finding": "A3",
+   "recheck": "_apply_effect lz_recv_uln 가지는 메모만 붙임(코드 읽음)",
+   "fix": "「받기 검증자 설정 제안은 실행되면 필요한 검증자 수를 따로 적습니다」로 나눔"
+  },
+  {
+   "file": "README 16행·dashboard_template 79행·prewarn 노트",
+   "text": "OFT 관리자·LayerZero 위임자 변경을 적용",
+   "type": "한정 빠짐",
+   "verdict": "fixed",
+   "finding": "A4",
+   "recheck": "OFT2 형식 OFTStore 19·OftConfig 3(CARV·ENA·USDE). oft_admin은 OFTStore만 반영, set_oft_config 위임자는 형식을 안 봤음(감사 미대조 항목)",
+   "fix": "README·템플릿에 「set_oft_config는 OFTStore 형식만(OftConfig CARV·ENA·USDE는 메모만)」. 코드: set_oft_config 위임자도 OFTStore만 반영(via 표시), 시험 추가. prewarn 노트는 길이 때문에 형식 한정을 넣지 않음(README·대시보드에 있음)"
+  },
+  {
+   "file": "발표 limits·prewarn 노트",
+   "text": "계산하지 않는 것 목록",
+   "type": "누락·문서 사이 불일치",
+   "verdict": "fixed",
+   "finding": "A5",
+   "recheck": "README·대시보드·개선 문서와 비교",
+   "fix": "limits: 「OFT 기타 설정은 빼고, 명령이 성공할지는 OFT 위임자 계정 순서만 본다」. prewarn 노트: 「OFT 관리자·위임자 외의 OFT 설정」"
+  },
+  {
+   "file": "dashboard_template 79행",
+   "text": "미리보기로 최소 서명이 1명이 되는 제안은 등급 칸을 치명",
+   "type": "표현 부정확·기준 불일치",
+   "verdict": "fixed",
+   "finding": "A6",
+   "recheck": "proposals_table 조건은 2명 이상→1명만, 받기 검증자 1곳은 사전 경보에만 반영(코드)",
+   "fix": "코드를 맞춤: build_dashboard.preview_critical을 사전 경보와 등급 칸이 같이 씀(받기 검증자 1곳 포함, 실패할 제안 제외). 템플릿 문장도 그 기준으로"
+  },
+  {
+   "file": "개선 문서 20행·prewarn 노트·영상 자막",
+   "text": "18건 중 4건이 여기에 든다 / 권한·구성 변경 14건",
+   "type": "분류 표현(경미)",
+   "verdict": "fixed",
+   "finding": "A7",
+   "recheck": "13:49 대시보드 굵은 줄 14, 없는 4건 RENDER #278·CAKE 배치 #315·CPOOL #10·SOON #5",
+   "fix": "「계산할 변경이 없는 4건이 이런 제안」, 「계산할 수 있는 변경이 든 14건」(발표·영상 자막·검토 스크립트)"
+  }
+ ],
+ "supported": [
+  "set_oft_config 0 Admin·1 Delegate 해독(devtools 원문·모의 실행 결과 일치)",
+  "SOON 최소 서명 3명(업그레이드·관리자 경로 모두 H3vv 3/5)",
+  "Ae8HGs 곡선 위 키(시스템 소유, 데이터 0바이트)",
+  "#6~#8 명령 데이터 같음, 상태 시각 2025-12-30 19:28/21:06/21:13",
+  "18/14/4 건수",
+  "test_effects_oft_set_config·test_soon_admin_and_delegate_to_key 내용"
+ ],
+ "coverage": [
+  {
+   "target": "감사 대상 문장",
+   "expected": 5,
+   "read": 5
+  },
+  {
+   "target": "SOON 제안 #6~#9 체인 읽기",
+   "expected": 4,
+   "read": 4
+  },
+  {
+   "target": "모의 실행(#6~#8 원래 순서, 고친 순서)",
+   "expected": 4,
+   "read": 4
+  },
+  {
+   "target": "진행 중 높음·중간 제안 중 미리보기",
+   "expected": 14,
+   "read": 14
+  }
+ ],
+ "not_checked": [
+  "#9 변경을 누가·언제 되돌렸는지(서명 이력 안 읽음)",
+  "OftConfig 형식(CARV·ENA·USDE) 프로그램의 set_oft_config 열거형(코드는 이제 반영하지 않음)",
+  "프로그램이 다시 배포되면 모의 실행 결과가 달라질 수 있음(업그레이드 권한도 같은 Squads 3/5)"
+ ],
+ "numbers": {
+  "script": "점검/review_numbers_20261201.py",
+  "n": 79,
+  "mismatch": 0
+ }
+}

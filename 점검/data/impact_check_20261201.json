@@ -1,0 +1,498 @@
+{
+ "taken_at": "2026-12-01T18:04:29+09:00",
+ "uln_decode": {
+  "proposals": 11,
+  "decoded": 11,
+  "closed": 0,
+  "need_none_default": 4,
+  "compared": 5,
+  "mismatch": 0,
+  "rows": [
+   {
+    "oapp": "D2hZiYnFqNS9YgNRoDtK7zajKjxc68139niZ1MmD8aae",
+    "chain": "이더리움",
+    "index": 115,
+    "proposal_need": 4,
+    "chain_need": 4,
+    "match": true
+   },
+   {
+    "oapp": "4x3oQtX4MhjTKGBeXDZbtTSLZ9cUWo5waN2UChAuthtS",
+    "chain": "이더리움",
+    "index": 118,
+    "proposal_need": 4,
+    "chain_need": 4,
+    "match": true
+   },
+   {
+    "oapp": "D2hZiYnFqNS9YgNRoDtK7zajKjxc68139niZ1MmD8aae",
+    "chain": "이더리움",
+    "index": 122,
+    "proposal_need": 4,
+    "chain_need": 4,
+    "match": true
+   },
+   {
+    "oapp": "9SBbd5mXvCimWXpggkE8PJpXMjBddDhWWZY1eW1BhvUF",
+    "chain": "robinhood",
+    "index": 33,
+    "proposal_need": 2,
+    "chain_need": 2,
+    "match": true
+   },
+   {
+    "oapp": "Hd6dAx5G2SJ1cxyXJvvaXdfCgn9mYLfvAcPYk9xXy2Gt",
+    "chain": "베이스",
+    "index": 35,
+    "proposal_need": 4,
+    "chain_need": 4,
+    "match": true
+   }
+  ],
+  "decoded_rows": [
+   {
+    "multisig": "7AyrFeSL72DCB98knQh33hHre1sUmBAQodwmHfX5qP7D",
+    "index": 115,
+    "status": "해독",
+    "t": "lz_recv_uln",
+    "oapp": "D2hZiYnFqNS9YgNRoDtK7zajKjxc68139niZ1MmD8aae",
+    "eid": 30101,
+    "chain": "이더리움",
+    "need": 4
+   },
+   {
+    "multisig": "7AyrFeSL72DCB98knQh33hHre1sUmBAQodwmHfX5qP7D",
+    "index": 118,
+    "status": "해독",
+    "t": "lz_recv_uln",
+    "oapp": "4x3oQtX4MhjTKGBeXDZbtTSLZ9cUWo5waN2UChAuthtS",
+    "eid": 30101,
+    "chain": "이더리움",
+    "need": 4
+   },
+   {
+    "multisig": "7AyrFeSL72DCB98knQh33hHre1sUmBAQodwmHfX5qP7D",
+    "index": 120,
+    "status": "해독",
+    "t": "lz_recv_uln",
+    "oapp": "D27Yp9iR2UAgD8BkBbWrHeK6MooSQu353NJm3SVmEvXw",
+    "eid": 30101,
+    "chain": "이더리움",
+    "need": 4
+   },
+   {
+    "multisig": "7AyrFeSL72DCB98knQh33hHre1sUmBAQodwmHfX5qP7D",
+    "index": 122,
+    "status": "해독",
+    "t": "lz_recv_uln",
+    "oapp": "D2hZiYnFqNS9YgNRoDtK7zajKjxc68139niZ1MmD8aae",
+    "eid": 30101,
+    "chain": "이더리움",
+    "need": 4
+   },
+   {
+    "multisig": "7dmYoorhTDsz85mEbYpg7vzGXf48kcCe7bT15RP437bi",
+    "index": 33,
+    "status": "해독",
+    "t": "lz_recv_uln",
+    "oapp": "9SBbd5mXvCimWXpggkE8PJpXMjBddDhWWZY1eW1BhvUF",
+    "eid": 30416,
+    "chain": "robinhood",
+    "need": 2
+   },
+   {
+    "multisig": "8yzfALr4rnNxVtmy26Up538EQEon7s9qTbareCUv465k",
+    "index": 6,
+    "status": "해독",
+    "t": "lz_recv_uln",
+    "oapp": "CBWft1bvyCX3UEVtN4FQMfYSAUoUVY7VCz9vK1mXo6rR",
+    "eid": 30184,
+    "chain": "베이스",
+    "need": null
+   },
+   {
+    "multisig": "8yzfALr4rnNxVtmy26Up538EQEon7s9qTbareCUv465k",
+    "index": 7,
+    "status": "해독",
+    "t": "lz_recv_uln",
+    "oapp": "CBWft1bvyCX3UEVtN4FQMfYSAUoUVY7VCz9vK1mXo6rR",
+    "eid": 30102,
+    "chain": "BNB 체인",
+    "need": null
+   },
+   {
+    "multisig": "G97eJFX7rsdYRUQDWyV75Y9paLKwGKeAReBncRSTqBSs",
+    "index": 35,
+    "status": "해독",
+    "t": "lz_recv_uln",
+    "oapp": "Hd6dAx5G2SJ1cxyXJvvaXdfCgn9mYLfvAcPYk9xXy2Gt",
+    "eid": 30184,
+    "chain": "베이스",
+    "need": 4
+   },
+   {
+    "multisig": "G97eJFX7rsdYRUQDWyV75Y9paLKwGKeAReBncRSTqBSs",
+    "index": 39,
+    "status": "해독",
+    "t": "lz_recv_uln",
+    "oapp": "4vtygiW28PhEuk78dMJpZMLwRFqcFPicztrWtMuEJzLF",
+    "eid": 30184,
+    "chain": "베이스",
+    "need": 4
+   },
+   {
+    "multisig": "GPuMML3FeJXTr948CvTwSYANHm74RSW5iUibw5T6vSfa",
+    "index": 61,
+    "status": "해독",
+    "t": "lz_recv_uln",
+    "oapp": "Gy6X83nN8ENZhfzZ6yjRoYwDSk4QMg3x5dNv8b2RhvdG",
+    "eid": 30101,
+    "chain": "이더리움",
+    "need": null
+   },
+   {
+    "multisig": "GPuMML3FeJXTr948CvTwSYANHm74RSW5iUibw5T6vSfa",
+    "index": 66,
+    "status": "해독",
+    "t": "lz_recv_uln",
+    "oapp": "Gy6X83nN8ENZhfzZ6yjRoYwDSk4QMg3x5dNv8b2RhvdG",
+    "eid": 30106,
+    "chain": "아발란체",
+    "need": null
+   }
+  ]
+ },
+ "live_preview": [
+  {
+   "multisig": "7dmYoorhTDsz85mEbYpg7vzGXf48kcCe7bT15RP437bi",
+   "index": 26,
+   "status": "Active",
+   "approved": 1,
+   "rejected": 0,
+   "level": "높음",
+   "will_fail": false,
+   "critical": false,
+   "lines": [
+    "LayerZero CHZ OFT: 받기 검증자(DVN) 설정 robinhood 경로(set_config)"
+   ],
+   "impact": "실행되면 최소 서명 CHZ 2명 그대로, INTER 2명 그대로, JUV 2명 그대로 (CHZ robinhood 받기 검증자 필요 2곳)",
+   "rows": [
+    {
+     "symbol": "CHZ",
+     "before": 2,
+     "after": 2
+    },
+    {
+     "symbol": "INTER",
+     "before": 2,
+     "after": 2
+    },
+    {
+     "symbol": "JUV",
+     "before": 2,
+     "after": 2
+    }
+   ]
+  },
+  {
+   "multisig": "8yzfALr4rnNxVtmy26Up538EQEon7s9qTbareCUv465k",
+   "index": 5,
+   "status": "Active",
+   "approved": 4,
+   "rejected": 0,
+   "level": "높음",
+   "will_fail": false,
+   "critical": false,
+   "lines": [
+    "멀티시그 구성원 제거",
+    "멀티시그 승인 기준 변경 → 4"
+   ],
+   "impact": "실행되면 최소 서명 HOME 5명 → 4명 (구성 Squads 5/8 → Squads 4/7)",
+   "rows": [
+    {
+     "symbol": "HOME",
+     "before": 5,
+     "after": 4
+    }
+   ]
+  },
+  {
+   "multisig": "BQsDWkL417U4tVE2sDnPks469pKdm6YzFgKH77doiEjF",
+   "index": 100,
+   "status": "Active",
+   "approved": 0,
+   "rejected": 0,
+   "level": "높음",
+   "will_fail": false,
+   "critical": false,
+   "lines": [
+    "멀티시그 구성원 제거 × 4",
+    "멀티시그 구성원 추가 × 3"
+   ],
+   "impact": "실행되면 최소 서명 ORCA 6명 그대로",
+   "rows": [
+    {
+     "symbol": "ORCA",
+     "before": 6,
+     "after": 6
+    }
+   ]
+  },
+  {
+   "multisig": "BQsDWkL417U4tVE2sDnPks469pKdm6YzFgKH77doiEjF",
+   "index": 101,
+   "status": "Active",
+   "approved": 0,
+   "rejected": 0,
+   "level": "높음",
+   "will_fail": false,
+   "critical": false,
+   "lines": [
+    "멀티시그 구성원 제거 × 4",
+    "멀티시그 구성원 추가 × 3"
+   ],
+   "impact": "실행되면 최소 서명 ORCA 6명 그대로",
+   "rows": [
+    {
+     "symbol": "ORCA",
+     "before": 6,
+     "after": 6
+    }
+   ]
+  },
+  {
+   "multisig": "BQsDWkL417U4tVE2sDnPks469pKdm6YzFgKH77doiEjF",
+   "index": 102,
+   "status": "Active",
+   "approved": 2,
+   "rejected": 0,
+   "level": "높음",
+   "will_fail": false,
+   "critical": false,
+   "lines": [
+    "멀티시그 구성원 제거 × 4",
+    "멀티시그 구성원 추가 × 3"
+   ],
+   "impact": "실행되면 최소 서명 ORCA 6명 그대로",
+   "rows": [
+    {
+     "symbol": "ORCA",
+     "before": 6,
+     "after": 6
+    }
+   ]
+  },
+  {
+   "multisig": "F7itfPsEQcprTYTbz41QGNW4BXMVGhhYBymgxUjXjRSL",
+   "index": 21,
+   "status": "Active",
+   "approved": 2,
+   "rejected": 0,
+   "level": "높음",
+   "will_fail": false,
+   "critical": false,
+   "lines": [
+    "멀티시그 구성원 제거"
+   ],
+   "impact": "실행되면 최소 서명 WCT 4명 그대로 (구성 Squads 4/6 → Squads 4/5)",
+   "rows": [
+    {
+     "symbol": "WCT",
+     "before": 4,
+     "after": 4
+    }
+   ]
+  },
+  {
+   "multisig": "F7itfPsEQcprTYTbz41QGNW4BXMVGhhYBymgxUjXjRSL",
+   "index": 22,
+   "status": "Active",
+   "approved": 2,
+   "rejected": 0,
+   "level": "높음",
+   "will_fail": false,
+   "critical": false,
+   "lines": [
+    "멀티시그 구성원 추가"
+   ],
+   "impact": "실행되면 최소 서명 WCT 4명 그대로 (구성 Squads 4/6 → Squads 4/7)",
+   "rows": [
+    {
+     "symbol": "WCT",
+     "before": 4,
+     "after": 4
+    }
+   ]
+  },
+  {
+   "multisig": "F7itfPsEQcprTYTbz41QGNW4BXMVGhhYBymgxUjXjRSL",
+   "index": 23,
+   "status": "Active",
+   "approved": 0,
+   "rejected": 1,
+   "level": "높음",
+   "will_fail": false,
+   "critical": false,
+   "lines": [
+    "멀티시그 구성원 추가"
+   ],
+   "impact": "실행되면 최소 서명 WCT 4명 그대로 (구성 Squads 4/6 → Squads 4/7)",
+   "rows": [
+    {
+     "symbol": "WCT",
+     "before": 4,
+     "after": 4
+    }
+   ]
+  },
+  {
+   "multisig": "GPuMML3FeJXTr948CvTwSYANHm74RSW5iUibw5T6vSfa",
+   "index": 59,
+   "status": "Active",
+   "approved": 2,
+   "rejected": 0,
+   "level": "높음",
+   "will_fail": false,
+   "critical": false,
+   "lines": [
+    "멀티시그 구성원 추가"
+   ],
+   "impact": "실행되면 최소 서명 APE 3명 그대로 (구성 Squads 3/7 → Squads 3/8)",
+   "rows": [
+    {
+     "symbol": "APE",
+     "before": 3,
+     "after": 3
+    }
+   ]
+  },
+  {
+   "multisig": "H3vvWhKW6xPn9JVg8HMGPduSwciWRRadFTFjkUFAibud",
+   "index": 6,
+   "status": "Active",
+   "approved": 0,
+   "rejected": 1,
+   "level": "높음",
+   "will_fail": true,
+   "critical": false,
+   "lines": [
+    "프로그램 SOON LayerZero OFT(SOON): OFT 설정 변경(관리자 포함)(set_oft_config) × 2"
+   ],
+   "impact": "내용대로라면 최소 서명 SOON 3명 → 1명 (위임자 변경 명령의 계정 목록이 LayerZero 엔드포인트가 받는 순서와 달라 이대로 실행하면 거래 전체가 실패한다)",
+   "rows": [
+    {
+     "symbol": "SOON",
+     "before": 3,
+     "after": 1
+    }
+   ]
+  },
+  {
+   "multisig": "H3vvWhKW6xPn9JVg8HMGPduSwciWRRadFTFjkUFAibud",
+   "index": 7,
+   "status": "Active",
+   "approved": 0,
+   "rejected": 1,
+   "level": "높음",
+   "will_fail": true,
+   "critical": false,
+   "lines": [
+    "프로그램 SOON LayerZero OFT(SOON): OFT 설정 변경(관리자 포함)(set_oft_config) × 2"
+   ],
+   "impact": "내용대로라면 최소 서명 SOON 3명 → 1명 (위임자 변경 명령의 계정 목록이 LayerZero 엔드포인트가 받는 순서와 달라 이대로 실행하면 거래 전체가 실패한다)",
+   "rows": [
+    {
+     "symbol": "SOON",
+     "before": 3,
+     "after": 1
+    }
+   ]
+  },
+  {
+   "multisig": "H3vvWhKW6xPn9JVg8HMGPduSwciWRRadFTFjkUFAibud",
+   "index": 8,
+   "status": "Active",
+   "approved": 0,
+   "rejected": 1,
+   "level": "높음",
+   "will_fail": true,
+   "critical": false,
+   "lines": [
+    "프로그램 SOON LayerZero OFT(SOON): OFT 설정 변경(관리자 포함)(set_oft_config) × 2"
+   ],
+   "impact": "내용대로라면 최소 서명 SOON 3명 → 1명 (위임자 변경 명령의 계정 목록이 LayerZero 엔드포인트가 받는 순서와 달라 이대로 실행하면 거래 전체가 실패한다)",
+   "rows": [
+    {
+     "symbol": "SOON",
+     "before": 3,
+     "after": 1
+    }
+   ]
+  },
+  {
+   "multisig": "HB3boZwyCUmjCo2uPWfVS2WKYmdgGv2XVpRgUaX5CkxC",
+   "index": 3,
+   "status": "Active",
+   "approved": 1,
+   "rejected": 0,
+   "level": "높음",
+   "will_fail": false,
+   "critical": false,
+   "lines": [
+    "멀티시그 구성원 제거",
+    "멀티시그 구성원 추가"
+   ],
+   "impact": "실행되면 최소 서명 ZAMA 4명 그대로",
+   "rows": [
+    {
+     "symbol": "ZAMA",
+     "before": 4,
+     "after": 4
+    }
+   ]
+  },
+  {
+   "multisig": "HB3boZwyCUmjCo2uPWfVS2WKYmdgGv2XVpRgUaX5CkxC",
+   "index": 4,
+   "status": "Active",
+   "approved": 1,
+   "rejected": 0,
+   "level": "높음",
+   "will_fail": false,
+   "critical": false,
+   "lines": [
+    "멀티시그 구성원 제거",
+    "멀티시그 구성원 추가"
+   ],
+   "impact": "실행되면 최소 서명 ZAMA 4명 그대로",
+   "rows": [
+    {
+     "symbol": "ZAMA",
+     "before": 4,
+     "after": 4
+    }
+   ]
+  },
+  {
+   "multisig": "HB3boZwyCUmjCo2uPWfVS2WKYmdgGv2XVpRgUaX5CkxC",
+   "index": 5,
+   "status": "Active",
+   "approved": 1,
+   "rejected": 0,
+   "level": "높음",
+   "will_fail": false,
+   "critical": false,
+   "lines": [
+    "멀티시그 구성원 추가"
+   ],
+   "impact": "실행되면 최소 서명 ZAMA 4명 그대로 (구성 Squads 4/6 → Squads 4/7)",
+   "rows": [
+    {
+     "symbol": "ZAMA",
+     "before": 4,
+     "after": 4
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+DEMO 토큰 5ZKvJDK6ALKEAVEFP1snw7nMN1zxMS4hUwJfKt1Q8rH2
+  발행 권한 멀티시그 A(3/5) / 동결 권한 멀티시그 A(3/5) / 공급량 2,250,000
+2026-11-20T15:12:41+09:00 기준 상태 저장 (민트 1, 내장 멀티시그 2, Squads 0)
+  장면 1: 발행 권한 A(3/5) → B(1/5): https://explorer.solana.com/tx/WBYNzipYFJumDUsCPrn9ucUJmSgdLyYFhZbekict7UTCQVhvWsTm5yeyUgn6Sr3H8DtUibXV7p1o11yEiXZTqHP?cluster=devnet
+  검토 자료: event-20261120-151251-DEMO-b4e2f8.html
+2026-11-20T15:12:51+09:00 비교 완료: 사건 1건 (이전 2026-11-20T15:12:41+09:00)
+[치명] DEMO: 추가 발행 권한 보유자 변경 → 1명 서명으로 실행되는 멀티시그(1/5)로 넘어감 (7Mdf4F…e8yb → CXQrJz…yHWj) / 새 보유자 유형: spl_multisig 1/5
+  2026-11-20T15:12:51+09:00 · DAXA 모범사례 제4조④: 관리계정 통제권 이전·추가 등으로 동일성을 잃을 우려가 있으면 인지 시점에 지체없이 거래지원 심사 개시 → 검토 대상
+  알림 설정 없음(.env) → 화면에만 표시
+  장면 2: 동결 권한 A(3/5) → 키 하나: https://explorer.solana.com/tx/2h1geuQhSSkeErhejpGueKPUmgddd8ZLZgRUw8wH2buyLXf64fGURyYA7YTucYgotTThBkLmk15zkjvZ9RypLWza?cluster=devnet
+  검토 자료: event-20261120-151310-DEMO-14c23b.html
+2026-11-20T15:13:10+09:00 비교 완료: 사건 1건 (이전 2026-11-20T15:12:51+09:00)
+[치명] DEMO: 동결 권한 보유자 변경 → 키 하나로 넘어감 (7Mdf4F…e8yb → GSMJip…M8zW) / 새 보유자 유형: key
+  2026-11-20T15:13:10+09:00 · DAXA 모범사례 제4조④: 관리계정 통제권 이전·추가 등으로 동일성을 잃을 우려가 있으면 인지 시점에 지체없이 거래지원 심사 개시 → 검토 대상
+  알림 설정 없음(.env) → 화면에만 표시
+  장면 3: 공급량 50% 추가 발행(1,125,000개): https://explorer.solana.com/tx/5oBAD2KuGDjJ5LVjShjDKdgrjFz1VkY7YMZXV6TBvtKjBPVmGfihurtEb5Qtn8xHKfrTqMbgmZZEhR5MQk914DH4?cluster=devnet
+  검토 자료: event-20261120-151330-DEMO-2a8594.html
+2026-11-20T15:13:30+09:00 비교 완료: 사건 1건 (이전 2026-11-20T15:13:10+09:00)
+[치명] DEMO: 공급량 한 번에 50.0% 증가(대량 발행) (2,250,000 → 3,375,000)
+  2026-11-20T15:13:30+09:00 · DAXA 모범사례 제4조①1가·제11조①1호·③: 공시 없이 발행량을 바꾼 것인지 확인, 해당(가능성 포함)하면 거래유의종목 지정 검토(긴급하면 우선 지정 가능)
+  알림 설정 없음(.env) → 화면에만 표시
+  되돌리기: mintAuthority → A(3/5): https://explorer.solana.com/tx/2fh1HDGUgFmx81kNneptitvuLHU1syNBYegMwb94XJ47vaVR8C1dhtcz9TSZ6GnTYvKS3HupcWMkT4JPCoRJsdYK?cluster=devnet
+  되돌리기: freezeAuthority → A(3/5): https://explorer.solana.com/tx/5hMdYiAymyFoVubTs7NJs6pffDwy7gL5jyCv55pKmYENWQtGgAs2iU2VWH7ybBaWiJtXqYCSLrZJFJeKQ4ew23Sm?cluster=devnet
+DEMO 토큰 5ZKvJDK6ALKEAVEFP1snw7nMN1zxMS4hUwJfKt1Q8rH2
+  발행 권한 멀티시그 A(3/5) / 동결 권한 멀티시그 A(3/5) / 공급량 3,375,000
+2026-11-20T15:13:59+09:00 비교 완료: 사건 2건 (이전 2026-11-20T15:13:30+09:00)
+[중간] DEMO: 추가 발행 권한 보유자 변경 (필요 서명 1명 → 3명) (CXQrJz…yHWj → 7Mdf4F…e8yb) / 새 보유자 유형: spl_multisig 3/5
+  2026-11-20T15:13:59+09:00 · DAXA 모범사례 제4조④ 관련(이 도구의 분류: 기록·알림): 통제권 이전이지만 필요 서명 수는 늘어남. 동일성 상실 우려 여부는 담당자 판단
+[중간] DEMO: 동결 권한 보유자 변경 (필요 서명 1명 → 3명) (GSMJip…M8zW → 7Mdf4F…e8yb) / 새 보유자 유형: spl_multisig 3/5
+  2026-11-20T15:13:59+09:00 · DAXA 모범사례 제4조④ 관련(이 도구의 분류: 기록·알림): 통제권 이전이지만 필요 서명 수는 늘어남. 동일성 상실 우려 여부는 담당자 판단
+  알림 설정 없음(.env) → 화면에만 표시

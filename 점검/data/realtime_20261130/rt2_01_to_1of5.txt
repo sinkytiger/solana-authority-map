@@ -1,0 +1,2 @@
+  장면 1: 발행 권한 A(3/5) → B(1/5): https://explorer.solana.com/tx/2HwutDigikMrD6bpjCXh3bEdCTgE6wCe9UyHNngagW9iNXfFaAR1mNARxXmwTiw5juxoQ3MpuDKXqiYY142o6scG?cluster=devnet
+보냄 완료 18:40:53

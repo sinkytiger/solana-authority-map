@@ -1,0 +1,6 @@
+대상 민트 99개 (상장 종목 99행)
+민트 해독 99행, jsonParsed↔원본 불일치 0건
+권한 주소 69개 판별: Counter({'pda': 49, 'spl_multisig': 15, 'key': 4, 'burned': 1})
+최근 거래 정보 재사용 66개
+RPC 호출 수: {'getMultipleAccounts': 3, 'getSignaturesForAddress': 2, 'getTransaction': 10}
+저장: data/mints.json, data/authorities.json, data/mismatches.json

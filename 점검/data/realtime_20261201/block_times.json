@@ -1,0 +1,38 @@
+{
+ "01_to_squads.txt": {
+  "sig": "2xTpWYqzviTmBA5bNDvU1fiajhzeRc3v4K2hSG2TZJKU1tC8rU5kh8YCKVPSYFxxgqMoXy1tCsuMUK3xKM1BeHwZ",
+  "sent": "10:08:32",
+  "block_time": "10:08:31",
+  "err": null
+ },
+ "02_propose.txt": {
+  "sig": "5wBQMMU7adp7tvkG511WCSWCKoVEay3jbvNyNkD1hBfnjZ4wfhtUhzNFMUao6iNZgbJzWA6ymR6Gk9ScYm7eSxDb",
+  "sent": "10:08:52",
+  "block_time": "10:08:52",
+  "err": null
+ },
+ "03_approve1.txt": {
+  "sig": "4THbsvDKh9z4uH3Zn5F5Q6Pc1VuxVPNpbm1FdTp39B2Q6fvgwhUPvB47WJJ4gDBWjMh8fbcEH9Lib6D2gbhr7sqe",
+  "sent": "10:09:21",
+  "block_time": "10:09:20",
+  "err": null
+ },
+ "04_approve2.txt": {
+  "sig": "4RJ8McA8iRq65knvZStEKUDbqVei2LgfCxfFXLaHMBibN4bizBaMZCTGfewXYdsXhBbYo3KN79NWUf8KNdp28763",
+  "sent": "10:09:40",
+  "block_time": "10:09:39",
+  "err": null
+ },
+ "05_execute.txt": {
+  "sig": "cnCt2omJHJXhrggZezbxF6rfKmLWYyedhiG6d4UE1NZwJFeNnRJLR3YjkvwW6CmNrGEgZXjEKp269fsisX5dk2b",
+  "sent": "10:10:15",
+  "block_time": "10:10:15",
+  "err": null
+ },
+ "06_back.txt": {
+  "sig": "NrBf6mBZT43to8hwULyRiE9vhNsUFhuSGjqZVX1Jnorim7GZXcfXYbWH7u6QF5FRq9kMKM2NGZqD2DXGijaPvEh",
+  "sent": "10:10:59",
+  "block_time": "10:10:56",
+  "err": null
+ }
+}

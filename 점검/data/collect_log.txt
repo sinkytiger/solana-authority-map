@@ -1,0 +1,101 @@
+tee: data/collect_log.txt: No such file or directory
+  upbit tickers page 1: 100
+  upbit tickers page 2: 100
+  upbit tickers page 3: 100
+  upbit tickers page 4: 100
+  upbit tickers page 5: 90
+  upbit tickers page 6: 0
+upbit: 상장 361 / 매핑 343 / 미매핑 18 / id 여러 개 0
+  bithumb tickers page 1: 100
+  bithumb tickers page 2: 100
+  bithumb tickers page 3: 100
+  bithumb tickers page 4: 100
+  bithumb tickers page 5: 100
+  429 https://api.coingecko.com/api/v3/exchanges/bithumb/tickers → 60s 대기
+  bithumb tickers page 6: 0
+bithumb: 상장 482 / 매핑 481 / 미매핑 1 / id 여러 개 0
+  detail aave: ethereum
+  detail aethir: ethereum
+  detail apecoin: 
+  detail arcium: solana
+  detail audius: ethereum
+  detail basic-attention-token: ethereum
+  429 https://api.coingecko.com/api/v3/coins/billions-network → 60s 대기
+  detail billions-network: ethereum
+  detail bio-protocol: ethereum
+  detail bonk: solana
+  detail bubblemaps: solana
+  detail capybobo: the-open-network
+  detail carv: base
+  429 https://api.coingecko.com/api/v3/coins/chainlink → 60s 대기
+  detail chainlink: ethereum
+  detail chiliz: ethereum
+  detail chip-2: arbitrum-one
+  detail clearpool: ethereum
+  detail coin98: binance-smart-chain
+  detail concierge-io: ethereum
+  detail connect-token-wct: optimistic-ethereum
+  429 https://api.coingecko.com/api/v3/coins/dao-maker → 60s 대기
+  detail dao-maker: ethereum
+  detail delysium: ethereum
+  detail dogwifcoin: solana
+  detail doodles: solana
+  detail ethena: ethereum
+  detail ethena-usde: ethereum
+  detail euro-coin: ethereum
+  detail flock-2: base
+  429 https://api.coingecko.com/api/v3/coins/fluent-network → 60s 대기
+  detail fluent-network: ethereum
+  detail frax-share: ethereum
+  detail gamercoin: ethereum
+  detail geodnet: polygon-pos
+  detail global-dollar: solana
+  detail holoworld: binance-smart-chain
+  detail home: base
+  429 https://api.coingecko.com/api/v3/coins/huma-finance → 60s 대기
+  detail huma-finance: solana
+  detail injective-protocol: ethereum
+  detail instadapp: ethereum
+  detail inter-milan-fan-token: chiliz
+  detail jupiter-exchange-solana: solana
+  detail juventus-fan-token: chiliz
+  detail metaplex: solana
+  429 https://api.coingecko.com/api/v3/coins/neopin → 60s 대기
+  detail neopin: solana
+  detail orderly-network: ethereum
+  detail pancakeswap-token: binance-smart-chain
+  detail pax-gold: ethereum
+  detail paypal-usd: ethereum
+  detail peaq-2: peaq
+  detail pocket-network: 
+  429 https://api.coingecko.com/api/v3/coins/ponke → 60s 대기
+  detail ponke: solana
+  detail pudgy-penguins: solana
+  detail pyth-network: solana
+  detail render-token: ethereum
+  detail renzo: ethereum
+  detail solstice: solana
+  detail sonic-svm: solana
+  detail soon-2: solana
+  429 https://api.coingecko.com/api/v3/coins/spx6900 → 60s 대기
+  detail spx6900: ethereum
+  detail stader: ethereum
+  detail starknet: ethereum
+  detail stepn: solana
+  detail sushi: ethereum
+  detail tether: ethereum
+  detail threshold-network-token: ethereum
+  429 https://api.coingecko.com/api/v3/coins/turbo → 60s 대기
+  detail turbo: ethereum
+  detail usd-coin: ethereum
+  detail usd1-wlfi: binance-smart-chain
+  detail usds: ethereum
+  detail useless-3: solana
+  detail virtual-protocol: ethereum
+  detail woo-network: ethereum
+  detail world-liberty-financial: ethereum
+  detail wormhole: solana
+  detail zama: ethereum
+솔라나 주소 있는 상장 종목 100개 (본래 체인이 솔라나 45개) → data/listed_solana.csv
+
+[exited with code 1]

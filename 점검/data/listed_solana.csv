@@ -1,0 +1,101 @@
+﻿symbol,name,korean_name,coin_id,exchanges,native_solana,asset_platform_id,mint,platforms
+2Z,DoubleZero,더블제로,doublezero,bithumb+upbit,True,solana,J6pQQ3FAcJQeWPPGppWRb4nM8jU3wLyYbRrLh7feMfvd,solana
+AAVE,Aave,에이브,aave,bithumb+upbit,False,ethereum,AavE1kKKnesPw4MuRJmJ9jZs9QzEE8CPxQ3ViczUDfc1,arbitrum-one|avalanche|base|binance-smart-chain|energi|ethereum|fantom|harmony-shard-0|huobi-token|hydration|near-protocol|optimistic-ethereum|polygon-pos|solana|sora
+ACS,Access Protocol,액세스프로토콜,access-protocol,bithumb+upbit,True,solana,5MAYDfq5yxtudAhtfyuMBuHZjgAbaS9tbEyEQYAhDS5y,solana
+AGI,Delysium,델리시움,delysium,bithumb,False,ethereum,8bUbe1ujsM1G3JEbBWVVCXa2widmuPdKUB2rGKMYFw7R,binance-smart-chain|ethereum|solana
+APE,ApeCoin,에이프코인,apecoin,bithumb+upbit,False,,C1MHyoTJpRTeS9AQCyspNVu2EWAYCZwmJ1jNkEArFP1f,arbitrum-one|binance-smart-chain|ethereum|hyperevm|monad|polygon-pos|robinhood|solana
+ARX,Arcium,아르키움,arcium,bithumb+upbit,True,solana,ARXwZkNAtzPfdcoqQiduJn8EPv9fKiDfGn2KyggyDrFs,binance-smart-chain|solana
+ATH,Aethir,에이셔,aethir,bithumb+upbit,False,ethereum,Dm5BxyMetG3Aq5PaG1BrG7rBYqEMtnkjvPNMExfacVk7,arbitrum-one|ethereum|solana
+AUDIO,Audius,오디우스,audius,bithumb+upbit,False,ethereum,9LzCMqDgTKYz9Drzqnpgee3SGa89up3a247ypMj2xrqM,energi|ethereum|solana
+AVA,AVA (Travala),트라발라,concierge-io,bithumb,False,ethereum,G8LfyGVsjsLzetJ5RWZVAhMo4H9cb58ET1Z6gEZJQdPM,energi|ethereum|solana
+BAT,Basic Attention,베이직어텐션토큰,basic-attention-token,bithumb+upbit,False,ethereum,EPeUFDgHRxs9xxEPVaL6kfGQvCon7jmAWKVUHuux1Tpz,avalanche|energi|ethereum|harmony-shard-0|near-protocol|polygon-pos|solana
+BILL,Billions Network,빌리언즈,billions-network,bithumb,False,ethereum,Bi11Je4MH3PpyCNiuTAepRbsA5U6DK3DJy79ZFthddX,binance-smart-chain|ethereum|mantle|solana
+BIO,Bio Protocol,바이오프로토콜,bio-protocol,bithumb+upbit,False,ethereum,bioJ9JTqW62MLz7UKHU69gtKhPpGi1BQhccj2kmSvUJ,base|binance-smart-chain|ethereum|solana
+BIRB,Moonbirds,문버드,moonbirds,bithumb+upbit,True,solana,G7vQWurMkMMm2dU3iZpXYFTHT9Biio4F4gZCrwFpKNwG,solana
+BLEND,Fluent,플루언트,fluent-network,bithumb+upbit,False,ethereum,BWsnyEa1XtsNRdgPaDoA1WVUonF7BBGZTd2zc72NQsWT,ethereum|fluent|solana
+BMT,Bubblemaps,버블맵스,bubblemaps,bithumb+upbit,True,solana,FQgtfugBdpFN7PZ6NdPrZpVLDBrPGxXesi4gVu3vErhY,binance-smart-chain|solana
+BONK,Bonk,봉크,bonk,bithumb,True,solana,DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263,aptos|arbitrum-one|binance-smart-chain|ethereum|neon-evm|polygon-pos|solana|unichain
+C98,Coin98,코인98,coin98,bithumb,False,binance-smart-chain,C98A4nkJXhpVZNAZdHUA95RpTF3T4whtQubL3YobiUX9,binance-smart-chain|ethereum|polygon-pos|solana|tomochain
+CAKE,PancakeSwap,팬케이크스왑,pancakeswap-token,bithumb,False,binance-smart-chain,4qQeZ5LwSz6HuupUu8jCtgXyW1mYQcNbFAW1sWZp89HL,aptos|arbitrum-one|base|binance-smart-chain|ethereum|linea|opbnb|polygon-zkevm|solana|zksync
+CARDS,Collector Crypt,콜렉터크립트,collector-crypt,bithumb+upbit,True,solana,CARDSccUMFKoPRZxt5vt3ksUbxEFEcnZ3H2pd3dKxYjp,solana
+CARV,CARV,카브,carv,bithumb+upbit,False,base,AFJtnuqGMaj5jAo6Pwxo28r1f7XAXXTSA8q3rG3q8b4A,arbitrum-one|base|binance-smart-chain|ethereum|solana
+CHIP,USD.AI,유에스디에이아이,chip-2,bithumb+upbit,False,arbitrum-one,chipCAT7vi5CZtbZsn9z7iMPXvFwyAnKz3QFu8XVuHm,arbitrum-one|base|ethereum|solana
+CHZ,Chiliz,칠리즈,chiliz,bithumb+upbit,False,ethereum,6eftxVbSAunVEoxUWdGhPdxg5UdsJ8Wkwy5w5YFuxouw,base|ethereum|solana
+CPOOL,Clearpool [OLD],클리어풀,clearpool,bithumb+upbit,False,ethereum,AeXrLftu8chuY4ctc6oDeG4dUx6Yr4aqeakUMFNvACdg,ethereum|solana
+DAO,DAO Maker,다오메이커,dao-maker,bithumb,False,ethereum,85aM5XJhdDeUw4MbGKM56zmWnsRyh76zUVut97uPjiCg,arbitrum-one|binance-smart-chain|ethereum|solana|step-network
+DBR,deBridge,디브릿지,debridge,bithumb,True,solana,DBRiDgJAMsM95moTzJs7M9LnkGErpbv9v6CUR1DXnUu5,solana
+DOOD,Doodles,두들즈,doodles,bithumb+upbit,True,solana,DvjbEsdca43oQcw2h3HW1CT7N3x5vRcr3QrvTUHnXvgV,binance-smart-chain|solana
+ENA,Ethena,에테나,ethena,bithumb+upbit,False,ethereum,72QvBVwpxqmheEPfaCwWSWqEFsUy3rhWt6JhQBMNTwD1,arbitrum-one|avalanche|base|blast|ethereum|fraxtal|kava|manta-pacific|mantle|metis-andromeda|mode|morph-l2|optimistic-ethereum|scroll|solana|swellchain|the-open-network|zircuit|zksync
+EURC,EURC,이유알코인,euro-coin,bithumb+upbit,False,ethereum,HzwqbKZw8HxMN6bF2yFZNrht3c2iXXzpKcFu7uBEDKtr,arc|avalanche|base|cronos|ethereum|optimistic-ethereum|plasma|solana|stellar|world-chain
+FLOCK,FLOCK,플록,flock-2,bithumb+upbit,False,base,FmysnoAQ7ifx3La6C7D9cM5tcpoTxEnakbnZPhrC2pJi,base|binance-smart-chain|ethereum|hyperevm|robinhood|solana
+FLUID,Fluid,플루이드,instadapp,bithumb+upbit,False,ethereum,DuEy8wWrzCUun5ZbbG9hkVqXqqicpTQw8gB7nEAzpCHQ,arbitrum-one|base|ethereum|plasma|polygon-pos|solana
+FRAX,Frax (prev. FXS),프랙스,frax-share,bithumb,False,ethereum,6LX8BhMQ4Sy2otmAWj7Y5sKd9YTVVUgfMsBzT6B9W7ct,arbitrum-one|avalanche|binance-smart-chain|ethereum|evmos|fantom|harmony-shard-0|moonriver|polygon-pos|polygon-zkevm|solana
+GEOD,Geodnet,지오드넷,geodnet,bithumb+upbit,False,polygon-pos,7JA5eZdCzztSfQbJvS8aVVxMFfd81Rs9VvwnocV1mKHu,polygon-pos|solana
+GHX,GamerCoin,게이머코인,gamercoin,bithumb,False,ethereum,Cy52Ts2GwSzdkhCihB5i1Vu6sApzgqktNNFyHbsdgwm7,binance-smart-chain|ethereum|solana
+GMT,GMT,스테픈,stepn,bithumb+upbit,True,solana,7i5KKsX2weiTkry7jA4ZwSuXGhs5eJBEjY8vVxR4pfRx,binance-smart-chain|ethereum|polygon-pos|solana
+GRASS,Grass,그래스,grass,bithumb,True,solana,Grass7B4RdKfBCjTKgSqnXkqjwiGvQyFbuSCUJr3XXjs,solana
+HNT,Helium,헬륨,helium,bithumb,True,solana,hntyVP6YFm1Hg25TN9WGLqM12b8TQmcknKrdu1oxWux,solana
+HOLO,Holoworld,홀로월드에이아이,holoworld,bithumb+upbit,False,binance-smart-chain,69RX85eQoEsnZvXGmLNjYcWgVkp9r2JjahVm99KbJETU,binance-smart-chain|solana
+HOME,HOME,디파이앱,home,bithumb+upbit,False,base,J3umBWqhSjd13sag1E1aUojViWvPYA5dFNyqpKuX3WXj,base|binance-smart-chain|solana
+HUMA,Huma Finance,후마파이낸스,huma-finance,bithumb+upbit,True,solana,HUMA1821qVDKta3u2ovmfDQeW2fSQouSKE8fkF44wvGw,binance-smart-chain|solana
+INJ,Injective,인젝티브,injective-protocol,bithumb+upbit,False,ethereum,1NJMqVM4PadjuzYmeB7zV7q7DV8oB3ExaQCd9x6KsLz,binance-smart-chain|cosmos|ethereum|injective|osmosis|secret|solana
+INTER,Inter Milan Fan Token,인터밀란,inter-milan-fan-token,upbit,False,chiliz,HagS3VmAuhx5QJnHcuMAJF4wwVDE58CiX5SFZCYFrVe,base|chiliz|solana
+IO,io.net,아이오넷,io,bithumb+upbit,True,solana,BZLbGTNCSFfoth2GYDtwr7e4imWzpR5jqcUuGEwr646K,solana
+JTO,Jito,지토,jito-governance-token,bithumb+upbit,True,solana,jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL,solana
+JUP,Jupiter,주피터,jupiter-exchange-solana,bithumb+upbit,True,solana,JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN,solana|unichain
+JUV,Juventus Fan Token,유벤투스,juventus-fan-token,upbit,False,chiliz,HE6bLNs16qgQo2jVSMXDSCnxQahjdVrww7qQPrHrZtEw,base|chiliz|solana
+KMNO,Kamino,카미노파이낸스,kamino,bithumb+upbit,True,solana,KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS,solana
+LAYER,Solayer,솔레이어,solayer,bithumb+upbit,True,solana,LAYER4xPpTCb3QL8S9u41EAhAX7mhBn8Q6xMTwY2Yzc,solana
+LINK,Chainlink,체인링크,chainlink,bithumb+upbit,False,ethereum,LinkhB3afbBKb2EQQu7s7umdZceV3wcvAUJhQAfQ23L,abstract|adi-chain|apechain|arbitrum-one|arc|astar|avalanche|base|berachain|binance-smart-chain|bitlayer|bittensor|bittensor-evm|blast|bob-network|botanix|bsquared-network|celo|core|corn|cronos|cronos-zkevm|energi|ethereum|etherlink|fantom|fraxtal|harmony-shard-0|hashkey-chain|hedera-hashgraph|hemi|henesys|huobi-token|hydration|hyperevm|ink|katana|klay-token|kroma|lens|linea|lisk|mantle|megaeth|merlin-chain|metal-l2|metis-andromeda|milkomeda-cardano|mint|mode|monad|moonbeam|moonriver|morph-l2|near-protocol|neo|opbnb|optimistic-ethereum|osmosis|pharos|plasma|plume-network|polygon-pos|polygon-zkevm|robinhood|ronin|rootstock|scroll|sei-v2|shibarium|solana|soneium|sonic|sora|stable|starknet|superseed|tac|taiko|tempo|unichain|wemix-network|world-chain|x-layer|xdai|xdc-network|zircuit|zksync|zora-network
+MAY,Mayflower,메이플라워,neopin,bithumb,True,solana,FJz7ptUR1FwxSHbb8Sfd5Cn6Zt4TqucJZKLqU4n66gdq,polygon-pos|solana
+ME,Magic Eden,매직에덴,magic-eden,bithumb+upbit,True,solana,MEFNBXixkEbait3xn9bkm8WsJzXtVsaJEn4c8Sam21u,solana
+MET,Meteora,메테오라,meteora,bithumb+upbit,True,solana,METvsvVRapdj9cFLzq4Tr43xK4tAjQfwX76z3n6mWQL,solana
+META,MetaDAO,메타다오,meta-2-2,bithumb+upbit,True,solana,METAwkXcqyXKy1AtsSgJ8JiUHwGCafnZL38n3vYmeta,solana
+MEW,cat in a dogs world,캣인어독스월드,cat-in-a-dogs-world,bithumb+upbit,True,solana,MEW1gQWJ3nEXg2qgERiKu7FAFj79PHvQVREQUzScPP5,solana
+MOODENG,Moo Deng,무뎅,moo-deng,bithumb+upbit,True,solana,ED5nyyWEzpPPiWimP8vYm7sD7TD3LAt3Q3gRTWHzPJBY,solana
+MPLX,Metaplex,메타플렉스,metaplex,bithumb+upbit,True,solana,METAewgxyPbgwsseH8T16a39CQ5VyVxZi9zXiDPY18m,binance-smart-chain|solana
+ORCA,Orca,오르카,orca,bithumb+upbit,True,solana,orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE,solana
+ORDER,Orderly,오덜리,orderly-network,bithumb+upbit,False,ethereum,ABt79MkRXUsoHuV2CVQT32YMXQhTparKFjmidQxgiQ6E,abstract|arbitrum-one|avalanche|base|binance-smart-chain|ethereum|optimistic-ethereum|polygon-pos|solana
+PAXG,PAX Gold,팍스골드,pax-gold,bithumb+upbit,False,ethereum,5GgRAEmv8ZxF2PR5hY72Qs5x1bnQ6UK2RbTPoqJ3wSwW,base|ethereum|solana
+PEAQ,peaq,피크,peaq-2,bithumb+upbit,False,peaq,PEAQjk7SRS6rXHVFFmpRr7zrC4g5ZuEebpwTxvaLr3b,base|binance-smart-chain|ethereum|peaq|solana
+PENGU,Pudgy Penguins,펏지펭귄,pudgy-penguins,bithumb+upbit,True,solana,2zMMhcVQEXDtdE6vsFS7S7D5oUodfJHE8vd1gnBouauv,abstract|binance-smart-chain|ethereum|hyperevm|hyperliquid|robinhood|solana
+POKT,Pocket Network,포켓네트워크,pocket-network,bithumb+upbit,False,,6CAsXfiCXZfP8APCG6Vma2DFMindopxiqYQN4LSQfhoC,arbitrum-one|base|binance-smart-chain|ethereum|optimistic-ethereum|polygon-pos|solana
+PONKE,PONKE,폰케,ponke,bithumb,True,solana,5z3EqYQo9HiCEs3R84RCDMu2n7anpDMxRhdK8PSWmrRC,base|solana
+POPCAT,Popcat,팝캣,popcat,bithumb,True,solana,7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr,solana
+PRL,Perle,펄,perle,bithumb+upbit,True,solana,PERLEQKUNUp1dgFZ8EvyXHdN9d6ZQqfGxALDvfs6pDs,solana
+PUMP,Pump.fun,펌프펀,pump-fun,bithumb+upbit,True,solana,pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn,solana
+PYBOBO,Capybobo,카피보보,capybobo,bithumb,False,the-open-network,D6xWgRCSHoMEB5fqPwk3p6Stxirn5ytm2WwboSTTx4oE,klay-token|solana|the-open-network
+PYTH,Pyth Network,피스네트워크,pyth-network,bithumb+upbit,True,solana,HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3,manta-pacific|neon-evm|solana
+PYUSD,PayPal USD,페이팔유에스디,paypal-usd,bithumb+upbit,False,ethereum,2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo,arbitrum-one|ethereum|ink|polygon-pos|solana|stable|stellar|x-layer
+RAY,Raydium,레이디움,raydium,bithumb+upbit,True,solana,4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R,solana
+RENDER,Render,렌더토큰,render-token,bithumb+upbit,False,ethereum,rndrizKT3MK1iimdxRdWabcF7Zg7AR5T4nud4EkHBof,ethereum|solana
+REZ,Renzo,렌조,renzo,bithumb,False,ethereum,3DK98MXPz8TRuim7rfQnebSLpA7VSoc79Bgiee1m4Zw5,base|ethereum|solana
+ROA,ROACORE,로아코어,roaland-core,bithumb,True,solana,5tB5D6DGJMxxHYmNkfJNG237x6pZGEwTzGpUUh62yQJ7,solana
+SANC,Sanctum,생텀,sanctum-2,upbit,True,solana,CLoUDKc4Ane7HeQcPpE3YHnznRxhMimJ4MyaUqyHFzAu,solana
+SD,Stader,스테이더,stader,bithumb,False,ethereum,4qnVjPG8DxoYYJifS83iExe3GWnM4JK4b6mBZRaR4gs9,binance-smart-chain|ethereum|fantom|polygon-pos|solana
+SKR,Seeker,시커,seeker,bithumb+upbit,True,solana,SKRbvo6Gf7GondiT3BbTfuRDPqLWei4j2Qy2NPGZhW3,solana
+SLX,Solstice,솔스티스,solstice,bithumb+upbit,True,solana,SLXdx4BUt2v9uJQNzWqSfzTJ9UKLUDsvxHFMEEdrfgq,binance-smart-chain|solana
+SOL,Solana,솔라나,solana,bithumb+upbit,False,(native SOL),,
+SONIC,Sonic SVM,소닉SVM,sonic-svm,bithumb+upbit,True,solana,SonicxvLud67EceaEzCLRnMTBqzYUUYNr93DBkBdDES,solana|sonic-svm
+SOON,SOON,쑨,soon-2,bithumb+upbit,True,solana,4eDf52YYzL6i6gbZ6FXqrLUPXbtP61f1gPSFM66M4XHe,base|binance-smart-chain|hyperevm|hyperliquid|solana
+SPX,SPX6900,에스피엑스6900,spx6900,bithumb+upbit,False,ethereum,J3NKxxXZcnNiMjKw9hYb2K4LUxgwB6t1FtPtQVsv3KFr,avalanche|base|ethereum|solana
+STRK,Starknet,스타크넷,starknet,bithumb,False,ethereum,HsRpHQn6VbyMs5b5j5SV6xQ2VvpvvCCzu19GjytVSCoz,ethereum|solana|starknet
+SUSHI,Sushi,스시스왑,sushi,bithumb,False,ethereum,ChVzxWRmrTeSgwd3Ui3UumcN8KX7VK3WaD4KGeSKpypj,arbitrum-one|avalanche|base|binance-smart-chain|celo|energi|ethereum|fantom|harmony-shard-0|katana|near-protocol|polygon-pos|robinhood|solana|sora
+T,Threshold Network,쓰레스홀드,threshold-network-token,bithumb+upbit,False,ethereum,4Njvi3928U3figEF5tf8xvjLC5GqUN33oe4XTJNe7xXC,base|ethereum|optimistic-ethereum|solana
+TRUMP,Official Trump,오피셜트럼프,official-trump,bithumb+upbit,True,solana,6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN,solana
+TURBO,Turbo,터보,turbo,bithumb,False,ethereum,2Dyzu65QA9zdX1UeE7Gx71k7fiwyUK6sZdrvJ7auq5wm,ethereum|solana
+USD1,USD1,월드리버티파이낸셜유에스디,usd1-wlfi,bithumb+upbit,False,binance-smart-chain,USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB,aptos|binance-smart-chain|ethereum|mantle|monad|morph-l2|plume-network|solana|tron
+USDC,USDC,유에스디코인,usd-coin,bithumb+upbit,False,ethereum,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v,algorand|aptos|arbitrum-one|arc|avalanche|base|celo|cronos|elysium-kinetiq|ethereum|hedera-hashgraph|hyperevm|hyperliquid|injective|ink|monad|morph-l2|near-protocol|optimistic-ethereum|pharos|plasma|plume-network|polkadot|polygon-pos|sei-v2|solana|sonic|starknet|stellar|sui|unichain|world-chain|x-layer|xdc-network|xrp|zksync
+USDE,Ethena USDe,유에스디이,ethena-usde,bithumb+upbit,False,ethereum,DEkqHyPN7GMRJ5cArtQFAWefqbZb33Hyf6s5iCwjEonT,aptos|arbitrum-one|avalanche|base|berachain|binance-smart-chain|blast|ethereum|fraxtal|hyperevm|hyperliquid|kava|linea|manta-pacific|mantle|megaeth|metis-andromeda|mode|monad|morph-l2|optimistic-ethereum|plasma|robinhood|scroll|solana|swellchain|the-open-network|x-layer|zircuit|zksync
+USDG,Global Dollar,글로벌달러,global-dollar,bithumb+upbit,True,solana,2u1tszSeqZ3qBWF3uNGPFc8TzMk2tdiwknnRMWGWjGWH,arbitrum-one|ethereum|ink|mantle|robinhood|solana|x-layer
+USDS,USDS,유에스디에스,usds,bithumb+upbit,False,ethereum,USDSwr9ApdHk5bvJKMjzff41FfuX8bSxdKcR81vTwcA,arbitrum-one|base|ethereum|solana
+USDT,Tether,테더,tether,bithumb+upbit,False,ethereum,Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB,aptos|avalanche|celo|ethereum|kava|klay-token|near-protocol|solana|tezos|the-open-network|tron
+USELESS,Useless Coin,유즈리스,useless-3,bithumb+upbit,True,solana,Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk,binance-smart-chain|solana
+VIRTUAL,Virtuals Protocol,버추얼프로토콜,virtual-protocol,bithumb+upbit,False,ethereum,3iQL8BFS2vE7mww4ehAqQHAsbmRNCrPxizWAT2Zfyr9y,arc|base|ethereum|robinhood|solana
+W,Wormhole,웜홀,wormhole,bithumb+upbit,True,solana,85VBFQZC9TZkfaptBWjvUw7YbZjy52A6mjtPGjstQAmQ,arbitrum-one|base|ethereum|solana
+WCT,WalletConnect Token,월렛커넥트,connect-token-wct,bithumb+upbit,False,optimistic-ethereum,WCTk5xWdn5SYg56twGj32sUF3W4WFQ48ogezLBuYTBY,base|ethereum|optimistic-ethereum|solana
+WET,HumidiFi,휴미디파이,humidifi,bithumb+upbit,True,solana,WETZjtprkDMCcUxPi9PfWnowMRZkiGGHDb9rABuRZ2U,solana
+WIF,dogwifhat,도그위프햇,dogwifcoin,bithumb+upbit,True,solana,EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm,solana|unichain
+WLFI,World Liberty Financial,월드리버티파이낸셜,world-liberty-financial,bithumb+upbit,False,ethereum,WLFinEv6ypjkczcS83FZqFpgFZYwQXutRbxGe7oC16g,binance-smart-chain|ethereum|solana
+WOO,WOO,우,woo-network,bithumb,False,ethereum,Dz8VutERqbHR2aFL5A3s1Ky4dG1unJT1jUFXXPaY9ytX,arbitrum-one|avalanche|base|binance-smart-chain|ethereum|fantom|linea|mantle|near-protocol|polygon-pos|solana|zksync
+ZAMA,Zama,자마,zama,bithumb+upbit,False,ethereum,4Zp52aF4hZi9fzH19xpbWKYKQvgLyCN67KFbrQDqeTKh,binance-smart-chain|ethereum|solana|zama-gateway-mainnet

@@ -1,0 +1,1226 @@
+{
+ "auditor": "independent_subagent",
+ "auditor_note": "2026-11-30 제출 전 검토. 산출물을 쓰지 않은 general-purpose 서브에이전트 2개(기술 주장 약 74개 / 규정·제품 주장 약 150개). 원문: Squads v4·token-2022·solana-sdk·Agave·Wormhole·NTT·LayerZero·chainlink-ccip·deBridge 공개 소스, CCIP·LayerZero Scan·Wormholescan 조회, 조사_규정.md(DAXA 발췌). 지적은 원문·코드·데이터로 직접 다시 확인한 뒤 반영",
+ "reviewed": {
+  "기술": "주장 약 74개, 문제 14건(+범위 밖 참고 1, 참고 1)",
+  "규정·제품": "주장 약 150개, 문제 27건(+범위 밖 2)"
+ },
+ "verdict_counts": {
+  "fixed": 52,
+  "not_applied": 2,
+  "partially_fixed": 1,
+  "supported": 13
+ },
+ "numbers": {
+  "file": "점검/data/review_20261130_numbers.json",
+  "n": 50,
+  "mismatch": 0
+ },
+ "claims": [
+  {
+   "id": "T1",
+   "group": "기술",
+   "page": "README·prewarn·demo·대시보드·read_proposals",
+   "text": "Squads 제안을 실행되기 전에 잡는다",
+   "type": "과장·단정",
+   "source": "Squads v4 vault_transaction_execute.rs(타임락만 확인), monitor_state.json 타임락 0 23/25·1/1 2개",
+   "verdict": "fixed",
+   "finding_id": "T1",
+   "fix": "README·한계 슬라이드·prewarn·demo 메모·대시보드·자막에 '실행이 다음 비교보다 늦을 때'와 타임락 한계를 넣음",
+   "auditor_run": "a5776c9e(general-purpose, 기술 주장)"
+  },
+  {
+   "id": "T2",
+   "group": "기술",
+   "page": "README·noise·대시보드·bridge_provenance",
+   "text": "CCIP는 공개 조회 수단을 확인하지 못해 미대조",
+   "type": "근거 부족",
+   "source": "docs.chain.link/ccip/tools/api, api.ccip.chain.link/v2/messages 조회(LINK g5nTPz…)",
+   "verdict": "fixed",
+   "finding_id": "T2",
+   "fix": "bridge_provenance.lookup_ccip 연결, LINK 실제 발행으로 이더리움 출처 확인(review_20261130_provenance_ccip.json)",
+   "auditor_run": "a5776c9e(general-purpose, 기술 주장)"
+  },
+  {
+   "id": "T3",
+   "group": "기술",
+   "page": "README 17·35·113행, 대시보드",
+   "text": "관리자·상대 체인 주소·일시정지·승인 기준(OFT·NTT·CCIP)",
+   "type": "과장·누락",
+   "source": "LayerZero endpoint set_config.rs, NTT receive_message.rs, CCIP common.rs",
+   "verdict": "fixed",
+   "finding_id": "T3",
+   "fix": "종류별로 읽는 칸과 읽지 않는 칸(DVN·위임자·NTT 중계기 상대 주소·CCIP 상대 체인)을 따로 적음",
+   "auditor_run": "a5776c9e(general-purpose, 기술 주장)"
+  },
+  {
+   "id": "T4",
+   "group": "기술",
+   "page": "대시보드 방법 탭",
+   "text": "프로그램 안의 설정은 감시하지 않는다 / 그 밖의 관리자 역할은 읽지 않았다",
+   "type": "내부 모순",
+   "source": "build_dashboard.py, dashboard_template.html, transfer_token_authority.rs",
+   "verdict": "fixed",
+   "finding_id": "T4",
+   "fix": "감시 범위·보이지 않는 것 문장 교체",
+   "auditor_run": "a5776c9e(general-purpose, 기술 주장)"
+  },
+  {
+   "id": "T5",
+   "group": "기술",
+   "page": "monitor.py 주석, README, read_proposals LOADER_IX",
+   "text": "배포 슬롯 문구 출처, ExtendProgram, 로더 명령 8·9",
+   "type": "출처 불일치",
+   "source": "solana-sdk loader-v3-interface state.rs, Agave bpf_loader lib.rs, 커밋 #656·#667",
+   "verdict": "fixed",
+   "finding_id": "T5",
+   "fix": "주석 출처 분리, README에 '크기 늘리기는 권한 서명 없이도 할 수 있는 경우' 단서, 명령 8·9 삭제",
+   "auditor_run": "a5776c9e(general-purpose, 기술 주장)"
+  },
+  {
+   "id": "T6",
+   "group": "기술",
+   "page": "README 102행",
+   "text": "chainlink-ccip(base-token-pool State)",
+   "type": "출처 불일치",
+   "source": "base-token-pool common.rs(BaseConfig), burnmint lib.rs(State)",
+   "verdict": "fixed",
+   "finding_id": "T6",
+   "fix": "출처 경로 고침",
+   "auditor_run": "a5776c9e(general-purpose, 기술 주장)"
+  },
+  {
+   "id": "T7",
+   "group": "기술",
+   "page": "read_program_settings·monitor",
+   "text": "v2 OFT Peer 한도를 받기 한도로 표기",
+   "type": "표기 오류",
+   "source": "LayerZero-v2 oft send.rs try_consume, lz_receive.rs refill",
+   "verdict": "fixed",
+   "finding_id": "T7",
+   "fix": "oft_config는 outbound(보내기 한도)로 읽고 비교",
+   "auditor_run": "a5776c9e(general-purpose, 기술 주장)"
+  },
+  {
+   "id": "T8",
+   "group": "기술",
+   "page": "README·대시보드·identify_bridges",
+   "text": "deBridge는 공식 문서로 프로그램을 확인하지 못함",
+   "type": "근거 부족",
+   "source": "debridge-solana-sdk src/lib.rs DEBRIDGE_ID",
+   "verdict": "fixed",
+   "finding_id": "T8",
+   "fix": "'프로그램 주소는 공식 SDK에 있으나 발행 권한 주소 규칙을 확인하지 못함'",
+   "auditor_run": "a5776c9e(general-purpose, 기술 주장)"
+  },
+  {
+   "id": "T9",
+   "group": "기술",
+   "page": "README 32행",
+   "text": "판정은 프로그램 주소·주소 파생 규칙·계정 구조가 맞을 때만",
+   "type": "과장",
+   "source": "identify_bridges.py 머리말",
+   "verdict": "fixed",
+   "finding_id": "T9",
+   "fix": "종류별 판정 근거를 나눠 적음(README, noise 슬라이드)",
+   "auditor_run": "a5776c9e(general-purpose, 기술 주장)"
+  },
+  {
+   "id": "T10",
+   "group": "기술",
+   "page": "prewarn 슬라이드",
+   "text": "그 제안 계정을 해독해",
+   "type": "표현 부정확",
+   "source": "Squads v4 state/proposal.rs",
+   "verdict": "fixed",
+   "finding_id": "T10",
+   "fix": "'제안·거래 계정을 해독해'",
+   "auditor_run": "a5776c9e(general-purpose, 기술 주장)"
+  },
+  {
+   "id": "T11",
+   "group": "기술",
+   "page": "README·limits",
+   "text": "실행 전 경보는 Squads가 쥔 권한에만",
+   "type": "근거 부족",
+   "source": "build_dashboard.py Squads v3 표기",
+   "verdict": "fixed",
+   "finding_id": "T11",
+   "fix": "'Squads v4'",
+   "auditor_run": "a5776c9e(general-purpose, 기술 주장)"
+  },
+  {
+   "id": "T12",
+   "group": "기술",
+   "page": "read_proposals ANCHOR_NAMES",
+   "text": "명령 이름 후보 누락 9개",
+   "type": "근거 불일치",
+   "source": "LayerZero-v2·NTT·CCIP 공개 소스",
+   "verdict": "fixed",
+   "finding_id": "T12",
+   "fix": "9개 추가, 시험 통과",
+   "auditor_run": "a5776c9e(general-purpose, 기술 주장)"
+  },
+  {
+   "id": "T13",
+   "group": "기술",
+   "page": "demo_squads_devnet 머리말",
+   "text": "남는 계정 = 메시지 주소 순서",
+   "type": "출처 요약 부정확",
+   "source": "vault_transaction_execute.rs",
+   "verdict": "fixed",
+   "finding_id": "T13",
+   "fix": "조회 테이블 → 메시지 주소 → 조회 테이블 주소 순서로 고침",
+   "auditor_run": "a5776c9e(general-purpose, 기술 주장)"
+  },
+  {
+   "id": "T14",
+   "group": "기술",
+   "page": "자막 2:11",
+   "text": "서버 한 대로 상시 돌릴 수 있습니다",
+   "type": "과장",
+   "source": "README 91행",
+   "verdict": "fixed",
+   "finding_id": "T14",
+   "fix": "v3 자막 '서버 상시 운영은 준비 단계', end 메모 '실제 운영은 아직'",
+   "auditor_run": "a5776c9e(general-purpose, 기술 주장)"
+  },
+  {
+   "id": "T15",
+   "group": "기술",
+   "page": "대시보드·identify_bridges·README",
+   "text": "Orb 불일치 1 / 높음 27건 / 139건 모두 통과",
+   "type": "범위 밖 참고",
+   "source": "탐색기_대조.md, events.jsonl, proposals_scan",
+   "verdict": "fixed",
+   "finding_id": "T15",
+   "fix": "Orb 문장, '치명·높음 27건', '(1건은 거래 계정만)'",
+   "auditor_run": "a5776c9e(general-purpose, 기술 주장)"
+  },
+  {
+   "id": "T-ref",
+   "group": "기술",
+   "page": "대시보드 NTT 관리자",
+   "text": "4iUt…gAxz = Wormhole Guardian Governance",
+   "type": "참고",
+   "source": "감사자 인용(Wormhole 문서)",
+   "verdict": "not_applied",
+   "finding_id": "T-ref",
+   "fix": "직접 원문 확인 전이라 반영하지 않음(구성 미확인 표기 유지)",
+   "auditor_run": "a5776c9e(general-purpose, 기술 주장)"
+  },
+  {
+   "id": "R1",
+   "group": "규정·제품",
+   "page": "대시보드 감시 범위, 토큰 행·A4",
+   "text": "프로그램 안의 설정은 감시하지 않는다",
+   "type": "내부 모순",
+   "source": "monitor.cycle·diff_settings, monitor_loop.log",
+   "verdict": "fixed",
+   "finding_id": "R1",
+   "fix": "대시보드·토큰 자료 99개 다시 만듦. 11-30 이전에 만든 사건 자료 22개의 같은 문장은 작성 시점에는 맞아 그대로 둠",
+   "auditor_run": "a727913a(general-purpose, 규정·제품 주장)"
+  },
+  {
+   "id": "R2",
+   "group": "규정·제품",
+   "page": "대시보드 보이지 않는 것",
+   "text": "관리자 역할은 OFT 11개만 해독",
+   "type": "내부 모순",
+   "source": "program_settings_20261130.json",
+   "verdict": "fixed",
+   "finding_id": "R2",
+   "fix": "설정 32개, 최소 서명은 OFT 11개만",
+   "auditor_run": "a727913a(general-purpose, 규정·제품 주장)"
+  },
+  {
+   "id": "R3",
+   "group": "규정·제품",
+   "page": "README 35행·대시보드",
+   "text": "새 연결·일시정지·승인 기준 변경은 중간",
+   "type": "사실 오류",
+   "source": "monitor.diff_settings",
+   "verdict": "fixed",
+   "finding_id": "R3",
+   "fix": "등급 전부 적음(하향·방식·라우터·직접 발행 주소 높음)",
+   "auditor_run": "a727913a(general-purpose, 규정·제품 주장)"
+  },
+  {
+   "id": "R4",
+   "group": "규정·제품",
+   "page": "대시보드 사건 탭·자막 0:54",
+   "text": "멀티시그·Squads·프로그램 사건은 자료를 만들지 않는다",
+   "type": "내부 모순",
+   "source": "monitor.py·report.event_reports",
+   "verdict": "fixed",
+   "finding_id": "R4",
+   "fix": "대시보드 메모, v3 자막 '토큰 권한을 직접 바꾸는 제안이면'",
+   "auditor_run": "a727913a(general-purpose, 규정·제품 주장)"
+  },
+  {
+   "id": "R5",
+   "group": "규정·제품",
+   "page": "prewarn·README·자막 1:06·demo",
+   "text": "실행 전에 두 번 알린 셈 등",
+   "type": "누락된 한계",
+   "source": "monitor.py 358–361, monitor_state 타임락",
+   "verdict": "fixed",
+   "finding_id": "R5",
+   "fix": "T1과 같이 반영, v3 자막 한 장면 추가",
+   "auditor_run": "a727913a(general-purpose, 규정·제품 주장)"
+  },
+  {
+   "id": "R6",
+   "group": "규정·제품",
+   "page": "README·noise·자막·대시보드",
+   "text": "공급이 늘면 출처 확인, 30분 뒤 높음",
+   "type": "누락된 한계",
+   "source": "bridge_provenance.check, apply_provenance",
+   "verdict": "fixed",
+   "finding_id": "R6",
+   "fix": "CCIP 조회를 연결해 CCIP 토큰도 같은 규칙(시험 77개 통과)",
+   "auditor_run": "a727913a(general-purpose, 규정·제품 주장)"
+  },
+  {
+   "id": "R7",
+   "group": "규정·제품",
+   "page": "noise 제목·메모",
+   "text": "19건은 브릿지로 넘어온 물량이었다",
+   "type": "과장·단정",
+   "source": "events.jsonl·bridge_mints.json _note",
+   "verdict": "fixed",
+   "finding_id": "R7",
+   "fix": "'발행 권한을 브릿지가 쥔 토큰의 공급 증가', 당시 출처 미조회 명시",
+   "auditor_run": "a727913a(general-purpose, 규정·제품 주장)"
+  },
+  {
+   "id": "R8",
+   "group": "규정·제품",
+   "page": "자막 1:47·end 메모·대시보드",
+   "text": "19건 등급을 낮췄다",
+   "type": "사실 오류",
+   "source": "기록은 당시 등급",
+   "verdict": "fixed",
+   "finding_id": "R8",
+   "fix": "'지금 기준이면 첫 알림 중간'",
+   "auditor_run": "a727913a(general-purpose, 규정·제품 주장)"
+  },
+  {
+   "id": "R9",
+   "group": "규정·제품",
+   "page": "README·prewarn·자막 1:33·대시보드",
+   "text": "권한 관련 제안 17건",
+   "type": "분류 오류",
+   "source": "read_proposals 등급, CAKE #315·RENDER #278",
+   "verdict": "fixed",
+   "finding_id": "R9",
+   "fix": "'높음 15·중간 2', '높음·중간 제안 17건'",
+   "auditor_run": "a727913a(general-purpose, 규정·제품 주장)"
+  },
+  {
+   "id": "R10",
+   "group": "규정·제품",
+   "page": "대시보드 실행 전 제안 메모",
+   "text": "실행되면 권한 변화로 다시 알린다",
+   "type": "과장",
+   "source": "monitor.py 366–367",
+   "verdict": "fixed",
+   "finding_id": "R10",
+   "fix": "'실행됨(정보), 감시 대상이 바뀌면 다시 알림'",
+   "auditor_run": "a727913a(general-purpose, 규정·제품 주장)"
+  },
+  {
+   "id": "R11",
+   "group": "규정·제품",
+   "page": "대시보드 권한 읽기",
+   "text": "42칸 불일치 1(11-20)",
+   "type": "내부 모순",
+   "source": "탐색기_대조.md",
+   "verdict": "fixed",
+   "finding_id": "R11",
+   "fix": "'불일치 0, 그 뒤 USDG 권한이 바뀌어 지금 값과 1칸 다름'",
+   "auditor_run": "a727913a(general-purpose, 규정·제품 주장)"
+  },
+  {
+   "id": "R12",
+   "group": "규정·제품",
+   "page": "verify 슬라이드",
+   "text": "주장 약 210개 가운데 문제 47건 고침",
+   "type": "근거 부족",
+   "source": "검토_종합.md 6절",
+   "verdict": "fixed",
+   "finding_id": "R12",
+   "fix": "'재감사(주장 약 210개, 47건 중 46건 고침·1건 일부)'",
+   "auditor_run": "a727913a(general-purpose, 규정·제품 주장)"
+  },
+  {
+   "id": "R13",
+   "group": "규정·제품",
+   "page": "verify 슬라이드",
+   "text": "메인넷 사건은 체인에서 다시 읽어 대조",
+   "type": "과장(범위)",
+   "source": "검토_종합 7절, 확인_미확인사실 4절",
+   "verdict": "fixed",
+   "finding_id": "R13",
+   "fix": "'11/20~21 메인넷 사건 13건'",
+   "auditor_run": "a727913a(general-purpose, 규정·제품 주장)"
+  },
+  {
+   "id": "R14",
+   "group": "규정·제품",
+   "page": "limits 슬라이드",
+   "text": "끝까지 못 읽은 권한 26개",
+   "type": "분류 오류(단위)",
+   "source": "numbers 슬라이드·대시보드",
+   "verdict": "fixed",
+   "finding_id": "R14",
+   "fix": "'토큰 26개'",
+   "auditor_run": "a727913a(general-purpose, 규정·제품 주장)"
+  },
+  {
+   "id": "R15",
+   "group": "규정·제품",
+   "page": "limits 5번째 줄",
+   "text": "업그레이드 권한과 다시 배포만 감시",
+   "type": "내부 모순",
+   "source": "README 35행",
+   "verdict": "fixed",
+   "finding_id": "R15",
+   "fix": "'브릿지면 관리 설정도'",
+   "auditor_run": "a727913a(general-purpose, 규정·제품 주장)"
+  },
+  {
+   "id": "R16",
+   "group": "규정·제품",
+   "page": "next·how 슬라이드",
+   "text": "Wormhole 등 다른 브릿지 관리자 해독 / OFT 11개",
+   "type": "내부 모순",
+   "source": "program_settings",
+   "verdict": "fixed",
+   "finding_id": "R16",
+   "fix": "현재 기능에 맞춤",
+   "auditor_run": "a727913a(general-purpose, 규정·제품 주장)"
+  },
+  {
+   "id": "R17",
+   "group": "규정·제품",
+   "page": "prewarn 아래 문장",
+   "text": "제4조④ 조건 누락, 해석 표시 없음",
+   "type": "조건 누락",
+   "source": "조사_규정.md 6쪽",
+   "verdict": "fixed",
+   "finding_id": "R17",
+   "fix": "'동일성을 잃을 우려'와 '(이 도구의 해석)'",
+   "auditor_run": "a727913a(general-purpose, 규정·제품 주장)"
+  },
+  {
+   "id": "R18",
+   "group": "규정·제품",
+   "page": "demo 표 조항 칸",
+   "text": "제4조④ 관련(사전 경보)",
+   "type": "분류 표시 누락",
+   "source": "monitor.DAXA_PRE",
+   "verdict": "fixed",
+   "finding_id": "R18",
+   "fix": "'(이 도구의 분류: …)'",
+   "auditor_run": "a727913a(general-purpose, 규정·제품 주장)"
+  },
+  {
+   "id": "R19",
+   "group": "규정·제품",
+   "page": "what 꼬리말",
+   "text": "「…업그레이드 권한 변경 감시」",
+   "type": "인용 불일치",
+   "source": "대회 안내(사용자 붙여 넣은 원문)·README 7행",
+   "verdict": "fixed",
+   "finding_id": "R19",
+   "fix": "원문 그대로",
+   "auditor_run": "a727913a(general-purpose, 규정·제품 주장)"
+  },
+  {
+   "id": "R20",
+   "group": "규정·제품",
+   "page": "README 25행",
+   "text": "솔라나 민트 주소가 있는 토큰 99개",
+   "type": "과장(범위)",
+   "source": "검토_종합 D3",
+   "verdict": "fixed",
+   "finding_id": "R20",
+   "fix": "'CoinGecko로 연결된'",
+   "auditor_run": "a727913a(general-purpose, 규정·제품 주장)"
+  },
+  {
+   "id": "R21",
+   "group": "규정·제품",
+   "page": "README 한계",
+   "text": "Wormhole 토큰 브릿지 11개 설정 감시 밖 누락",
+   "type": "누락된 한계",
+   "source": "program_settings 대상",
+   "verdict": "fixed",
+   "finding_id": "R21",
+   "fix": "README·limits·대시보드에 명시",
+   "auditor_run": "a727913a(general-purpose, 규정·제품 주장)"
+  },
+  {
+   "id": "R22",
+   "group": "규정·제품",
+   "page": "README·대시보드",
+   "text": "10% 이상 높음(검토 자료)",
+   "type": "표현 누락",
+   "source": "monitor.py 400–401",
+   "verdict": "fixed",
+   "finding_id": "R22",
+   "fix": "'출처가 바로 확인되면 중간'",
+   "auditor_run": "a727913a(general-purpose, 규정·제품 주장)"
+  },
+  {
+   "id": "R23",
+   "group": "규정·제품",
+   "page": "README·numbers·대시보드",
+   "text": "권한을 쥔 프로그램을 개인 키 하나가…: 1개(BMT)",
+   "type": "표현",
+   "source": "build_dashboard 394–395",
+   "verdict": "partially_fixed",
+   "finding_id": "R23",
+   "fix": "'권한을 혼자 쥔 프로그램'으로 고침. '(USDG 제외)' 단서는 넣지 않음",
+   "auditor_run": "a727913a(general-purpose, 규정·제품 주장)"
+  },
+  {
+   "id": "R24",
+   "group": "규정·제품",
+   "page": "README·noise·자막",
+   "text": "APE·AAVE·AGI 출처 확인",
+   "type": "근거 부족(기록 없음)",
+   "source": "data/에 결과 파일 없음",
+   "verdict": "fixed",
+   "finding_id": "R24",
+   "fix": "review_20261130_provenance_ape·wh·ccip.json 저장, LINK 추가",
+   "auditor_run": "a727913a(general-purpose, 규정·제품 주장)"
+  },
+  {
+   "id": "R25",
+   "group": "규정·제품",
+   "page": "자막 2:11",
+   "text": "서버 한 대로 상시 돌릴 수 있습니다",
+   "type": "근거 부족",
+   "source": "README 91행",
+   "verdict": "fixed",
+   "finding_id": "R25",
+   "fix": "T14와 같음",
+   "auditor_run": "a727913a(general-purpose, 규정·제품 주장)"
+  },
+  {
+   "id": "R26",
+   "group": "규정·제품",
+   "page": "README 7행",
+   "text": "방향 4 설명",
+   "type": "근거 부족",
+   "source": "사용자가 붙여 넣은 트랙 안내 원문",
+   "verdict": "fixed",
+   "finding_id": "R26",
+   "fix": "원문 문장을 따옴표로 그대로 인용",
+   "auditor_run": "a727913a(general-purpose, 규정·제품 주장)"
+  },
+  {
+   "id": "R27a",
+   "group": "규정·제품",
+   "page": "README·verify",
+   "text": "제안 139건 모두 통과",
+   "type": "작은 것",
+   "source": "proposals_scan '제안 없음' 1건",
+   "verdict": "fixed",
+   "finding_id": "R27a",
+   "fix": "'(1건은 거래 계정만)'",
+   "auditor_run": "a727913a(general-purpose, 규정·제품 주장)"
+  },
+  {
+   "id": "R27b",
+   "group": "규정·제품",
+   "page": "대시보드 시각",
+   "text": "Squads 구성 11-20에 읽음",
+   "type": "내부 모순",
+   "source": "squads.json 11-21",
+   "verdict": "fixed",
+   "finding_id": "R27b",
+   "fix": "'Squads 2026-11-21'",
+   "auditor_run": "a727913a(general-purpose, 규정·제품 주장)"
+  },
+  {
+   "id": "R27c",
+   "group": "규정·제품",
+   "page": "대시보드 규정과의 연결",
+   "text": "조항 ②13·④·제11조만",
+   "type": "누락",
+   "source": "사건 DAXA 칸",
+   "verdict": "fixed",
+   "finding_id": "R27c",
+   "fix": "제4조①1가·①3나·제11조①6·제9조③ 추가와 분류 표시",
+   "auditor_run": "a727913a(general-purpose, 규정·제품 주장)"
+  },
+  {
+   "id": "R27d",
+   "group": "규정·제품",
+   "page": "rules 제목",
+   "text": "DAXA 모범사례는 권한 심사를 요구한다",
+   "type": "과장",
+   "source": "조사_규정.md",
+   "verdict": "fixed",
+   "finding_id": "R27d",
+   "fix": "'접근통제권과 통제권 이전을 심사 항목으로 둔다'",
+   "auditor_run": "a727913a(general-purpose, 규정·제품 주장)"
+  },
+  {
+   "id": "R27e",
+   "group": "규정·제품",
+   "page": "prewarn",
+   "text": "키 하나 브릿지 관리자는 설정 변경을 바로 잡는다",
+   "type": "표현",
+   "source": "monitor 비교 주기",
+   "verdict": "fixed",
+   "finding_id": "R27e",
+   "fix": "문장을 빼고 타임락 한계 문장으로 바꿈",
+   "auditor_run": "a727913a(general-purpose, 규정·제품 주장)"
+  },
+  {
+   "id": "R27f",
+   "group": "규정·제품",
+   "page": "how 제목",
+   "text": "모두 공개 체인에서 읽고",
+   "type": "과장",
+   "source": "거래소·CoinGecko API",
+   "verdict": "fixed",
+   "finding_id": "R27f",
+   "fix": "'공개 자료에서 읽고'",
+   "auditor_run": "a727913a(general-purpose, 규정·제품 주장)"
+  },
+  {
+   "id": "R27g",
+   "group": "규정·제품",
+   "page": "dash 메모",
+   "text": "BMT, USDG, LAYER를 차례로 펼칩니다",
+   "type": "내부 모순",
+   "source": "v2·v3 영상",
+   "verdict": "fixed",
+   "finding_id": "R27g",
+   "fix": "'LAYER를 펼칩니다'",
+   "auditor_run": "a727913a(general-purpose, 규정·제품 주장)"
+  },
+  {
+   "id": "R27h",
+   "group": "규정·제품",
+   "page": "README 23행 머리",
+   "text": "(2026-11-21 메인넷 기준)",
+   "type": "표현",
+   "source": "11-27·11-30 항목 섞임",
+   "verdict": "fixed",
+   "finding_id": "R27h",
+   "fix": "'2026-11-21 집계 + 2026-11-30까지의 감시'",
+   "auditor_run": "a727913a(general-purpose, 규정·제품 주장)"
+  },
+  {
+   "id": "R27i",
+   "group": "규정·제품",
+   "page": "README",
+   "text": "메인넷 감시를 알림 끈 채 돌린 사실 누락",
+   "type": "누락",
+   "source": "monitor_loop.log",
+   "verdict": "fixed",
+   "finding_id": "R27i",
+   "fix": "README에 명시",
+   "auditor_run": "a727913a(general-purpose, 규정·제품 주장)"
+  },
+  {
+   "id": "R27j",
+   "group": "규정·제품",
+   "page": "대시보드 HTML",
+   "text": "숨긴 문장 '기록된 권한 변화는 없다'",
+   "type": "작은 것",
+   "source": "JS로만 숨김",
+   "verdict": "not_applied",
+   "finding_id": "R27j",
+   "fix": "화면에 나오지 않는 빈 상태 문장이라 그대로 둠",
+   "auditor_run": "a727913a(general-purpose, 규정·제품 주장)"
+  },
+  {
+   "id": "R27k",
+   "group": "규정·제품",
+   "page": "README 3행",
+   "text": "Korean exchange association (DAXA) listing guidelines",
+   "type": "표현",
+   "source": "DAXA 정식 이름",
+   "verdict": "fixed",
+   "finding_id": "R27k",
+   "fix": "'Digital Asset eXchange Alliance (DAXA) listing best practices'",
+   "auditor_run": "a727913a(general-purpose, 규정·제품 주장)"
+  },
+  {
+   "id": "R-o1",
+   "group": "규정·제품",
+   "page": "사건 DAXA 칸",
+   "text": "(긴급하면 우선 지정 가능)",
+   "type": "원문 미대조",
+   "source": "조사_규정.md 발췌에 없음",
+   "verdict": "fixed",
+   "finding_id": "R-o1",
+   "fix": "코드에서 빼고, 대시보드 표시에서 빼고, 사건 자료 25개에서 지움(원본은 점검/보관/before_review_20261130/event_sheets, 원기록 events.jsonl은 그대로)",
+   "auditor_run": "a727913a(general-purpose, 규정·제품 주장)"
+  },
+  {
+   "id": "R-o2",
+   "group": "규정·제품",
+   "page": "대시보드 꼬리말",
+   "text": "출처에 LayerZero Scan·Wormholescan·브릿지 소스 빠짐",
+   "type": "누락",
+   "source": "-",
+   "verdict": "fixed",
+   "finding_id": "R-o2",
+   "fix": "꼬리말 출처 추가",
+   "auditor_run": "a727913a(general-purpose, 규정·제품 주장)"
+  },
+  {
+   "id": "S1",
+   "group": "기술",
+   "text": "Squads v4 계정 구조·주소 규칙·devnet 시연 명령·ORCA 6명 계산",
+   "type": "묶음 확인",
+   "source": "Squads-Protocol/v4 state·instructions·sdk",
+   "verdict": "supported"
+  },
+  {
+   "id": "S2",
+   "group": "기술",
+   "text": "토큰 내장 멀티시그는 서명을 체인 밖에서 모음, AuthorityType·명령 번호",
+   "type": "묶음 확인",
+   "source": "token-2022 processor.rs·instruction.rs",
+   "verdict": "supported"
+  },
+  {
+   "id": "S3",
+   "group": "기술",
+   "text": "업그레이드 로더 명령 번호·ProgramData 구조·slot 동작",
+   "type": "묶음 확인",
+   "source": "loader-v3-interface, Agave lib.rs",
+   "verdict": "supported"
+  },
+  {
+   "id": "S4",
+   "group": "기술",
+   "text": "Wormhole 토큰 브릿지 주소·mint_signer·WrappedMeta·체인 번호, PDA 다시 계산 일치",
+   "type": "묶음 확인",
+   "source": "accounts.rs, complete_transfer.rs, structs.go",
+   "verdict": "supported"
+  },
+  {
+   "id": "S5",
+   "group": "기술",
+   "text": "NTT token_authority·Config·Peer 구조, AAVE PDA 일치",
+   "type": "묶음 확인",
+   "source": "native-token-transfers",
+   "verdict": "supported"
+  },
+  {
+   "id": "S6",
+   "group": "기술",
+   "text": "LayerZero OFTStore 223바이트·오프셋·PeerConfig, 관리자가 peer를 혼자 바꿈, lz_receive peer 확인, APE 필수 검증자 3곳",
+   "type": "묶음 확인",
+   "source": "LayerZero devtools·v2, Scan API",
+   "verdict": "supported"
+  },
+  {
+   "id": "S7",
+   "group": "기술",
+   "text": "CCIP signer·config 씨앗, BaseConfig·State 필드 순서, LINK signer 일치",
+   "type": "묶음 확인",
+   "source": "chainlink-ccip",
+   "verdict": "supported"
+  },
+  {
+   "id": "S8",
+   "group": "규정·제품",
+   "text": "DAXA ②13·④·제11조 세 칸, 자막 1:24, README 한계 문장, '재심사' 0건",
+   "type": "묶음 확인",
+   "source": "조사_규정.md(2025.6.1 개정본 발췌)",
+   "verdict": "supported"
+  },
+  {
+   "id": "S9",
+   "group": "규정·제품",
+   "text": "기능 설명(5분 간격, 알림 등급, 1%/10%, 스테이블코인 25/50%, 30분, 상대 주소 1시간, 최근 10건·30일, systemd)",
+   "type": "묶음 확인",
+   "source": "monitor.py·read_proposals.py",
+   "verdict": "supported"
+  },
+  {
+   "id": "S10",
+   "group": "규정·제품",
+   "text": "데이터 숫자(브릿지 33개, 설정 32개·382·104, 관리자 키 6개, 사건 27·25·19, 제안 17, ORCA, 감시 대상 수, 최소 서명 1명 11개)",
+   "type": "묶음 확인",
+   "source": "data/*.json, events.jsonl",
+   "verdict": "supported"
+  },
+  {
+   "id": "S11",
+   "group": "규정·제품",
+   "text": "devnet 시연 시각과 등급(11:31:55~11:34:13, 1분 37초 전)",
+   "type": "묶음 확인",
+   "source": "data/video_20261130/run3",
+   "verdict": "supported"
+  },
+  {
+   "id": "S12",
+   "group": "규정·제품",
+   "text": "11-21 USDG·PYUSD 1/5→1/6, 같은 비교 공급 증가 4건",
+   "type": "묶음 확인",
+   "source": "events.jsonl",
+   "verdict": "supported"
+  },
+  {
+   "id": "S13",
+   "group": "규정·제품",
+   "text": "사례·선행연구 숫자(UXLINK, PLA, LAYER 23억 원, Salehi, Chen, Watchtower)",
+   "type": "묶음 확인",
+   "source": "조사 기록과 일치(기사·논문 원문은 미대조)",
+   "verdict": "supported"
+  }
+ ],
+ "self_found": [
+  {
+   "id": "M1",
+   "text": "what 슬라이드 카드 3 문장이 'Squads 제안은 실행 전에'에서 끊김",
+   "verdict": "fixed",
+   "fix": "'실행이 다음 비교보다 늦으면 실행 전에도 알린다.'"
+  },
+  {
+   "id": "M2",
+   "text": "LINK 2026-11-30 14:29 사건 기록 '출처 조회 수단 없음(CCIP, 미대조)'",
+   "verdict": "kept_as_record",
+   "fix": "원기록은 그대로, 대시보드에 '이후 확인: CCIP API로 이더리움 출처(review_20261130_provenance_ccip.json)' 한 줄"
+  },
+  {
+   "id": "M3",
+   "text": "대시보드 감시 범위 '실행되기 전에 … 풀어 알린다' 조건 없음",
+   "verdict": "fixed",
+   "fix": "타임락 한계 문장 추가"
+  },
+  {
+   "id": "M4",
+   "text": "숫자 점검 코드가 '거래 계정만' 1건을 0건으로 셈(proposal 칸은 늘 주소)",
+   "verdict": "fixed",
+   "fix": "status '제안 없음'으로 셈 → 1건, 주장 맞음"
+  }
+ ],
+ "coverage": [
+  {
+   "target": "identify_bridges",
+   "unit": "발행 권한이 PDA인 민트",
+   "expected": 51,
+   "read": 51,
+   "note": "mints.json(11-20) 기준 PDA 51개, 판정 때 체인 재조회 기준 51개"
+  },
+  {
+   "target": "read_proposals(메인넷 검증)",
+   "unit": "멀티시그",
+   "expected": 25,
+   "read": 25,
+   "numbers_expected": 147,
+   "numbers_read": 139,
+   "zero_read": [],
+   "detail": [
+    {
+     "multisig": "2BKH1GkY",
+     "tx_index": 11,
+     "stale": 7,
+     "want": 4,
+     "read": 4
+    },
+    {
+     "multisig": "5Hxbuf29",
+     "tx_index": 18,
+     "stale": 17,
+     "want": 1,
+     "read": 1
+    },
+    {
+     "multisig": "73qS84UT",
+     "tx_index": 154,
+     "stale": 154,
+     "want": 0,
+     "read": 0
+    },
+    {
+     "multisig": "7AyrFeSL",
+     "tx_index": 123,
+     "stale": 109,
+     "want": 10,
+     "read": 10
+    },
+    {
+     "multisig": "7MTrMJbv",
+     "tx_index": 7,
+     "stale": 6,
+     "want": 1,
+     "read": 1
+    },
+    {
+     "multisig": "7dmYoorh",
+     "tx_index": 36,
+     "stale": 9,
+     "want": 10,
+     "read": 10
+    },
+    {
+     "multisig": "8yzfALr4",
+     "tx_index": 7,
+     "stale": 4,
+     "want": 3,
+     "read": 3
+    },
+    {
+     "multisig": "A86dDwR2",
+     "tx_index": 210,
+     "stale": 208,
+     "want": 2,
+     "read": 2
+    },
+    {
+     "multisig": "AxhjTdxc",
+     "tx_index": 9,
+     "stale": 9,
+     "want": 0,
+     "read": 0
+    },
+    {
+     "multisig": "BGia6cEA",
+     "tx_index": 315,
+     "stale": 285,
+     "want": 10,
+     "read": 10
+    },
+    {
+     "multisig": "BQsDWkL4",
+     "tx_index": 103,
+     "stale": 99,
+     "want": 4,
+     "read": 4
+    },
+    {
+     "multisig": "Bins1KqA",
+     "tx_index": 279,
+     "stale": 212,
+     "want": 10,
+     "read": 10
+    },
+    {
+     "multisig": "Bwp3EMRE",
+     "tx_index": 53,
+     "stale": 23,
+     "want": 10,
+     "read": 10
+    },
+    {
+     "multisig": "BxYpchCW",
+     "tx_index": 26,
+     "stale": 24,
+     "want": 2,
+     "read": 2
+    },
+    {
+     "multisig": "C9sTdCdu",
+     "tx_index": 245,
+     "stale": 86,
+     "want": 10,
+     "read": 10
+    },
+    {
+     "multisig": "D9hCYgC6",
+     "tx_index": 251,
+     "stale": 184,
+     "want": 10,
+     "read": 2
+    },
+    {
+     "multisig": "EyP54gEr",
+     "tx_index": 6,
+     "stale": 2,
+     "want": 4,
+     "read": 4
+    },
+    {
+     "multisig": "F7itfPsE",
+     "tx_index": 23,
+     "stale": 18,
+     "want": 5,
+     "read": 5
+    },
+    {
+     "multisig": "FXyzyVsm",
+     "tx_index": 190,
+     "stale": 160,
+     "want": 10,
+     "read": 10
+    },
+    {
+     "multisig": "FzUCNVYb",
+     "tx_index": 0,
+     "stale": 0,
+     "want": 0,
+     "read": 0
+    },
+    {
+     "multisig": "G97eJFX7",
+     "tx_index": 41,
+     "stale": 0,
+     "want": 10,
+     "read": 10
+    },
+    {
+     "multisig": "GPuMML3F",
+     "tx_index": 68,
+     "stale": 58,
+     "want": 10,
+     "read": 10
+    },
+    {
+     "multisig": "H3vvWhKW",
+     "tx_index": 11,
+     "stale": 4,
+     "want": 7,
+     "read": 7
+    },
+    {
+     "multisig": "HB3boZwy",
+     "tx_index": 5,
+     "stale": 0,
+     "want": 5,
+     "read": 5
+    },
+    {
+     "multisig": "HrBPcYsP",
+     "tx_index": 9,
+     "stale": 0,
+     "want": 9,
+     "read": 9
+    }
+   ],
+   "note": "읽어야 할 번호 중 계정이 닫힌(정리된) 것은 읽은 수에서 빠진다"
+  },
+  {
+   "target": "read_program_settings.targets",
+   "unit": "설정 계정",
+   "candidates_pda": 72,
+   "ntt_tokens": 7,
+   "ccip_tokens": 3,
+   "matched": 32,
+   "by_kind": {
+    "oft_store": 19,
+    "oft_config": 3,
+    "ntt_config": 7,
+    "ccip_state": 3
+   },
+   "ntt_found": 7,
+   "ccip_found": 3,
+   "oft_tokens_in_oft_admin_file": 11,
+   "note": "NTT 7개·CCIP 3개 브릿지 토큰은 모두 설정 계정을 찾아야 한다"
+  },
+  {
+   "target": "read_program_settings.targets",
+   "unit": "11-21에 해독한 OFT 계정",
+   "expected": 11,
+   "read": 11,
+   "missing": []
+  },
+  {
+   "target": "read_program_settings.scan_peers",
+   "unit": "프로그램",
+   "programs": 25,
+   "peers": 382,
+   "owned": 104,
+   "found_but_none_owned": [
+    {
+     "program": "4S4vn2PZ",
+     "tokens": "CAKE",
+     "found": 10,
+     "owned": 0
+    }
+   ],
+   "detail": [
+    {
+     "program": "3nuw8PfK",
+     "tokens": "PEAQ",
+     "found": 5,
+     "owned": 4
+    },
+    {
+     "program": "4S4vn2PZ",
+     "tokens": "CAKE",
+     "found": 10,
+     "owned": 0
+    },
+    {
+     "program": "5sVQd9ae",
+     "tokens": "ENA",
+     "found": 18,
+     "owned": 17
+    },
+    {
+     "program": "6N5uuDXo",
+     "tokens": "INJ",
+     "found": 2,
+     "owned": 1
+    },
+    {
+     "program": "6U1gVgVs",
+     "tokens": "APE",
+     "found": 9,
+     "owned": 9
+    },
+    {
+     "program": "8hQ8mxZZ",
+     "tokens": "CPOOL",
+     "found": 1,
+     "owned": 1
+    },
+    {
+     "program": "9S6fwN8g",
+     "tokens": "USDE",
+     "found": 19,
+     "owned": 19
+    },
+    {
+     "program": "A8W6AL4J",
+     "tokens": "ZAMA",
+     "found": 16,
+     "owned": 1
+    },
+    {
+     "program": "B89LhNLF",
+     "tokens": "PYBOBO",
+     "found": 2,
+     "owned": 2
+    },
+    {
+     "program": "BCE3naS4",
+     "tokens": "BMT",
+     "found": 3,
+     "owned": 1
+    },
+    {
+     "program": "BcRpUE1j",
+     "tokens": "CHZ·INTER·JUV",
+     "found": 176,
+     "owned": 7
+    },
+    {
+     "program": "Ec7reZd3",
+     "tokens": "SOON",
+     "found": 4,
+     "owned": 4
+    },
+    {
+     "program": "GZGX6QfU",
+     "tokens": "ORDER",
+     "found": 9,
+     "owned": 9
+    },
+    {
+     "program": "HRPXLCqs",
+     "tokens": "CARV",
+     "found": 62,
+     "owned": 2
+    },
+    {
+     "program": "Hy1aPYd9",
+     "tokens": "HOME",
+     "found": 8,
+     "owned": 2
+    },
+    {
+     "program": "NTTP3iwx",
+     "tokens": "AAVE",
+     "found": 1,
+     "owned": 1
+    },
+    {
+     "program": "NTtMvjvN",
+     "tokens": "CHIP",
+     "found": 1,
+     "owned": 1
+    },
+    {
+     "program": "NtTtwqVX",
+     "tokens": "REZ",
+     "found": 1,
+     "owned": 1
+    },
+    {
+     "program": "SKYTAiJR",
+     "tokens": "USDS",
+     "found": 1,
+     "owned": 1
+    },
+    {
+     "program": "nTTW7PJX",
+     "tokens": "BILL",
+     "found": 1,
+     "owned": 1
+    },
+    {
+     "program": "ntTrjS9n",
+     "tokens": "GEOD",
+     "found": 1,
+     "owned": 1
+    },
+    {
+     "program": "ntt11hdA",
+     "tokens": "BIO",
+     "found": 3,
+     "owned": 3
+    },
+    {
+     "program": "nttLq3Zs",
+     "tokens": "WCT",
+     "found": 3,
+     "owned": 3
+    },
+    {
+     "program": "paxosVkY",
+     "tokens": "PAXG·PYUSD·USDG",
+     "found": 19,
+     "owned": 7
+    },
+    {
+     "program": "woo98ny1",
+     "tokens": "WOO",
+     "found": 7,
+     "owned": 6
+    }
+   ]
+  },
+  {
+   "target": "read_program_settings.scan_peers",
+   "unit": "소속 0개 프로그램 점검",
+   "detail": [
+    {
+     "program": "4S4vn2PZ",
+     "stores_in_targets": 1,
+     "peer_accounts": 10,
+     "match_if_eid_little_endian": 0
+    }
+   ]
+  },
+  {
+   "target": "report.event_reports(메인넷)",
+   "unit": "민트 계정 치명·높음 사건",
+   "expected": 27,
+   "read": 27,
+   "missing": []
+  }
+ ],
+ "not_checked": [
+  "DAXA 모범사례 원본 PDF(조사_규정.md 발췌와만 대조)",
+  "대회 안내 원본 docx(사용자가 붙여 넣은 안내문·대회_요강.md와만 대조)",
+  "보도·논문·경쟁 도구 원문(조사 기록과만 대조)",
+  "배포된 프로그램이 공개 소스와 같은지",
+  "브릿지 상대 체인 거래를 그 체인에서 직접 다시 읽기",
+  "2026-11-27~30 메인넷 사건 41건의 체인 재조회"
+ ]
+}

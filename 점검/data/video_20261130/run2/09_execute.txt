@@ -1,0 +1,1 @@
+  장면: 제안 #2 실행: https://explorer.solana.com/tx/3gZRt4ZrHGfMttRXMceZq55WNJ1J1YoN24fF76uMdapC2SNNJDDkQu94kFQBejRwtsbnmLcUuo7mpkhFnS2thbGA?cluster=devnet

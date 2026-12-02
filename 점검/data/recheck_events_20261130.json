@@ -1,0 +1,654 @@
+{
+ "checked_at": "2026-11-30T16:57:12+09:00",
+ "events": 42,
+ "verdicts": {
+  "발행 합 ≥ 증가(차이는 소각일 수 있음, 소각 미대조)": 9,
+  "미대조(거래 많음)": 12,
+  "일치": 19,
+  "일치(발행 쪽)": 2
+ },
+ "by_kind": {
+  "공급량|발행 합 ≥ 증가(차이는 소각일 수 있음, 소각 미대조)": 9,
+  "공급량|미대조(거래 많음)": 12,
+  "공급량|일치": 4,
+  "공급량|일치(발행 쪽)": 2,
+  "Squads 제안|일치": 15
+ },
+ "rpc_calls": {
+  "getMultipleAccounts": 2,
+  "getSignaturesForAddress": 165,
+  "getTransaction": 164
+ },
+ "rows": [
+  {
+   "at": "2026-11-27T23:05:16+09:00",
+   "since": "2026-11-21T14:11:31+09:00",
+   "severity": "높음",
+   "token": "AAVE",
+   "kind": "공급량",
+   "verdict": "발행 합 ≥ 증가(차이는 소각일 수 있음, 소각 미대조)",
+   "want": 9635620872,
+   "got": 9636000000,
+   "minted": 35200000000,
+   "txs": 17,
+   "via": "발행 권한 주소 거래",
+   "note": "민트 거래가 많아 발행 권한 주소 거래만 읽음"
+  },
+  {
+   "at": "2026-11-27T23:05:16+09:00",
+   "since": "2026-11-21T14:11:31+09:00",
+   "severity": "높음",
+   "token": "BILL",
+   "kind": "공급량",
+   "verdict": "발행 합 ≥ 증가(차이는 소각일 수 있음, 소각 미대조)",
+   "want": 26163744943572,
+   "got": 26163744943587,
+   "minted": 28366740338068,
+   "txs": 31,
+   "via": "발행 권한 주소 거래",
+   "note": "민트 거래가 많아 발행 권한 주소 거래만 읽음"
+  },
+  {
+   "at": "2026-11-27T23:05:16+09:00",
+   "since": "2026-11-21T14:11:31+09:00",
+   "severity": "높음",
+   "token": "BLEND",
+   "kind": "공급량",
+   "verdict": "미대조(거래 많음)",
+   "want": 189603333544771,
+   "txs": 74,
+   "note": "민트 거래 74건(상한 40)"
+  },
+  {
+   "at": "2026-11-27T23:05:16+09:00",
+   "since": "2026-11-21T14:11:31+09:00",
+   "severity": "높음",
+   "token": "DAO",
+   "kind": "공급량",
+   "verdict": "미대조(거래 많음)",
+   "want": 3776490165307,
+   "txs": 91,
+   "note": "민트 거래 91건(상한 40)"
+  },
+  {
+   "at": "2026-11-27T23:05:16+09:00",
+   "since": "2026-11-21T14:11:31+09:00",
+   "severity": "높음",
+   "token": "ENA",
+   "kind": "공급량",
+   "verdict": "발행 합 ≥ 증가(차이는 소각일 수 있음, 소각 미대조)",
+   "want": 137597483067141,
+   "got": 137600000000000,
+   "minted": 137600000000000,
+   "txs": 4,
+   "via": "발행 권한 주소 거래",
+   "note": "민트 거래가 많아 발행 권한 주소 거래만 읽음"
+  },
+  {
+   "at": "2026-11-27T23:05:16+09:00",
+   "since": "2026-11-21T14:11:31+09:00",
+   "severity": "높음",
+   "token": "FLUID",
+   "kind": "공급량",
+   "verdict": "미대조(거래 많음)",
+   "want": 14855350666248,
+   "txs": 1746,
+   "note": "민트 거래 1746건(상한 40)"
+  },
+  {
+   "at": "2026-11-27T23:05:16+09:00",
+   "since": "2026-11-21T14:11:31+09:00",
+   "severity": "높음",
+   "token": "INJ",
+   "kind": "공급량",
+   "verdict": "발행 합 ≥ 증가(차이는 소각일 수 있음, 소각 미대조)",
+   "want": 4883688830245,
+   "got": 4883691319000,
+   "minted": 4894256382000,
+   "txs": 9,
+   "via": "발행 권한 주소 거래",
+   "note": "민트 거래가 많아 발행 권한 주소 거래만 읽음"
+  },
+  {
+   "at": "2026-11-27T23:05:16+09:00",
+   "since": "2026-11-21T14:11:31+09:00",
+   "severity": "높음",
+   "token": "ORDER",
+   "kind": "공급량",
+   "verdict": "미대조(거래 많음)",
+   "want": 1588243502526178,
+   "txs": 140,
+   "note": "민트 거래 140건(상한 40)"
+  },
+  {
+   "at": "2026-11-27T23:05:16+09:00",
+   "since": "2026-11-21T14:11:31+09:00",
+   "severity": "높음",
+   "token": "PAXG",
+   "kind": "공급량",
+   "verdict": "발행 합 ≥ 증가(차이는 소각일 수 있음, 소각 미대조)",
+   "want": 54084957,
+   "got": 60407718,
+   "minted": 60407718,
+   "txs": 37,
+   "via": "발행 권한 주소 거래",
+   "note": "민트 거래가 많아 발행 권한 주소 거래만 읽음"
+  },
+  {
+   "at": "2026-11-27T23:05:16+09:00",
+   "since": "2026-11-21T14:11:31+09:00",
+   "severity": "높음",
+   "token": "PEAQ",
+   "kind": "공급량",
+   "verdict": "미대조(거래 많음)",
+   "want": 1136016672616998,
+   "txs": 88,
+   "note": "발행 권한 주소 거래 88건(상한 40)"
+  },
+  {
+   "at": "2026-11-27T23:05:16+09:00",
+   "since": "2026-11-21T14:11:31+09:00",
+   "severity": "높음",
+   "token": "REZ",
+   "kind": "공급량",
+   "verdict": "미대조(거래 많음)",
+   "want": 94844905000000,
+   "txs": 42,
+   "note": "민트 거래 42건(상한 40)"
+  },
+  {
+   "at": "2026-11-27T23:05:16+09:00",
+   "since": "2026-11-21T14:11:31+09:00",
+   "severity": "높음",
+   "token": "SD",
+   "kind": "공급량",
+   "verdict": "일치",
+   "want": 60107704904,
+   "got": 60107704904,
+   "txs": 6
+  },
+  {
+   "at": "2026-11-27T23:05:16+09:00",
+   "since": "2026-11-21T14:11:31+09:00",
+   "severity": "높음",
+   "token": "TURBO",
+   "kind": "공급량",
+   "verdict": "미대조(거래 많음)",
+   "want": 303863591804849,
+   "txs": 3942,
+   "note": "민트 거래 3942건(상한 40)"
+  },
+  {
+   "at": "2026-11-27T23:05:16+09:00",
+   "since": "2026-11-21T14:11:31+09:00",
+   "severity": "정보",
+   "token": "USDC",
+   "kind": "공급량",
+   "verdict": "발행 합 ≥ 증가(차이는 소각일 수 있음, 소각 미대조)",
+   "want": 88099409036190,
+   "got": 4680000000000000,
+   "minted": 4680000000000000,
+   "txs": 28,
+   "via": "발행 권한 주소 거래",
+   "note": "민트 거래가 많아 발행 권한 주소 거래만 읽음"
+  },
+  {
+   "at": "2026-11-28T01:25:00+09:00",
+   "since": "2026-11-28T01:19:56+09:00",
+   "severity": "높음",
+   "token": "LINK",
+   "kind": "공급량",
+   "verdict": "일치(발행 쪽)",
+   "want": 480000000000,
+   "got": 480000000000,
+   "minted": 480000000000,
+   "txs": 1,
+   "via": "발행 권한 주소 거래",
+   "note": "민트 거래가 많아 발행 권한 주소 거래만 읽음"
+  },
+  {
+   "at": "2026-11-28T04:27:33+09:00",
+   "since": "2026-11-28T04:22:29+09:00",
+   "severity": "정보",
+   "token": "USDC",
+   "kind": "공급량",
+   "verdict": "발행 합 ≥ 증가(차이는 소각일 수 있음, 소각 미대조)",
+   "want": 269998992477382,
+   "got": 270000000000000,
+   "minted": 270000000000000,
+   "txs": 2,
+   "via": "발행 권한 주소 거래",
+   "note": "민트 거래가 많아 발행 권한 주소 거래만 읽음"
+  },
+  {
+   "at": "2026-11-28T07:29:50+09:00",
+   "since": "2026-11-28T07:24:46+09:00",
+   "severity": "정보",
+   "token": "USDC",
+   "kind": "공급량",
+   "verdict": "발행 합 ≥ 증가(차이는 소각일 수 있음, 소각 미대조)",
+   "want": 539995358669055,
+   "got": 540000000000000,
+   "minted": 540000000000000,
+   "txs": 4,
+   "via": "발행 권한 주소 거래",
+   "note": "민트 거래가 많아 발행 권한 주소 거래만 읽음"
+  },
+  {
+   "at": "2026-11-28T08:00:14+09:00",
+   "since": "2026-11-28T07:55:11+09:00",
+   "severity": "정보",
+   "token": "PYUSD",
+   "kind": "공급량",
+   "verdict": "일치(발행 쪽)",
+   "want": 12975278150000,
+   "got": 12975278150000,
+   "minted": 12975278150000,
+   "txs": 1,
+   "via": "발행 권한 주소 거래",
+   "note": "민트 거래가 많아 발행 권한 주소 거래만 읽음"
+  },
+  {
+   "at": "2026-11-29T14:38:11+09:00",
+   "since": "2026-11-28T10:42:45+09:00",
+   "severity": "높음",
+   "token": "LINK",
+   "kind": "공급량",
+   "verdict": "미대조(거래 많음)",
+   "want": 479999999999,
+   "txs": 535,
+   "note": "민트 거래 535건(상한 40)"
+  },
+  {
+   "at": "2026-11-29T14:38:11+09:00",
+   "since": "2026-11-28T10:42:45+09:00",
+   "severity": "정보",
+   "token": "USDE",
+   "kind": "공급량",
+   "verdict": "미대조(거래 많음)",
+   "want": 4703554992683000,
+   "txs": 2124,
+   "note": "민트 거래 2125건(상한 40)"
+  },
+  {
+   "at": "2026-11-29T17:30:44+09:00",
+   "since": "2026-11-29T17:25:39+09:00",
+   "severity": "높음",
+   "token": "APE",
+   "kind": "공급량",
+   "verdict": "일치",
+   "want": 69600000000000,
+   "got": 69600000000000,
+   "txs": 4
+  },
+  {
+   "at": "2026-11-30T07:43:16+09:00",
+   "since": "2026-11-29T19:37:46+09:00",
+   "severity": "높음",
+   "token": "LINK",
+   "kind": "공급량",
+   "verdict": "미대조(거래 많음)",
+   "want": 479985469624,
+   "txs": 7633,
+   "note": "민트 거래 7633건(상한 40)"
+  },
+  {
+   "at": "2026-11-30T07:43:16+09:00",
+   "since": "2026-11-29T19:37:46+09:00",
+   "severity": "높음",
+   "token": "ORDER",
+   "kind": "공급량",
+   "verdict": "일치",
+   "want": 1597600000000000,
+   "got": 1597600000000000,
+   "txs": 9
+  },
+  {
+   "at": "2026-11-30T08:18:50+09:00",
+   "since": "2026-11-30T08:13:45+09:00",
+   "severity": "정보",
+   "token": "EURC",
+   "kind": "공급량",
+   "verdict": "미대조(거래 많음)",
+   "want": 20000000000000,
+   "txs": 94,
+   "note": "민트 거래 135건(상한 40)"
+  },
+  {
+   "at": "2026-11-30T08:18:50+09:00",
+   "since": "2026-11-30T08:13:45+09:00",
+   "severity": "정보",
+   "token": "USDC",
+   "kind": "공급량",
+   "verdict": "발행 합 ≥ 증가(차이는 소각일 수 있음, 소각 미대조)",
+   "want": 248992980207516,
+   "got": 250000000000000,
+   "minted": 250000000000000,
+   "txs": 1,
+   "via": "발행 권한 주소 거래",
+   "note": "민트 거래가 많아 발행 권한 주소 거래만 읽음"
+  },
+  {
+   "at": "2026-11-30T10:59:34+09:00",
+   "since": "2026-11-30T10:58:10+09:00",
+   "severity": "중간",
+   "token": "ORCA 발행 Squads",
+   "kind": "Squads 제안",
+   "index": 100,
+   "multisig": "BQsDWkL417U4tVE2sDnPks469pKdm6YzFgKH77doiEjF",
+   "recorded": [
+    "투표 중",
+    0
+   ],
+   "now": [
+    "투표 중",
+    0
+   ],
+   "lines_same": true,
+   "start_same": true,
+   "verdict": "일치"
+  },
+  {
+   "at": "2026-11-30T10:59:34+09:00",
+   "since": "2026-11-30T10:58:10+09:00",
+   "severity": "중간",
+   "token": "ORCA 발행 Squads",
+   "kind": "Squads 제안",
+   "index": 101,
+   "multisig": "BQsDWkL417U4tVE2sDnPks469pKdm6YzFgKH77doiEjF",
+   "recorded": [
+    "투표 중",
+    0
+   ],
+   "now": [
+    "투표 중",
+    0
+   ],
+   "lines_same": true,
+   "start_same": true,
+   "verdict": "일치"
+  },
+  {
+   "at": "2026-11-30T10:59:34+09:00",
+   "since": "2026-11-30T10:58:10+09:00",
+   "severity": "중간",
+   "token": "ORCA 발행 Squads",
+   "kind": "Squads 제안",
+   "index": 102,
+   "multisig": "BQsDWkL417U4tVE2sDnPks469pKdm6YzFgKH77doiEjF",
+   "recorded": [
+    "투표 중",
+    0
+   ],
+   "now": [
+    "투표 중",
+    0
+   ],
+   "lines_same": true,
+   "start_same": true,
+   "verdict": "일치"
+  },
+  {
+   "at": "2026-11-30T10:59:34+09:00",
+   "since": "2026-11-30T10:58:10+09:00",
+   "severity": "중간",
+   "token": "프로그램 oft(ZAMA) 업그레이드 권한 Squads",
+   "kind": "Squads 제안",
+   "index": 3,
+   "multisig": "HB3boZwyCUmjCo2uPWfVS2WKYmdgGv2XVpRgUaX5CkxC",
+   "recorded": [
+    "투표 중",
+    1
+   ],
+   "now": [
+    "투표 중",
+    1
+   ],
+   "lines_same": true,
+   "start_same": true,
+   "verdict": "일치"
+  },
+  {
+   "at": "2026-11-30T10:59:34+09:00",
+   "since": "2026-11-30T10:58:10+09:00",
+   "severity": "중간",
+   "token": "프로그램 oft(ZAMA) 업그레이드 권한 Squads",
+   "kind": "Squads 제안",
+   "index": 4,
+   "multisig": "HB3boZwyCUmjCo2uPWfVS2WKYmdgGv2XVpRgUaX5CkxC",
+   "recorded": [
+    "투표 중",
+    1
+   ],
+   "now": [
+    "투표 중",
+    1
+   ],
+   "lines_same": true,
+   "start_same": true,
+   "verdict": "일치"
+  },
+  {
+   "at": "2026-11-30T10:59:34+09:00",
+   "since": "2026-11-30T10:58:10+09:00",
+   "severity": "중간",
+   "token": "프로그램 oft(ZAMA) 업그레이드 권한 Squads",
+   "kind": "Squads 제안",
+   "index": 5,
+   "multisig": "HB3boZwyCUmjCo2uPWfVS2WKYmdgGv2XVpRgUaX5CkxC",
+   "recorded": [
+    "투표 중",
+    1
+   ],
+   "now": [
+    "투표 중",
+    1
+   ],
+   "lines_same": true,
+   "start_same": true,
+   "verdict": "일치"
+  },
+  {
+   "at": "2026-11-30T10:59:34+09:00",
+   "since": "2026-11-30T10:58:10+09:00",
+   "severity": "정보",
+   "token": "프로그램 8hQ8mxZZ(CPOOL) 업그레이드 권한 Squads",
+   "kind": "Squads 제안",
+   "index": 10,
+   "multisig": "2BKH1GkYDFpW573cqzdUe2YZbGpFEPVXmPsT1FYQPMcj",
+   "recorded": [
+    "투표 중",
+    1
+   ],
+   "now": [
+    "투표 중",
+    1
+   ],
+   "lines_same": true,
+   "start_same": true,
+   "verdict": "일치"
+  },
+  {
+   "at": "2026-11-30T10:59:34+09:00",
+   "since": "2026-11-30T10:58:10+09:00",
+   "severity": "정보",
+   "token": "프로그램 Hy1aPYd9(HOME) 업그레이드 권한 Squads",
+   "kind": "Squads 제안",
+   "index": 5,
+   "multisig": "8yzfALr4rnNxVtmy26Up538EQEon7s9qTbareCUv465k",
+   "recorded": [
+    "투표 중",
+    4
+   ],
+   "now": [
+    "투표 중",
+    4
+   ],
+   "lines_same": true,
+   "start_same": true,
+   "verdict": "일치"
+  },
+  {
+   "at": "2026-11-30T10:59:34+09:00",
+   "since": "2026-11-30T10:58:10+09:00",
+   "severity": "정보",
+   "token": "프로그램 nttLq3Zs(WCT) 업그레이드 권한 Squads",
+   "kind": "Squads 제안",
+   "index": 21,
+   "multisig": "F7itfPsEQcprTYTbz41QGNW4BXMVGhhYBymgxUjXjRSL",
+   "recorded": [
+    "투표 중",
+    2
+   ],
+   "now": [
+    "투표 중",
+    2
+   ],
+   "lines_same": true,
+   "start_same": true,
+   "verdict": "일치"
+  },
+  {
+   "at": "2026-11-30T10:59:34+09:00",
+   "since": "2026-11-30T10:58:10+09:00",
+   "severity": "정보",
+   "token": "프로그램 nttLq3Zs(WCT) 업그레이드 권한 Squads",
+   "kind": "Squads 제안",
+   "index": 22,
+   "multisig": "F7itfPsEQcprTYTbz41QGNW4BXMVGhhYBymgxUjXjRSL",
+   "recorded": [
+    "투표 중",
+    2
+   ],
+   "now": [
+    "투표 중",
+    2
+   ],
+   "lines_same": true,
+   "start_same": true,
+   "verdict": "일치"
+  },
+  {
+   "at": "2026-11-30T10:59:34+09:00",
+   "since": "2026-11-30T10:58:10+09:00",
+   "severity": "정보",
+   "token": "프로그램 nttLq3Zs(WCT) 업그레이드 권한 Squads",
+   "kind": "Squads 제안",
+   "index": 23,
+   "multisig": "F7itfPsEQcprTYTbz41QGNW4BXMVGhhYBymgxUjXjRSL",
+   "recorded": [
+    "투표 중",
+    0
+   ],
+   "now": [
+    "투표 중",
+    0
+   ],
+   "lines_same": true,
+   "start_same": true,
+   "verdict": "일치"
+  },
+  {
+   "at": "2026-11-30T10:59:34+09:00",
+   "since": "2026-11-30T10:58:10+09:00",
+   "severity": "정보",
+   "token": "프로그램 6U1gVgVs(APE) 업그레이드 권한 Squads",
+   "kind": "Squads 제안",
+   "index": 59,
+   "multisig": "GPuMML3FeJXTr948CvTwSYANHm74RSW5iUibw5T6vSfa",
+   "recorded": [
+    "투표 중",
+    2
+   ],
+   "now": [
+    "투표 중",
+    2
+   ],
+   "lines_same": true,
+   "start_same": true,
+   "verdict": "일치"
+  },
+  {
+   "at": "2026-11-30T10:59:34+09:00",
+   "since": "2026-11-30T10:58:10+09:00",
+   "severity": "정보",
+   "token": "프로그램 Ec7reZd3(SOON) 업그레이드 권한 Squads",
+   "kind": "Squads 제안",
+   "index": 6,
+   "multisig": "H3vvWhKW6xPn9JVg8HMGPduSwciWRRadFTFjkUFAibud",
+   "recorded": [
+    "투표 중",
+    0
+   ],
+   "now": [
+    "투표 중",
+    0
+   ],
+   "lines_same": true,
+   "start_same": true,
+   "verdict": "일치"
+  },
+  {
+   "at": "2026-11-30T10:59:34+09:00",
+   "since": "2026-11-30T10:58:10+09:00",
+   "severity": "정보",
+   "token": "프로그램 Ec7reZd3(SOON) 업그레이드 권한 Squads",
+   "kind": "Squads 제안",
+   "index": 7,
+   "multisig": "H3vvWhKW6xPn9JVg8HMGPduSwciWRRadFTFjkUFAibud",
+   "recorded": [
+    "투표 중",
+    0
+   ],
+   "now": [
+    "투표 중",
+    0
+   ],
+   "lines_same": true,
+   "start_same": true,
+   "verdict": "일치"
+  },
+  {
+   "at": "2026-11-30T10:59:34+09:00",
+   "since": "2026-11-30T10:58:10+09:00",
+   "severity": "정보",
+   "token": "프로그램 Ec7reZd3(SOON) 업그레이드 권한 Squads",
+   "kind": "Squads 제안",
+   "index": 8,
+   "multisig": "H3vvWhKW6xPn9JVg8HMGPduSwciWRRadFTFjkUFAibud",
+   "recorded": [
+    "투표 중",
+    0
+   ],
+   "now": [
+    "투표 중",
+    0
+   ],
+   "lines_same": true,
+   "start_same": true,
+   "verdict": "일치"
+  },
+  {
+   "at": "2026-11-30T12:17:07+09:00",
+   "since": "2026-11-30T12:12:00+09:00",
+   "severity": "중간",
+   "token": "SUSHI",
+   "kind": "공급량",
+   "verdict": "미대조(거래 많음)",
+   "want": 125754104083,
+   "txs": 803,
+   "note": "민트 거래 803건(상한 40)"
+  },
+  {
+   "at": "2026-11-30T14:29:24+09:00",
+   "since": "2026-11-30T14:24:11+09:00",
+   "severity": "중간",
+   "token": "LINK",
+   "kind": "공급량",
+   "verdict": "일치",
+   "want": 480000000000,
+   "got": 480000000000,
+   "txs": 8
+  }
+ ]
+}

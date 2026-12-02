@@ -1,0 +1,11 @@
+# 라이브 대시보드를 10분마다 다시 만든다(2026-12-02). 감시 비교는 5분마다라 화면은 길어야 15분 늦다.
+[Unit]
+Description=Rebuild authority map dashboard every 10 minutes
+
+[Timer]
+OnBootSec=3min
+OnUnitActiveSec=10min
+AccuracySec=30s
+
+[Install]
+WantedBy=timers.target

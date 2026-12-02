@@ -1,0 +1,1244 @@
+{
+ "checked_at": "2026-12-01T17:59:01+09:00",
+ "pending_mid_up": 45,
+ "read": {
+  "tx_index_sum": 2201,
+  "dead": 146,
+  "pending_all": 95,
+  "stale_exec": 14
+ },
+ "counts": {
+  "종류": {
+   "vault": 20,
+   "config": 11,
+   "batch": 14
+  },
+  "모의 실행": {
+   "실패": 28,
+   "성공": 5,
+   "못 함": 1
+  },
+  "실행 검사": {
+   "통과": 11
+  },
+  "무효": 14,
+  "다른 제안을 무효로 만드는 구성 변경": 10
+ },
+ "rows": [
+  {
+   "multisig": "2BKH1GkYDFpW573cqzdUe2YZbGpFEPVXmPsT1FYQPMcj",
+   "index": 10,
+   "kind": "vault",
+   "level": "높음",
+   "status": "Active",
+   "approved": 1,
+   "rejected": 1,
+   "stale": false,
+   "check": null,
+   "sim": {
+    "at": 1796115499,
+    "ok": false,
+    "err": "명령 1번째 Custom 2006(ConstraintSeeds, 계정 peer)",
+    "payer": "후보 1번째(Heth…)",
+    "log": "Program log: AnchorError caused by account: peer. Error Code: ConstraintSeeds. Error Number: 2006. Error Message: A seeds constraint was violated."
+   },
+   "others_invalidated": 0,
+   "others": [],
+   "lines": [
+    "프로그램 8hQ8…xiMv(CPOOL): 상대 체인 설정 변경(set_peer_config)"
+   ],
+   "effects": []
+  },
+  {
+   "multisig": "7dmYoorhTDsz85mEbYpg7vzGXf48kcCe7bT15RP437bi",
+   "index": 24,
+   "kind": "vault",
+   "level": "중간",
+   "status": "Active",
+   "approved": 1,
+   "rejected": 0,
+   "stale": false,
+   "check": null,
+   "sim": {
+    "at": 1796115500,
+    "ok": false,
+    "err": "명령 1번째 Custom 0(만들 계정이 이미 있음)",
+    "payer": "후보 1번째(Eks2…)",
+    "log": "Program 76y77prsiCMvXMjuoZ5VRrhG5qYBrUMYTE5WgHqgjEn6 consumed 20171 of 600000 compute units / Program 76y77prsiCMvXMjuoZ5VRrhG5qYBrUMYTE5WgHqgjEn6 failed: custom program error: 0x0"
+   },
+   "others_invalidated": 0,
+   "others": [],
+   "lines": [
+    "LayerZero CHZ OFT: 검증 설정 준비 robinhood 경로(init_config)",
+    "LayerZero CHZ OFT: 보내기 라이브러리 준비 robinhood 경로(init_send_library)",
+    "LayerZero CHZ OFT: 받기 라이브러리 준비 robinhood 경로(init_receive_library)"
+   ],
+   "effects": []
+  },
+  {
+   "multisig": "7dmYoorhTDsz85mEbYpg7vzGXf48kcCe7bT15RP437bi",
+   "index": 26,
+   "kind": "vault",
+   "level": "높음",
+   "status": "Active",
+   "approved": 1,
+   "rejected": 0,
+   "stale": false,
+   "check": null,
+   "sim": {
+    "at": 1796115501,
+    "ok": true,
+    "err": null,
+    "payer": "후보 1번째(Eks2…)"
+   },
+   "others_invalidated": 0,
+   "others": [],
+   "lines": [
+    "LayerZero CHZ OFT: 받기 검증자(DVN) 설정 robinhood 경로(set_config)"
+   ],
+   "effects": [
+    "lz_recv_uln"
+   ]
+  },
+  {
+   "multisig": "8yzfALr4rnNxVtmy26Up538EQEon7s9qTbareCUv465k",
+   "index": 5,
+   "kind": "config",
+   "level": "높음",
+   "status": "Active",
+   "approved": 4,
+   "rejected": 0,
+   "stale": false,
+   "check": [],
+   "sim": null,
+   "others_invalidated": 0,
+   "others": [],
+   "lines": [
+    "멀티시그 구성원 제거",
+    "멀티시그 승인 기준 변경 → 4"
+   ],
+   "effects": [
+    "squads"
+   ]
+  },
+  {
+   "multisig": "BGia6cEAXaSyT7yQvRWPTc1LmEF9bC7hh2Efo4JC1KN4",
+   "index": 174,
+   "kind": "batch",
+   "level": "중간",
+   "status": "Approved",
+   "approved": 3,
+   "rejected": 0,
+   "stale": true,
+   "check": null,
+   "sim": {
+    "at": 1796115501,
+    "batch": 20,
+    "ok": false,
+    "err": "[1] 명령 1번째 Custom 2505(RequireGtViolated); [2] 명령 1번째 Custom 2505(RequireGtViolated); [3] 명령 1번째 Custom 2505(RequireGtViolated); [4] 명령 1번째 Custom 2505(RequireGtViolated); [5] 명령 1번째 Custom 2505(RequireGtViolated); [6] 명령 1번째 Custom 2505(RequireGtViolated); [7] 명령 1번째 Custom 0(만들 계정이 이미 있음); [8] 명령 1번째 Custom 2505(RequireGtViolated); [9] 명령 1번째 Custom 2505(RequireGtViolated); [10] 명령 1번째 Custom 2505(RequireGtViolated); [11] 명령 1번째 Custom 2505(RequireGtViolated); [12] 명령 1번째 Custom 2505(RequireGtViolated); [13] 명령 1번째 Custom 2505(RequireGtViolated); [14] 명령 1번째 Custom 2505(RequireGtViolated); [15] 명령 1번째 Custom 2505(RequireGtViolated); [16] 명령 1번째 Custom 2505(RequireGtViolated); [17] 명령 1번째 Custom 2505(RequireGtViolated); [18] 명령 1번째 Custom 2505(RequireGtViolated); [19] 명령 1번째 Custom 2505(RequireGtViolated); [20] 명령 1번째 Custom 2505(RequireGtViolated)",
+    "payer": "후보 1번째(GMux…)"
+   },
+   "others_invalidated": 0,
+   "others": [],
+   "lines": [
+    "배치 거래 30건(하위 거래는 따로 읽음)",
+    "[1] 기타 프로그램 HpNf…jxFq 명령 × 3",
+    "[2] 기타 프로그램 HpNf…jxFq 명령 × 3"
+   ],
+   "effects": []
+  },
+  {
+   "multisig": "BGia6cEAXaSyT7yQvRWPTc1LmEF9bC7hh2Efo4JC1KN4",
+   "index": 182,
+   "kind": "batch",
+   "level": "중간",
+   "status": "Approved",
+   "approved": 3,
+   "rejected": 0,
+   "stale": true,
+   "check": null,
+   "sim": {
+    "at": 1796115507,
+    "batch": 20,
+    "ok": false,
+    "err": "[1] 명령 1번째 Custom 2505(RequireGtViolated); [2] 명령 1번째 Custom 2505(RequireGtViolated); [3] 명령 1번째 Custom 2505(RequireGtViolated); [4] 명령 1번째 Custom 2505(RequireGtViolated); [5] 명령 1번째 Custom 2505(RequireGtViolated); [6] 명령 1번째 Custom 2505(RequireGtViolated); [7] 명령 1번째 Custom 2505(RequireGtViolated); [8] 명령 1번째 Custom 2505(RequireGtViolated); [9] 명령 1번째 Custom 2505(RequireGtViolated); [10] 명령 1번째 Custom 2505(RequireGtViolated); [11] 명령 1번째 Custom 2505(RequireGtViolated); [12] 명령 1번째 Custom 2505(RequireGtViolated); [13] 명령 1번째 Custom 2505(RequireGtViolated); [14] 명령 1번째 Custom 2505(RequireGtViolated); [15] 명령 1번째 Custom 2505(RequireGtViolated); [16] 명령 1번째 Custom 2505(RequireGtViolated); [17] 명령 1번째 Custom 2505(RequireGtViolated); [18] 명령 1번째 Custom 2505(RequireGtViolated); [19] 명령 1번째 Custom 2505(RequireGtViolated); [20] 명령 1번째 Custom 2505(RequireGtViolated)",
+    "payer": "후보 1번째(GMux…)"
+   },
+   "others_invalidated": 0,
+   "others": [],
+   "lines": [
+    "배치 거래 29건(하위 거래는 따로 읽음)",
+    "[1] 기타 프로그램 HpNf…jxFq 명령 × 3",
+    "[2] 기타 프로그램 HpNf…jxFq 명령 × 3"
+   ],
+   "effects": []
+  },
+  {
+   "multisig": "BGia6cEAXaSyT7yQvRWPTc1LmEF9bC7hh2Efo4JC1KN4",
+   "index": 235,
+   "kind": "batch",
+   "level": "중간",
+   "status": "Approved",
+   "approved": 3,
+   "rejected": 0,
+   "stale": true,
+   "check": null,
+   "sim": {
+    "at": 1796115514,
+    "batch": 1,
+    "ok": false,
+    "err": "[1] 명령 1번째 Custom 0(만들 계정이 이미 있음)",
+    "payer": "후보 1번째(GMux…)"
+   },
+   "others_invalidated": 0,
+   "others": [],
+   "lines": [
+    "배치 거래 1건(하위 거래는 따로 읽음)",
+    "[1] 기타 프로그램 HpNf…jxFq 명령"
+   ],
+   "effects": []
+  },
+  {
+   "multisig": "BGia6cEAXaSyT7yQvRWPTc1LmEF9bC7hh2Efo4JC1KN4",
+   "index": 241,
+   "kind": "batch",
+   "level": "중간",
+   "status": "Approved",
+   "approved": 3,
+   "rejected": 0,
+   "stale": true,
+   "check": null,
+   "sim": {
+    "at": 1796115515,
+    "batch": 1,
+    "ok": false,
+    "err": "[1] 명령 1번째 Custom 0(만들 계정이 이미 있음)",
+    "payer": "후보 1번째(GMux…)"
+   },
+   "others_invalidated": 0,
+   "others": [],
+   "lines": [
+    "배치 거래 1건(하위 거래는 따로 읽음)",
+    "[1] 기타 프로그램 HpNf…jxFq 명령 × 2"
+   ],
+   "effects": []
+  },
+  {
+   "multisig": "BGia6cEAXaSyT7yQvRWPTc1LmEF9bC7hh2Efo4JC1KN4",
+   "index": 246,
+   "kind": "batch",
+   "level": "중간",
+   "status": "Approved",
+   "approved": 3,
+   "rejected": 0,
+   "stale": true,
+   "check": null,
+   "sim": {
+    "at": 1796115516,
+    "batch": 20,
+    "ok": false,
+    "err": "[1] 명령 1번째 Custom 2505(RequireGtViolated); [2] 명령 1번째 Custom 2505(RequireGtViolated); [3] 명령 1번째 Custom 2505(RequireGtViolated); [4] 명령 1번째 Custom 2505(RequireGtViolated); [5] 명령 1번째 Custom 2505(RequireGtViolated); [6] 명령 1번째 Custom 2505(RequireGtViolated); [7] 명령 1번째 Custom 2505(RequireGtViolated); [8] 명령 1번째 Custom 2505(RequireGtViolated); [9] 명령 1번째 Custom 2505(RequireGtViolated); [10] 명령 1번째 Custom 2505(RequireGtViolated); [11] 명령 1번째 Custom 2505(RequireGtViolated); [12] 명령 1번째 Custom 2505(RequireGtViolated); [13] 명령 1번째 Custom 2505(RequireGtViolated); [14] 명령 1번째 Custom 2505(RequireGtViolated); [15] 명령 1번째 Custom 2505(RequireGtViolated); [16] 명령 1번째 Custom 2505(RequireGtViolated); [17] 명령 1번째 Custom 2505(RequireGtViolated); [18] 명령 1번째 Custom 2505(RequireGtViolated); [19] 명령 1번째 Custom 2505(RequireGtViolated); [20] 명령 1번째 Custom 2505(RequireGtViolated)",
+    "payer": "후보 1번째(GMux…)"
+   },
+   "others_invalidated": 0,
+   "others": [],
+   "lines": [
+    "배치 거래 20건(하위 거래는 따로 읽음)",
+    "[1] 기타 프로그램 HpNf…jxFq 명령 × 3",
+    "[2] 기타 프로그램 HpNf…jxFq 명령 × 3"
+   ],
+   "effects": []
+  },
+  {
+   "multisig": "BGia6cEAXaSyT7yQvRWPTc1LmEF9bC7hh2Efo4JC1KN4",
+   "index": 292,
+   "kind": "batch",
+   "level": "중간",
+   "status": "Approved",
+   "approved": 3,
+   "rejected": 0,
+   "stale": false,
+   "check": null,
+   "sim": {
+    "at": 1796115522,
+    "batch": 1,
+    "ok": false,
+    "err": "[1] 명령 1번째 Custom 0(만들 계정이 이미 있음)",
+    "payer": "후보 1번째(GMux…)"
+   },
+   "others_invalidated": 0,
+   "others": [],
+   "lines": [
+    "배치 거래 1건(하위 거래는 따로 읽음)",
+    "[1] 기타 프로그램 HpNf…jxFq 명령 × 2"
+   ],
+   "effects": []
+  },
+  {
+   "multisig": "BGia6cEAXaSyT7yQvRWPTc1LmEF9bC7hh2Efo4JC1KN4",
+   "index": 294,
+   "kind": "batch",
+   "level": "중간",
+   "status": "Draft",
+   "approved": 0,
+   "rejected": 0,
+   "stale": false,
+   "check": null,
+   "sim": {
+    "at": 1796115523,
+    "batch": 4,
+    "ok": false,
+    "err": "[1] 명령 1번째 Custom 2505(RequireGtViolated); [2] 명령 1번째 Custom 2505(RequireGtViolated); [3] 명령 1번째 Custom 2505(RequireGtViolated); [4] 명령 1번째 Custom 2505(RequireGtViolated)",
+    "payer": "후보 1번째(GMux…)"
+   },
+   "others_invalidated": 0,
+   "others": [],
+   "lines": [
+    "배치 거래 4건(하위 거래는 따로 읽음)",
+    "[1] 기타 프로그램 HpNf…jxFq 명령 × 3",
+    "[2] 기타 프로그램 HpNf…jxFq 명령 × 3"
+   ],
+   "effects": []
+  },
+  {
+   "multisig": "BGia6cEAXaSyT7yQvRWPTc1LmEF9bC7hh2Efo4JC1KN4",
+   "index": 296,
+   "kind": "batch",
+   "level": "중간",
+   "status": "Draft",
+   "approved": 0,
+   "rejected": 0,
+   "stale": false,
+   "check": null,
+   "sim": {
+    "at": 1796115524,
+    "ok": null,
+    "empty": true,
+    "err": "읽은 하위 거래가 없어 돌릴 명령이 없음"
+   },
+   "others_invalidated": 0,
+   "others": [],
+   "lines": [
+    "배치 거래 0건(하위 거래는 따로 읽음)"
+   ],
+   "effects": []
+  },
+  {
+   "multisig": "BGia6cEAXaSyT7yQvRWPTc1LmEF9bC7hh2Efo4JC1KN4",
+   "index": 300,
+   "kind": "batch",
+   "level": "중간",
+   "status": "Active",
+   "approved": 0,
+   "rejected": 0,
+   "stale": false,
+   "check": null,
+   "sim": {
+    "at": 1796115524,
+    "batch": 5,
+    "ok": false,
+    "err": "[1] 명령 1번째 Custom 2505(RequireGtViolated); [2] 명령 1번째 Custom 2505(RequireGtViolated); [3] 명령 1번째 Custom 2505(RequireGtViolated); [4] 명령 1번째 Custom 2505(RequireGtViolated); [5] 명령 1번째 Custom 2505(RequireGtViolated)",
+    "payer": "후보 1번째(GMux…)"
+   },
+   "others_invalidated": 0,
+   "others": [],
+   "lines": [
+    "배치 거래 5건(하위 거래는 따로 읽음)",
+    "[1] 기타 프로그램 HpNf…jxFq 명령 × 3",
+    "[2] 기타 프로그램 HpNf…jxFq 명령 × 3"
+   ],
+   "effects": []
+  },
+  {
+   "multisig": "BGia6cEAXaSyT7yQvRWPTc1LmEF9bC7hh2Efo4JC1KN4",
+   "index": 302,
+   "kind": "batch",
+   "level": "중간",
+   "status": "Draft",
+   "approved": 0,
+   "rejected": 0,
+   "stale": false,
+   "check": null,
+   "sim": {
+    "at": 1796115526,
+    "batch": 1,
+    "ok": false,
+    "err": "[1] 명령 1번째 Custom 2505(RequireGtViolated)",
+    "payer": "후보 1번째(GMux…)"
+   },
+   "others_invalidated": 0,
+   "others": [],
+   "lines": [
+    "배치 거래 1건(하위 거래는 따로 읽음)",
+    "[1] 기타 프로그램 HpNf…jxFq 명령 × 3"
+   ],
+   "effects": []
+  },
+  {
+   "multisig": "BGia6cEAXaSyT7yQvRWPTc1LmEF9bC7hh2Efo4JC1KN4",
+   "index": 304,
+   "kind": "batch",
+   "level": "중간",
+   "status": "Draft",
+   "approved": 0,
+   "rejected": 0,
+   "stale": false,
+   "check": null,
+   "sim": {
+    "at": 1796115526,
+    "batch": 1,
+    "ok": false,
+    "err": "[1] 명령 1번째 Custom 2505(RequireGtViolated)",
+    "payer": "후보 1번째(GMux…)"
+   },
+   "others_invalidated": 0,
+   "others": [],
+   "lines": [
+    "배치 거래 1건(하위 거래는 따로 읽음)",
+    "[1] 기타 프로그램 HpNf…jxFq 명령 × 3"
+   ],
+   "effects": []
+  },
+  {
+   "multisig": "BGia6cEAXaSyT7yQvRWPTc1LmEF9bC7hh2Efo4JC1KN4",
+   "index": 315,
+   "kind": "batch",
+   "level": "중간",
+   "status": "Active",
+   "approved": 0,
+   "rejected": 0,
+   "stale": false,
+   "check": null,
+   "sim": {
+    "at": 1796115527,
+    "batch": 2,
+    "ok": true,
+    "err": null,
+    "payer": "후보 1번째(pcss…)"
+   },
+   "others_invalidated": 0,
+   "others": [],
+   "lines": [
+    "배치 거래 2건(하위 거래는 따로 읽음)",
+    "[1] 기타 프로그램 HpNf…jxFq 명령 × 15",
+    "[2] 기타 프로그램 HpNf…jxFq 명령 × 7"
+   ],
+   "effects": []
+  },
+  {
+   "multisig": "BQsDWkL417U4tVE2sDnPks469pKdm6YzFgKH77doiEjF",
+   "index": 100,
+   "kind": "config",
+   "level": "높음",
+   "status": "Active",
+   "approved": 0,
+   "rejected": 0,
+   "stale": false,
+   "check": [],
+   "sim": null,
+   "others_invalidated": 3,
+   "others": [
+    {
+     "index": 101,
+     "kind": "config",
+     "level": "높음",
+     "status": "Active"
+    },
+    {
+     "index": 102,
+     "kind": "config",
+     "level": "높음",
+     "status": "Active"
+    },
+    {
+     "index": 103,
+     "kind": "vault",
+     "level": "정보",
+     "status": "Active"
+    }
+   ],
+   "lines": [
+    "멀티시그 구성원 제거 × 4",
+    "멀티시그 구성원 추가 × 3"
+   ],
+   "effects": [
+    "squads"
+   ]
+  },
+  {
+   "multisig": "BQsDWkL417U4tVE2sDnPks469pKdm6YzFgKH77doiEjF",
+   "index": 101,
+   "kind": "config",
+   "level": "높음",
+   "status": "Active",
+   "approved": 0,
+   "rejected": 0,
+   "stale": false,
+   "check": [],
+   "sim": null,
+   "others_invalidated": 3,
+   "others": [
+    {
+     "index": 100,
+     "kind": "config",
+     "level": "높음",
+     "status": "Active"
+    },
+    {
+     "index": 102,
+     "kind": "config",
+     "level": "높음",
+     "status": "Active"
+    },
+    {
+     "index": 103,
+     "kind": "vault",
+     "level": "정보",
+     "status": "Active"
+    }
+   ],
+   "lines": [
+    "멀티시그 구성원 제거 × 4",
+    "멀티시그 구성원 추가 × 3"
+   ],
+   "effects": [
+    "squads"
+   ]
+  },
+  {
+   "multisig": "BQsDWkL417U4tVE2sDnPks469pKdm6YzFgKH77doiEjF",
+   "index": 102,
+   "kind": "config",
+   "level": "높음",
+   "status": "Active",
+   "approved": 2,
+   "rejected": 0,
+   "stale": false,
+   "check": [],
+   "sim": null,
+   "others_invalidated": 3,
+   "others": [
+    {
+     "index": 100,
+     "kind": "config",
+     "level": "높음",
+     "status": "Active"
+    },
+    {
+     "index": 101,
+     "kind": "config",
+     "level": "높음",
+     "status": "Active"
+    },
+    {
+     "index": 103,
+     "kind": "vault",
+     "level": "정보",
+     "status": "Active"
+    }
+   ],
+   "lines": [
+    "멀티시그 구성원 제거 × 4",
+    "멀티시그 구성원 추가 × 3"
+   ],
+   "effects": [
+    "squads"
+   ]
+  },
+  {
+   "multisig": "Bins1KqA8Eq5mJGz85FHm9phe3YhPVvsS2nVwpe8EsaN",
+   "index": 3,
+   "kind": "vault",
+   "level": "중간",
+   "status": "Approved",
+   "approved": 2,
+   "rejected": 0,
+   "stale": true,
+   "check": null,
+   "sim": {
+    "at": 1796115528,
+    "ok": false,
+    "err": "명령 1번째 Custom 3012(AccountNotInitialized, 계정 emission_distributor)",
+    "payer": "후보 1번째(CuHt…)",
+    "log": "Program log: AnchorError caused by account: emission_distributor. Error Code: AccountNotInitialized. Error Number: 3012. Error Message: The program expected this account to be already initialized."
+   },
+   "others_invalidated": 0,
+   "others": [],
+   "lines": [
+    "프로그램 emission_distributor(RENDER): 명령(이름 미확인)"
+   ],
+   "effects": []
+  },
+  {
+   "multisig": "Bins1KqA8Eq5mJGz85FHm9phe3YhPVvsS2nVwpe8EsaN",
+   "index": 61,
+   "kind": "vault",
+   "level": "중간",
+   "status": "Approved",
+   "approved": 3,
+   "rejected": 0,
+   "stale": true,
+   "check": null,
+   "sim": {
+    "at": 1796115528,
+    "ok": false,
+    "err": "명령 1번째 Custom 101(InstructionFallbackNotFound)",
+    "payer": "후보 1번째(CuHt…)",
+    "log": "Program log: AnchorError occurred. Error Code: InstructionFallbackNotFound. Error Number: 101. Error Message: Fallback functions are not supported."
+   },
+   "others_invalidated": 0,
+   "others": [],
+   "lines": [
+    "프로그램 circuit_breaker(RENDER): 명령(이름 미확인)"
+   ],
+   "effects": []
+  },
+  {
+   "multisig": "Bins1KqA8Eq5mJGz85FHm9phe3YhPVvsS2nVwpe8EsaN",
+   "index": 67,
+   "kind": "vault",
+   "level": "중간",
+   "status": "Approved",
+   "approved": 3,
+   "rejected": 0,
+   "stale": true,
+   "check": null,
+   "sim": {
+    "at": 1796115529,
+    "ok": false,
+    "err": "명령 1번째 Custom 101(InstructionFallbackNotFound)",
+    "payer": "후보 1번째(CuHt…)",
+    "log": "Program log: AnchorError occurred. Error Code: InstructionFallbackNotFound. Error Number: 101. Error Message: Fallback functions are not supported."
+   },
+   "others_invalidated": 0,
+   "others": [],
+   "lines": [
+    "프로그램 emission_distributor(RENDER): 명령(이름 미확인)"
+   ],
+   "effects": []
+  },
+  {
+   "multisig": "Bins1KqA8Eq5mJGz85FHm9phe3YhPVvsS2nVwpe8EsaN",
+   "index": 68,
+   "kind": "vault",
+   "level": "중간",
+   "status": "Approved",
+   "approved": 3,
+   "rejected": 0,
+   "stale": true,
+   "check": null,
+   "sim": {
+    "at": 1796115530,
+    "ok": false,
+    "err": "명령 1번째 Custom 101(InstructionFallbackNotFound)",
+    "payer": "후보 1번째(CuHt…)",
+    "log": "Program log: AnchorError occurred. Error Code: InstructionFallbackNotFound. Error Number: 101. Error Message: Fallback functions are not supported."
+   },
+   "others_invalidated": 0,
+   "others": [],
+   "lines": [
+    "프로그램 emission_distributor(RENDER): 명령(이름 미확인)"
+   ],
+   "effects": []
+  },
+  {
+   "multisig": "Bins1KqA8Eq5mJGz85FHm9phe3YhPVvsS2nVwpe8EsaN",
+   "index": 69,
+   "kind": "vault",
+   "level": "중간",
+   "status": "Approved",
+   "approved": 3,
+   "rejected": 0,
+   "stale": true,
+   "check": null,
+   "sim": {
+    "at": 1796115530,
+    "ok": false,
+    "err": "명령 1번째 Custom 101(InstructionFallbackNotFound)",
+    "payer": "후보 1번째(CuHt…)",
+    "log": "Program log: AnchorError occurred. Error Code: InstructionFallbackNotFound. Error Number: 101. Error Message: Fallback functions are not supported."
+   },
+   "others_invalidated": 0,
+   "others": [],
+   "lines": [
+    "프로그램 emission_distributor(RENDER): 명령(이름 미확인)"
+   ],
+   "effects": []
+  },
+  {
+   "multisig": "Bins1KqA8Eq5mJGz85FHm9phe3YhPVvsS2nVwpe8EsaN",
+   "index": 70,
+   "kind": "vault",
+   "level": "중간",
+   "status": "Approved",
+   "approved": 3,
+   "rejected": 0,
+   "stale": true,
+   "check": null,
+   "sim": {
+    "at": 1796115531,
+    "ok": false,
+    "err": "명령 1번째 Custom 101(InstructionFallbackNotFound)",
+    "payer": "후보 1번째(CuHt…)",
+    "log": "Program log: AnchorError occurred. Error Code: InstructionFallbackNotFound. Error Number: 101. Error Message: Fallback functions are not supported."
+   },
+   "others_invalidated": 0,
+   "others": [],
+   "lines": [
+    "프로그램 emission_distributor(RENDER): 명령(이름 미확인)"
+   ],
+   "effects": []
+  },
+  {
+   "multisig": "Bins1KqA8Eq5mJGz85FHm9phe3YhPVvsS2nVwpe8EsaN",
+   "index": 147,
+   "kind": "vault",
+   "level": "중간",
+   "status": "Approved",
+   "approved": 4,
+   "rejected": 0,
+   "stale": true,
+   "check": null,
+   "sim": {
+    "at": 1796115531,
+    "ok": false,
+    "err": "명령 1번째 Custom 101(InstructionFallbackNotFound)",
+    "payer": "후보 1번째(CuHt…)",
+    "log": "Program log: AnchorError occurred. Error Code: InstructionFallbackNotFound. Error Number: 101. Error Message: Fallback functions are not supported."
+   },
+   "others_invalidated": 0,
+   "others": [],
+   "lines": [
+    "프로그램 emission_distributor(RENDER): 명령(이름 미확인)"
+   ],
+   "effects": []
+  },
+  {
+   "multisig": "Bins1KqA8Eq5mJGz85FHm9phe3YhPVvsS2nVwpe8EsaN",
+   "index": 162,
+   "kind": "vault",
+   "level": "중간",
+   "status": "Approved",
+   "approved": 4,
+   "rejected": 0,
+   "stale": true,
+   "check": null,
+   "sim": {
+    "at": 1796115532,
+    "ok": false,
+    "err": "명령 1번째 Custom 102(InstructionDidNotDeserialize)",
+    "payer": "후보 1번째(3rxV…)",
+    "log": "Program log: AnchorError occurred. Error Code: InstructionDidNotDeserialize. Error Number: 102. Error Message: The program could not deserialize the given instruction."
+   },
+   "others_invalidated": 0,
+   "others": [],
+   "lines": [
+    "프로그램 emission_distributor(RENDER): 명령(이름 미확인)"
+   ],
+   "effects": []
+  },
+  {
+   "multisig": "Bins1KqA8Eq5mJGz85FHm9phe3YhPVvsS2nVwpe8EsaN",
+   "index": 217,
+   "kind": "vault",
+   "level": "중간",
+   "status": "Approved",
+   "approved": 4,
+   "rejected": 0,
+   "stale": false,
+   "check": null,
+   "sim": {
+    "at": 1796115533,
+    "ok": false,
+    "err": "명령 1번째 Custom 6004(AmountsDontAddUp)",
+    "payer": "후보 1번째(CuHt…)",
+    "log": "Program log: AnchorError thrown in programs/emission-distributor/src/state.rs:246. Error Code: AmountsDontAddUp. Error Number: 6004. Error Message: Amounts don't add up to 100."
+   },
+   "others_invalidated": 0,
+   "others": [],
+   "lines": [
+    "프로그램 emission_distributor(RENDER): 명령(이름 미확인)"
+   ],
+   "effects": []
+  },
+  {
+   "multisig": "Bins1KqA8Eq5mJGz85FHm9phe3YhPVvsS2nVwpe8EsaN",
+   "index": 223,
+   "kind": "vault",
+   "level": "중간",
+   "status": "Active",
+   "approved": 2,
+   "rejected": 0,
+   "stale": false,
+   "check": null,
+   "sim": {
+    "at": 1796115533,
+    "ok": false,
+    "err": "명령 2번째 Custom 2006(ConstraintSeeds, 계정 emission_schedule_receipt)",
+    "payer": "후보 1번째(CuHt…)",
+    "log": "Program log: AnchorError caused by account: emission_schedule_receipt. Error Code: ConstraintSeeds. Error Number: 2006. Error Message: A seeds constraint was violated."
+   },
+   "others_invalidated": 0,
+   "others": [],
+   "lines": [
+    "수수료 설정",
+    "프로그램 emission_distributor(RENDER): 명령(이름 미확인)"
+   ],
+   "effects": []
+  },
+  {
+   "multisig": "Bins1KqA8Eq5mJGz85FHm9phe3YhPVvsS2nVwpe8EsaN",
+   "index": 238,
+   "kind": "vault",
+   "level": "중간",
+   "status": "Active",
+   "approved": 3,
+   "rejected": 0,
+   "stale": false,
+   "check": null,
+   "sim": {
+    "at": 1796115534,
+    "ok": false,
+    "err": "명령 2번째 Custom 2006(ConstraintSeeds, 계정 emission_schedule_receipt)",
+    "payer": "후보 1번째(CuHt…)",
+    "log": "Program log: AnchorError caused by account: emission_schedule_receipt. Error Code: ConstraintSeeds. Error Number: 2006. Error Message: A seeds constraint was violated."
+   },
+   "others_invalidated": 0,
+   "others": [],
+   "lines": [
+    "수수료 설정",
+    "프로그램 emission_distributor(RENDER): 명령(이름 미확인)"
+   ],
+   "effects": []
+  },
+  {
+   "multisig": "Bins1KqA8Eq5mJGz85FHm9phe3YhPVvsS2nVwpe8EsaN",
+   "index": 260,
+   "kind": "vault",
+   "level": "중간",
+   "status": "Active",
+   "approved": 3,
+   "rejected": 0,
+   "stale": false,
+   "check": null,
+   "sim": {
+    "at": 1796115535,
+    "ok": true,
+    "err": null,
+    "payer": "후보 1번째(CuHt…)"
+   },
+   "others_invalidated": 0,
+   "others": [],
+   "lines": [
+    "프로그램 emission_distributor(RENDER): 명령(이름 미확인)"
+   ],
+   "effects": []
+  },
+  {
+   "multisig": "Bins1KqA8Eq5mJGz85FHm9phe3YhPVvsS2nVwpe8EsaN",
+   "index": 278,
+   "kind": "vault",
+   "level": "중간",
+   "status": "Active",
+   "approved": 2,
+   "rejected": 0,
+   "stale": false,
+   "check": null,
+   "sim": {
+    "at": 1796115535,
+    "ok": true,
+    "err": null,
+    "payer": "후보 1번째(CuHt…)"
+   },
+   "others_invalidated": 0,
+   "others": [],
+   "lines": [
+    "프로그램 emission_distributor(RENDER): 명령(이름 미확인)"
+   ],
+   "effects": []
+  },
+  {
+   "multisig": "C9sTdCdun5UHmK3PG9u8A3Jf2i8KnPYCbgirnBvrGEzP",
+   "index": 155,
+   "kind": "batch",
+   "level": "중간",
+   "status": "Active",
+   "approved": 1,
+   "rejected": 0,
+   "stale": false,
+   "check": null,
+   "sim": {
+    "at": 1796115536,
+    "batch": 6,
+    "ok": true,
+    "err": null,
+    "payer": "후보 1번째(53ZJ…)"
+   },
+   "others_invalidated": 0,
+   "others": [],
+   "lines": [
+    "배치 거래 6건(하위 거래는 따로 읽음)",
+    "[1] 연결 토큰 계정 만들기",
+    "[1] 토큰 보내기(확인)"
+   ],
+   "effects": []
+  },
+  {
+   "multisig": "F7itfPsEQcprTYTbz41QGNW4BXMVGhhYBymgxUjXjRSL",
+   "index": 21,
+   "kind": "config",
+   "level": "높음",
+   "status": "Active",
+   "approved": 2,
+   "rejected": 0,
+   "stale": false,
+   "check": [],
+   "sim": null,
+   "others_invalidated": 2,
+   "others": [
+    {
+     "index": 22,
+     "kind": "config",
+     "level": "높음",
+     "status": "Active"
+    },
+    {
+     "index": 23,
+     "kind": "config",
+     "level": "높음",
+     "status": "Active"
+    }
+   ],
+   "lines": [
+    "멀티시그 구성원 제거"
+   ],
+   "effects": [
+    "squads"
+   ]
+  },
+  {
+   "multisig": "F7itfPsEQcprTYTbz41QGNW4BXMVGhhYBymgxUjXjRSL",
+   "index": 22,
+   "kind": "config",
+   "level": "높음",
+   "status": "Active",
+   "approved": 2,
+   "rejected": 0,
+   "stale": false,
+   "check": [],
+   "sim": null,
+   "others_invalidated": 2,
+   "others": [
+    {
+     "index": 21,
+     "kind": "config",
+     "level": "높음",
+     "status": "Active"
+    },
+    {
+     "index": 23,
+     "kind": "config",
+     "level": "높음",
+     "status": "Active"
+    }
+   ],
+   "lines": [
+    "멀티시그 구성원 추가"
+   ],
+   "effects": [
+    "squads"
+   ]
+  },
+  {
+   "multisig": "F7itfPsEQcprTYTbz41QGNW4BXMVGhhYBymgxUjXjRSL",
+   "index": 23,
+   "kind": "config",
+   "level": "높음",
+   "status": "Active",
+   "approved": 0,
+   "rejected": 1,
+   "stale": false,
+   "check": [],
+   "sim": null,
+   "others_invalidated": 2,
+   "others": [
+    {
+     "index": 21,
+     "kind": "config",
+     "level": "높음",
+     "status": "Active"
+    },
+    {
+     "index": 22,
+     "kind": "config",
+     "level": "높음",
+     "status": "Active"
+    }
+   ],
+   "lines": [
+    "멀티시그 구성원 추가"
+   ],
+   "effects": [
+    "squads"
+   ]
+  },
+  {
+   "multisig": "FXyzyVsmPRuZjbe97tsCpDqPAPPhBny4dr2hemo8XmL1",
+   "index": 43,
+   "kind": "batch",
+   "level": "중간",
+   "status": "Approved",
+   "approved": 3,
+   "rejected": 0,
+   "stale": true,
+   "check": null,
+   "sim": {
+    "at": 1796115538,
+    "batch": 1,
+    "ok": false,
+    "err": "[1] 명령 1번째 Custom 3007(AccountOwnedByWrongProgram, 계정 auto_top_off)",
+    "payer": "후보 1번째(prop…)"
+   },
+   "others_invalidated": 0,
+   "others": [],
+   "lines": [
+    "배치 거래 1건(하위 거래는 따로 읽음)",
+    "[1] 기타 프로그램 topq…ydgU 명령 × 2"
+   ],
+   "effects": []
+  },
+  {
+   "multisig": "GPuMML3FeJXTr948CvTwSYANHm74RSW5iUibw5T6vSfa",
+   "index": 59,
+   "kind": "config",
+   "level": "높음",
+   "status": "Active",
+   "approved": 2,
+   "rejected": 0,
+   "stale": false,
+   "check": [],
+   "sim": null,
+   "others_invalidated": 1,
+   "others": [
+    {
+     "index": 68,
+     "kind": "config",
+     "level": "정보",
+     "status": "Active"
+    }
+   ],
+   "lines": [
+    "멀티시그 구성원 추가"
+   ],
+   "effects": [
+    "squads"
+   ]
+  },
+  {
+   "multisig": "H3vvWhKW6xPn9JVg8HMGPduSwciWRRadFTFjkUFAibud",
+   "index": 5,
+   "kind": "vault",
+   "level": "중간",
+   "status": "Active",
+   "approved": 0,
+   "rejected": 1,
+   "stale": false,
+   "check": null,
+   "sim": {
+    "at": 1796115539,
+    "ok": false,
+    "err": "명령 1번째 Custom 0(만들 계정이 이미 있음)",
+    "payer": "후보 1번째(HSdg…)",
+    "log": "Program 76y77prsiCMvXMjuoZ5VRrhG5qYBrUMYTE5WgHqgjEn6 consumed 20171 of 200000 compute units / Program 76y77prsiCMvXMjuoZ5VRrhG5qYBrUMYTE5WgHqgjEn6 failed: custom program error: 0x0"
+   },
+   "others_invalidated": 0,
+   "others": [],
+   "lines": [
+    "LayerZero SOON OFT: 검증 설정 준비 hyperliquid 경로(init_config)"
+   ],
+   "effects": []
+  },
+  {
+   "multisig": "H3vvWhKW6xPn9JVg8HMGPduSwciWRRadFTFjkUFAibud",
+   "index": 6,
+   "kind": "vault",
+   "level": "높음",
+   "status": "Active",
+   "approved": 0,
+   "rejected": 1,
+   "stale": false,
+   "check": null,
+   "sim": {
+    "at": 1796115539,
+    "ok": false,
+    "err": "명령 1번째 Custom 2012(ConstraintAddress)",
+    "payer": "후보 1번째(HSdg…)",
+    "log": "Program log: AnchorError occurred. Error Code: ConstraintAddress. Error Number: 2012. Error Message: An address constraint was violated."
+   },
+   "others_invalidated": 0,
+   "others": [],
+   "lines": [
+    "프로그램 SOON LayerZero OFT(SOON): OFT 설정 변경(관리자 포함)(set_oft_config) × 2"
+   ],
+   "effects": [
+    "lz_delegate",
+    "oft_admin"
+   ]
+  },
+  {
+   "multisig": "H3vvWhKW6xPn9JVg8HMGPduSwciWRRadFTFjkUFAibud",
+   "index": 7,
+   "kind": "vault",
+   "level": "높음",
+   "status": "Active",
+   "approved": 0,
+   "rejected": 1,
+   "stale": false,
+   "check": null,
+   "sim": {
+    "at": 1796115540,
+    "ok": false,
+    "err": "명령 1번째 Custom 2012(ConstraintAddress)",
+    "payer": "후보 1번째(HSdg…)",
+    "log": "Program log: AnchorError occurred. Error Code: ConstraintAddress. Error Number: 2012. Error Message: An address constraint was violated."
+   },
+   "others_invalidated": 0,
+   "others": [],
+   "lines": [
+    "프로그램 SOON LayerZero OFT(SOON): OFT 설정 변경(관리자 포함)(set_oft_config) × 2"
+   ],
+   "effects": [
+    "lz_delegate",
+    "oft_admin"
+   ]
+  },
+  {
+   "multisig": "H3vvWhKW6xPn9JVg8HMGPduSwciWRRadFTFjkUFAibud",
+   "index": 8,
+   "kind": "vault",
+   "level": "높음",
+   "status": "Active",
+   "approved": 0,
+   "rejected": 1,
+   "stale": false,
+   "check": null,
+   "sim": {
+    "at": 1796115540,
+    "ok": false,
+    "err": "명령 1번째 Custom 2012(ConstraintAddress)",
+    "payer": "후보 1번째(HSdg…)",
+    "log": "Program log: AnchorError occurred. Error Code: ConstraintAddress. Error Number: 2012. Error Message: An address constraint was violated."
+   },
+   "others_invalidated": 0,
+   "others": [],
+   "lines": [
+    "프로그램 SOON LayerZero OFT(SOON): OFT 설정 변경(관리자 포함)(set_oft_config) × 2"
+   ],
+   "effects": [
+    "lz_delegate",
+    "oft_admin"
+   ]
+  },
+  {
+   "multisig": "HB3boZwyCUmjCo2uPWfVS2WKYmdgGv2XVpRgUaX5CkxC",
+   "index": 3,
+   "kind": "config",
+   "level": "높음",
+   "status": "Active",
+   "approved": 1,
+   "rejected": 0,
+   "stale": false,
+   "check": [],
+   "sim": null,
+   "others_invalidated": 2,
+   "others": [
+    {
+     "index": 4,
+     "kind": "config",
+     "level": "높음",
+     "status": "Active"
+    },
+    {
+     "index": 5,
+     "kind": "config",
+     "level": "높음",
+     "status": "Active"
+    }
+   ],
+   "lines": [
+    "멀티시그 구성원 제거",
+    "멀티시그 구성원 추가"
+   ],
+   "effects": [
+    "squads"
+   ]
+  },
+  {
+   "multisig": "HB3boZwyCUmjCo2uPWfVS2WKYmdgGv2XVpRgUaX5CkxC",
+   "index": 4,
+   "kind": "config",
+   "level": "높음",
+   "status": "Active",
+   "approved": 1,
+   "rejected": 0,
+   "stale": false,
+   "check": [],
+   "sim": null,
+   "others_invalidated": 2,
+   "others": [
+    {
+     "index": 3,
+     "kind": "config",
+     "level": "높음",
+     "status": "Active"
+    },
+    {
+     "index": 5,
+     "kind": "config",
+     "level": "높음",
+     "status": "Active"
+    }
+   ],
+   "lines": [
+    "멀티시그 구성원 제거",
+    "멀티시그 구성원 추가"
+   ],
+   "effects": [
+    "squads"
+   ]
+  },
+  {
+   "multisig": "HB3boZwyCUmjCo2uPWfVS2WKYmdgGv2XVpRgUaX5CkxC",
+   "index": 5,
+   "kind": "config",
+   "level": "높음",
+   "status": "Active",
+   "approved": 1,
+   "rejected": 0,
+   "stale": false,
+   "check": [],
+   "sim": null,
+   "others_invalidated": 2,
+   "others": [
+    {
+     "index": 3,
+     "kind": "config",
+     "level": "높음",
+     "status": "Active"
+    },
+    {
+     "index": 4,
+     "kind": "config",
+     "level": "높음",
+     "status": "Active"
+    }
+   ],
+   "lines": [
+    "멀티시그 구성원 추가"
+   ],
+   "effects": [
+    "squads"
+   ]
+  }
+ ]
+}

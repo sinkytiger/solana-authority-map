@@ -1,0 +1,132 @@
+{
+ "_note": "2026-11-21 사람이 거래소 종목명(english_name)과 CoinGecko 이름을 하나씩 대조한 판정. 자동 이름 비교(name_match)는 GRAM·ARK를 잘못 같다고 봐서 쓰지 않는다. 근거 행: unmatched_check_20261121.json",
+ "tokens": {
+  "ACM": {
+   "exchange": "upbit",
+   "exchange_name": "AC Milan Fan Token",
+   "same": true,
+   "cg_id": "ac-milan-fan-token",
+   "mint": "H5qGPniSX2uCNtAnxr7RpdfFAZcGkr6dknjgpa1AKHe1",
+   "solana_supply": 0.8,
+   "other_candidates": [],
+   "cg_name": "AC Milan Fan Token",
+   "chain_symbol": "ACM"
+  },
+  "AFC": {
+   "exchange": "upbit",
+   "exchange_name": "Arsenal Fan Token",
+   "same": true,
+   "cg_id": "arsenal-fan-token",
+   "mint": "Dst93spXQEXxFzwYbFrQRnFYBYpw7AzB2QyALEeP4NGQ",
+   "solana_supply": 1869319.778264797,
+   "other_candidates": [],
+   "cg_name": "Arsenal Fan Token",
+   "chain_symbol": "AFC"
+  },
+  "ATM": {
+   "exchange": "upbit",
+   "exchange_name": "Atletico De Madrid Fan Token",
+   "same": true,
+   "cg_id": "atletico-madrid",
+   "mint": "6VdpC1hcx7byFtJ5M6Xhspa6Uup5rZHruzXvuJhXAyXm",
+   "solana_supply": 0.05,
+   "other_candidates": [
+    "All The Money (all-the-money-2)",
+    "Automatic Treasury Machine (automatic-treasury-machine)"
+   ],
+   "cg_name": "Atletico Madrid Fan Token",
+   "chain_symbol": "ATM"
+  },
+  "BAR": {
+   "exchange": "upbit",
+   "exchange_name": "FC Barcelona Fan Token",
+   "same": true,
+   "cg_id": "fc-barcelona-fan-token",
+   "mint": "82DNsTK61ZrgCHP6pfP32Eubcsp9h38d64E6X9ETEBBe",
+   "solana_supply": 1.232,
+   "other_candidates": [],
+   "cg_name": "FC Barcelona Fan Token",
+   "chain_symbol": "BAR"
+  },
+  "CITY": {
+   "exchange": "upbit",
+   "exchange_name": "Manchester City Fan Token",
+   "same": true,
+   "cg_id": "manchester-city-fan-token",
+   "mint": "8WbNQtY7QmXMVKJFTSqFudierVZZtbuoyeepZEqJ1B2w",
+   "solana_supply": 0.2,
+   "other_candidates": [],
+   "cg_name": "Manchester City Fan Token",
+   "chain_symbol": "CITY"
+  },
+  "GRAM": {
+   "exchange": "upbit",
+   "exchange_name": "Gram",
+   "same": false,
+   "cg_id": null,
+   "mint": null,
+   "solana_supply": null,
+   "other_candidates": [
+    "Blockgram (blockgram)"
+   ]
+  },
+  "IOTX": {
+   "exchange": "upbit",
+   "exchange_name": "IoTeX",
+   "same": false,
+   "cg_id": null,
+   "mint": null,
+   "solana_supply": null,
+   "other_candidates": [
+    "Samsara xStock (samsara-xstock)"
+   ]
+  },
+  "PSG": {
+   "exchange": "upbit",
+   "exchange_name": "Paris Saint-Germain Fan Token",
+   "same": true,
+   "cg_id": "paris-saint-germain-fan-token",
+   "mint": "5eyib4qghYGHNh7VvxSFGYLFJSanjq9hug9fR52kksnm",
+   "solana_supply": 709222.3868932,
+   "other_candidates": [],
+   "cg_name": "Paris Saint-Germain Fan Token",
+   "chain_symbol": "PSG"
+  },
+  "TAO": {
+   "exchange": "upbit",
+   "exchange_name": "Bittensor",
+   "same": false,
+   "cg_id": null,
+   "mint": null,
+   "solana_supply": null,
+   "other_candidates": [
+    "The Anthropic Order (the-anthropic-order)"
+   ]
+  },
+  "USDP": {
+   "exchange": "upbit",
+   "exchange_name": "Pax Dollar",
+   "same": true,
+   "cg_id": "paxos-standard",
+   "mint": "HVbpJAQGNpkgBaYBZQBR1t7yFdvaYVp2vCQQfKKEN4tM",
+   "solana_supply": 1694980.254202,
+   "other_candidates": [
+    "Privacy USD (privacy-usd)",
+    "United States Dominant Peg (united-states-dominant-peg)"
+   ],
+   "cg_name": "Pax Dollar",
+   "chain_symbol": "USDP"
+  },
+  "ARK": {
+   "exchange": "bithumb",
+   "exchange_name": "Ark",
+   "same": false,
+   "cg_id": null,
+   "mint": null,
+   "solana_supply": null,
+   "other_candidates": [
+    "Arken World (arken-world)"
+   ]
+  }
+ }
+}

@@ -1,0 +1,2 @@
+  발행 권한 → Squads 금고(2/3): https://explorer.solana.com/tx/2xTpWYqzviTmBA5bNDvU1fiajhzeRc3v4K2hSG2TZJKU1tC8rU5kh8YCKVPSYFxxgqMoXy1tCsuMUK3xKM1BeHwZ?cluster=devnet
+보냄 완료 10:08:32  (명령이 끝난 시각, 확정 응답 뒤)

@@ -1,0 +1,35 @@
+{
+ "upbit": {
+  "listed_symbols": 361,
+  "matched": 343,
+  "unmatched": [
+   "ACM",
+   "AFC",
+   "AIOZ",
+   "AMP2",
+   "ATM",
+   "BAR",
+   "CITY",
+   "EPT",
+   "GRAM",
+   "IOTX",
+   "LDO",
+   "NEXO",
+   "PSG",
+   "REI",
+   "REZ",
+   "TAO",
+   "TUSD",
+   "USDP"
+  ],
+  "multi_id": {}
+ },
+ "bithumb": {
+  "listed_symbols": 482,
+  "matched": 481,
+  "unmatched": [
+   "ARK"
+  ],
+  "multi_id": {}
+ }
+}

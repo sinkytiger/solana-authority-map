@@ -1,0 +1,287 @@
+[
+ {
+  "ex": "upbit",
+  "sym": "ACM",
+  "ex_names": [
+   [
+    "AC Milan Fan Token",
+    "AC밀란",
+    "BTC"
+   ]
+  ],
+  "cg_id": "ac-milan-fan-token",
+  "cg_name": "AC Milan Fan Token",
+  "mint": "H5qGPniSX2uCNtAnxr7RpdfFAZcGkr6dknjgpa1AKHe1",
+  "name_match": true,
+  "is_mint": true,
+  "supply": 0.8,
+  "chain_symbol": "ACM"
+ },
+ {
+  "ex": "upbit",
+  "sym": "AFC",
+  "ex_names": [
+   [
+    "Arsenal Fan Token",
+    "아스날",
+    "BTC"
+   ]
+  ],
+  "cg_id": "arsenal-fan-token",
+  "cg_name": "Arsenal Fan Token",
+  "mint": "Dst93spXQEXxFzwYbFrQRnFYBYpw7AzB2QyALEeP4NGQ",
+  "name_match": true,
+  "is_mint": true,
+  "supply": 1869319.778264797,
+  "chain_symbol": "AFC"
+ },
+ {
+  "ex": "upbit",
+  "sym": "ATM",
+  "ex_names": [
+   [
+    "Atletico De Madrid Fan Token",
+    "아틀레티코마드리드",
+    "BTC"
+   ]
+  ],
+  "cg_id": "all-the-money-2",
+  "cg_name": "All The Money",
+  "mint": "w9LTBBFqjcADdw52oLKjUUd7qimbBaeY68CFaebpump",
+  "name_match": false,
+  "is_mint": true,
+  "supply": 993307360.418849,
+  "chain_symbol": "ATM"
+ },
+ {
+  "ex": "upbit",
+  "sym": "ATM",
+  "ex_names": [
+   [
+    "Atletico De Madrid Fan Token",
+    "아틀레티코마드리드",
+    "BTC"
+   ]
+  ],
+  "cg_id": "atletico-madrid",
+  "cg_name": "Atletico Madrid Fan Token",
+  "mint": "6VdpC1hcx7byFtJ5M6Xhspa6Uup5rZHruzXvuJhXAyXm",
+  "name_match": false,
+  "is_mint": true,
+  "supply": 0.05,
+  "chain_symbol": "ATM"
+ },
+ {
+  "ex": "upbit",
+  "sym": "ATM",
+  "ex_names": [
+   [
+    "Atletico De Madrid Fan Token",
+    "아틀레티코마드리드",
+    "BTC"
+   ]
+  ],
+  "cg_id": "automatic-treasury-machine",
+  "cg_name": "Automatic Treasury Machine",
+  "mint": "8QhSMvYfXome11VgxFMD75hNbGQXW5QTnjA8khENkY2c",
+  "name_match": false,
+  "is_mint": true,
+  "supply": 995441206.226095,
+  "chain_symbol": "ATM"
+ },
+ {
+  "ex": "upbit",
+  "sym": "BAR",
+  "ex_names": [
+   [
+    "FC Barcelona Fan Token",
+    "FC바르셀로나",
+    "BTC"
+   ]
+  ],
+  "cg_id": "fc-barcelona-fan-token",
+  "cg_name": "FC Barcelona Fan Token",
+  "mint": "82DNsTK61ZrgCHP6pfP32Eubcsp9h38d64E6X9ETEBBe",
+  "name_match": true,
+  "is_mint": true,
+  "supply": 1.232,
+  "chain_symbol": "BAR"
+ },
+ {
+  "ex": "upbit",
+  "sym": "CITY",
+  "ex_names": [
+   [
+    "Manchester City Fan Token",
+    "맨체스터시티",
+    "BTC"
+   ]
+  ],
+  "cg_id": "manchester-city-fan-token",
+  "cg_name": "Manchester City Fan Token",
+  "mint": "8WbNQtY7QmXMVKJFTSqFudierVZZtbuoyeepZEqJ1B2w",
+  "name_match": true,
+  "is_mint": true,
+  "supply": 0.2,
+  "chain_symbol": "CITY"
+ },
+ {
+  "ex": "upbit",
+  "sym": "GRAM",
+  "ex_names": [
+   [
+    "Gram",
+    "그램",
+    "BTC"
+   ],
+   [
+    "Gram",
+    "그램",
+    "USDT"
+   ]
+  ],
+  "cg_id": "blockgram",
+  "cg_name": "Blockgram",
+  "mint": "JA5mHRoGXNvjfBQPYzhnoENLiVhZPhkKg2nxzx2xvaQT",
+  "name_match": true,
+  "is_mint": true,
+  "supply": 999961851.419685,
+  "chain_symbol": "GRAM"
+ },
+ {
+  "ex": "upbit",
+  "sym": "IOTX",
+  "ex_names": [
+   [
+    "IoTeX",
+    "아이오텍스",
+    "BTC"
+   ]
+  ],
+  "cg_id": "samsara-xstock",
+  "cg_name": "Samsara xStock",
+  "mint": "XsriZ58QT8GfKLep8Vof8oMGq3P9qPhowG8NfyLrLzQ",
+  "name_match": false,
+  "is_mint": true,
+  "supply": 245001.66932797,
+  "chain_symbol": "IOTx"
+ },
+ {
+  "ex": "upbit",
+  "sym": "PSG",
+  "ex_names": [
+   [
+    "Paris Saint-Germain Fan Token",
+    "파리생제르맹",
+    "BTC"
+   ]
+  ],
+  "cg_id": "paris-saint-germain-fan-token",
+  "cg_name": "Paris Saint-Germain Fan Token",
+  "mint": "5eyib4qghYGHNh7VvxSFGYLFJSanjq9hug9fR52kksnm",
+  "name_match": true,
+  "is_mint": true,
+  "supply": 709222.3868932,
+  "chain_symbol": "PSG"
+ },
+ {
+  "ex": "upbit",
+  "sym": "TAO",
+  "ex_names": [
+   [
+    "Bittensor",
+    "비트텐서",
+    "BTC"
+   ],
+   [
+    "Bittensor",
+    "비트텐서",
+    "KRW"
+   ],
+   [
+    "Bittensor",
+    "비트텐서",
+    "USDT"
+   ]
+  ],
+  "cg_id": "the-anthropic-order",
+  "cg_name": "The Anthropic Order",
+  "mint": "9cYXqd1ggyMTjwZFWnbDuf5EfLEcLuumMG67jRkJpump",
+  "name_match": false,
+  "is_mint": true,
+  "supply": 998708812.144145,
+  "chain_symbol": "TAO"
+ },
+ {
+  "ex": "upbit",
+  "sym": "USDP",
+  "ex_names": [
+   [
+    "Pax Dollar",
+    "팍스달러",
+    "BTC"
+   ]
+  ],
+  "cg_id": "paxos-standard",
+  "cg_name": "Pax Dollar",
+  "mint": "HVbpJAQGNpkgBaYBZQBR1t7yFdvaYVp2vCQQfKKEN4tM",
+  "name_match": true,
+  "is_mint": true,
+  "supply": 1694980.254202,
+  "chain_symbol": "USDP"
+ },
+ {
+  "ex": "upbit",
+  "sym": "USDP",
+  "ex_names": [
+   [
+    "Pax Dollar",
+    "팍스달러",
+    "BTC"
+   ]
+  ],
+  "cg_id": "privacy-usd",
+  "cg_name": "Privacy USD",
+  "mint": "7HcZz4segTW8rLM6m5bR7ZQ8KamTm1MJ3jhdDNirpump",
+  "name_match": false,
+  "is_mint": true,
+  "supply": 999565833.06126,
+  "chain_symbol": "USDP"
+ },
+ {
+  "ex": "upbit",
+  "sym": "USDP",
+  "ex_names": [
+   [
+    "Pax Dollar",
+    "팍스달러",
+    "BTC"
+   ]
+  ],
+  "cg_id": "united-states-dominant-peg",
+  "cg_name": "United States Dominant Peg",
+  "mint": "rCDpCrYepyYffZz7AQhBV1LMJvWo7mps8fWr4Bvpump",
+  "name_match": false,
+  "is_mint": true,
+  "supply": 999104508.975258,
+  "chain_symbol": "USDP"
+ },
+ {
+  "ex": "bithumb",
+  "sym": "ARK",
+  "ex_names": [
+   [
+    "Ark",
+    "아크",
+    "KRW"
+   ]
+  ],
+  "cg_id": "arken-world",
+  "cg_name": "Arken World",
+  "mint": "Cph1zxsCUz18v6aa2hiUYwfVkSV7BSFHmCaJLqQspump",
+  "name_match": true,
+  "is_mint": true,
+  "supply": 998685963.636893,
+  "chain_symbol": "ARK"
+ }
+]

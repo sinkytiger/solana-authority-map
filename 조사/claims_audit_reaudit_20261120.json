@@ -1,0 +1,500 @@
+{
+ "auditor": "independent_subagent",
+ "auditor_note": "2026-11-20 재감사. general-purpose 서브에이전트 2개(대시보드·알림·기획·대본 / A4 자료), DAXA 원문 PDF 25쪽·data/·공개 RPC(메인넷 17회, devnet 4회) 대조. 지적은 원문·데이터·코드로 직접 다시 확인한 뒤 반영",
+ "reviewed": {
+  "dashboard_side_claims": "약 70개(문제 24)",
+  "report_side_claims": "약 140개(문제 23)"
+ },
+ "claims": [
+  {
+   "id": "D1",
+   "page": "대시보드 ORCA 제4조②13",
+   "text": "추가 발행 권한이 5명 서명으로 바로 실행됨",
+   "type": "사실 오류",
+   "source": "squads.json 멤버 권한 비트: 투표권자 9명 모두 투표만, 실행은 투표권 없는 3명; 타임락 86400초",
+   "verdict": "problem",
+   "disposition": "fixed",
+   "disposition_note": "Squads 최소 키 = 승인 + 제안·실행 구성원(ORCA 6명), 타임락 문장"
+  },
+  {
+   "id": "D2",
+   "page": "대시보드 REZ 거래소",
+   "text": "빗썸",
+   "type": "사실 오류",
+   "source": "upbit_markets.json USDT-REZ, coverage.json 업비트 미연결 목록",
+   "verdict": "problem",
+   "disposition": "fixed",
+   "disposition_note": "「빗썸, 업비트(같은 심볼, CoinGecko 미연결)」"
+  },
+  {
+   "id": "D3",
+   "page": "대본 0:00, 기획 기능표·차별점",
+   "text": "상장 토큰 전수 / 99개를 읽었습니다",
+   "type": "과장",
+   "source": "coverage.json 미연결 + cg_coins_list.json 같은 심볼 솔라나 주소 11개",
+   "verdict": "problem",
+   "disposition": "fixed",
+   "disposition_note": "「CoinGecko로 연결된 99개」, 방법 탭에 11개 목록"
+  },
+  {
+   "id": "D4",
+   "page": "대시보드 범례, 기획",
+   "text": "치명·높음은 검토 자료를 만든다",
+   "type": "과장",
+   "source": "report.py event_reports: 민트 주소 사건만",
+   "verdict": "problem",
+   "disposition": "fixed",
+   "disposition_note": "민트 계정 사건만 자료, 멀티시그·Squads 사건은 기록만"
+  },
+  {
+   "id": "D5",
+   "page": "대시보드 최소 서명 정의",
+   "text": "가장 적은 서명 수다",
+   "type": "근거 부족",
+   "source": "업그레이드 경로만 셈, 프로그램 안 관리자 역할 미반영",
+   "verdict": "problem",
+   "disposition": "fixed",
+   "disposition_note": "정의 문장과 「보이지 않는 것」에 관리자 역할 미반영을 밝힘(OFT 관리자 키 자체는 미대조)"
+  },
+  {
+   "id": "D6",
+   "page": "monitor.py 못 읽음 규칙",
+   "text": "계정을 읽을 수 없음(치명)",
+   "type": "내부 모순",
+   "source": "cycle이 missing이면 비교 전에 멈춤",
+   "verdict": "problem",
+   "disposition": "fixed",
+   "disposition_note": "5개 이하면 사건으로 한 번 알리고 진행, 넘으면 RPC 이상으로 멈춤(시험 추가)"
+  },
+  {
+   "id": "D7",
+   "page": "monitor.py 내장 멀티시그 기준 상향",
+   "text": "높음 + 제4조④",
+   "type": "내부 모순",
+   "source": "diff_squads·enrich와 등급 기준 다름",
+   "verdict": "problem",
+   "disposition": "fixed",
+   "disposition_note": "상향은 중간 + 제4조②13·제11조"
+  },
+  {
+   "id": "D8",
+   "page": "기획 한계",
+   "text": "기준 하향을 제4조④로 보는 것은 해석",
+   "type": "근거 부족",
+   "source": "코드는 구성원 변경·영구 위임·전송 훅 켜짐에도 제4조④",
+   "verdict": "problem",
+   "disposition": "fixed",
+   "disposition_note": "해석 범위를 모두 적음"
+  },
+  {
+   "id": "D9",
+   "page": "대시보드 펼친 칸",
+   "text": "조문: …",
+   "type": "근거 부족",
+   "source": "원문 6쪽 문장과 다름(요지)",
+   "verdict": "problem",
+   "disposition": "fixed",
+   "disposition_note": "「조문 요지: …(6쪽)」"
+  },
+  {
+   "id": "D10",
+   "page": "대시보드 C98·ATH",
+   "text": "규제 대응용 동결·회수 기능",
+   "type": "분류 오류",
+   "source": "역할과 상관없이 키 하나에 붙음",
+   "verdict": "problem",
+   "disposition": "fixed",
+   "disposition_note": "동결·영구 위임에만, 발행은 「발행 정책과 대조」"
+  },
+  {
+   "id": "D11",
+   "page": "대시보드 사건 탭·펼친 칸",
+   "text": "다음 비교 때 그사이 바뀐 것이 한꺼번에 잡힌다",
+   "type": "과장",
+   "source": "순차이만 비교, 새 Squads 4개는 기준 상태 없음",
+   "verdict": "problem",
+   "disposition": "fixed",
+   "disposition_note": "되돌려진 변화·새 Squads는 안 잡힘, 토큰별 '다음 비교부터' 문장"
+  },
+  {
+   "id": "D12",
+   "page": "방법 탭 Squads 판별",
+   "text": "70개 중 9개",
+   "type": "근거 부족",
+   "source": "업그레이드 권한 판별 서술 누락",
+   "verdict": "problem",
+   "disposition": "fixed",
+   "disposition_note": "업그레이드 권한도 같은 방법, 승인 기준만 셈"
+  },
+  {
+   "id": "D13",
+   "page": "방법 탭 프로그램 식별",
+   "text": "민트 주소 자신 3개를 살폈고 6개 못 찾음",
+   "type": "과장",
+   "source": "3개도 서명 프로그램 못 찾음",
+   "verdict": "problem",
+   "disposition": "fixed",
+   "disposition_note": "「그중 서명 프로그램을 못 찾음 3개」"
+  },
+  {
+   "id": "D14",
+   "page": "방법 탭",
+   "text": "이름 출처 Anchor IDL·security.txt·Orb",
+   "type": "과장",
+   "source": "security.txt 이름 0개",
+   "verdict": "problem",
+   "disposition": "fixed",
+   "disposition_note": "실제 쓰인 출처만 데이터에서 셈"
+  },
+  {
+   "id": "D15",
+   "page": "대본 1:25",
+   "text": "이 알림이 그 '인지'입니다",
+   "type": "과장",
+   "source": "판단은 거래소",
+   "verdict": "problem",
+   "disposition": "fixed",
+   "disposition_note": "몇 분 안에 알 수 있고 판단은 거래소"
+  },
+  {
+   "id": "D16",
+   "page": "기획 머리말",
+   "text": "바뀌는 순간 알려 주며",
+   "type": "과장",
+   "source": "기본 300초 간격",
+   "verdict": "problem",
+   "disposition": "fixed",
+   "disposition_note": "「몇 분 간격으로 읽어 바뀌면 알려 주고」"
+  },
+  {
+   "id": "D17",
+   "page": "기획 기능표",
+   "text": "디스코드·텔레그램 알림 작동",
+   "type": "근거 부족",
+   "source": "텔레그램 발송·시험 기록 없음",
+   "verdict": "problem",
+   "disposition": "fixed",
+   "disposition_note": "텔레그램은 구현만(미시험)"
+  },
+  {
+   "id": "D18",
+   "page": "기획·대본",
+   "text": "DAXA 심사 양식",
+   "type": "용어 과장",
+   "source": "원문에 심사 보고서 양식 없음(첨부는 설명서 양식)",
+   "verdict": "problem",
+   "disposition": "fixed",
+   "disposition_note": "「DAXA 모범사례 심사 항목별 정리」"
+  },
+  {
+   "id": "D19",
+   "page": "monitor.py DAXA_RECORD",
+   "text": "제4조④ 기록 대상",
+   "type": "근거 부족",
+   "source": "원문에 '기록' 개념 없음",
+   "verdict": "problem",
+   "disposition": "fixed",
+   "disposition_note": "「제4조④ 관련(이 도구의 분류: 기록·알림)」"
+  },
+  {
+   "id": "D20",
+   "page": "monitor.py 공급 급증 조항",
+   "text": "제4조②13·제11조 분기 유지심사에 반영",
+   "type": "내부 모순",
+   "source": "치명 사건에 분기 반영 문구",
+   "verdict": "problem",
+   "disposition": "fixed",
+   "disposition_note": "DAXA_SUPPLY: 제4조①1가·제11조①1호·③"
+  },
+  {
+   "id": "D21",
+   "page": "monitor.py 알림 관련 거래",
+   "text": "관련 거래",
+   "type": "과장",
+   "source": "15분 안 아무 거래, 앞 장면 거래 섞임",
+   "verdict": "problem",
+   "disposition": "fixed",
+   "disposition_note": "거래마다 명령 종류를 읽어 '이번 사건 거래' 구분. 이 과정에서 [서명, 시각] 꼴이면 알림 링크가 깨지는 버그도 발견해 고침"
+  },
+  {
+   "id": "D22",
+   "page": "monitor.py 구성원 변경 값",
+   "text": "구성원 수만",
+   "type": "표현",
+   "source": "맞바꾸면 5 → 5",
+   "verdict": "problem",
+   "disposition": "fixed",
+   "disposition_note": "빠짐·새로·권한만 바뀜 수"
+  },
+  {
+   "id": "D23",
+   "page": "대본 3행, 방법 탭 시각",
+   "text": "상장 목록 기준 날짜",
+   "type": "근거 부족",
+   "source": "화면에 상장 목록·Squads·프로그램 날짜 없음",
+   "verdict": "problem",
+   "disposition": "fixed",
+   "disposition_note": "방법 탭 「시각」에 날짜"
+  },
+  {
+   "id": "D24",
+   "page": "자료 DAXA 표",
+   "text": "①1나 (3~4쪽), 제9조 (12쪽, 첨부 양식)",
+   "type": "사실 오류",
+   "source": "원문 ①1나 3쪽, 제9조①3호 11쪽·③ 12쪽, 양식 24쪽",
+   "verdict": "problem",
+   "disposition": "fixed",
+   "disposition_note": "쪽수 고침"
+  },
+  {
+   "id": "R1",
+   "page": "token-PUMP 6절",
+   "text": "살아 있는 권한이 없어 … 더 확인할 것은 없다",
+   "type": "내부 모순",
+   "source": "전송 훅 설정 권한 살아 있음",
+   "verdict": "problem",
+   "disposition": "fixed",
+   "disposition_note": "대체 문구를 살아 있는 권한 여부로 나누고, 불변 프로그램엔 관리자 역할 확인 항목"
+  },
+  {
+   "id": "R2",
+   "page": "자료 99개 제4조④ 메모",
+   "text": "치명·높음이면 사건 자료가 따로 만들어진다",
+   "type": "과장",
+   "source": "event_reports 민트 주소 사건만",
+   "verdict": "problem",
+   "disposition": "fixed",
+   "disposition_note": "D4와 같은 문구"
+  },
+  {
+   "id": "R3",
+   "page": "자료 99개 제4조④",
+   "text": "이 토큰 사건 0건",
+   "type": "근거 부족",
+   "source": "monitor_state taken_at 11-19 14:59 이후 비교 없음",
+   "verdict": "problem",
+   "disposition": "fixed",
+   "disposition_note": "「마지막 감시 비교(… KST)까지 기록된 … N건」"
+  },
+  {
+   "id": "R4",
+   "page": "token-ORCA",
+   "text": "실행에 서명 5명, 바로 실행됨",
+   "type": "사실 오류",
+   "source": "D1과 같음",
+   "verdict": "problem",
+   "disposition": "fixed",
+   "disposition_note": "6명, 24시간 타임락"
+  },
+  {
+   "id": "R5",
+   "page": "token-VIRTUAL",
+   "text": "2명(Squads 서명자)",
+   "type": "근거 부족",
+   "source": "다른 서명자 프로그램 업그레이드 경로 미확인",
+   "verdict": "problem",
+   "disposition": "fixed",
+   "disposition_note": "「2명 이하(…, 다른 경로 미확인)」"
+  },
+  {
+   "id": "R6",
+   "page": "ATH·C98·USDG 등",
+   "text": "규제 대응용 동결·회수",
+   "type": "분류 오류",
+   "source": "D10과 같음",
+   "verdict": "problem",
+   "disposition": "fixed",
+   "disposition_note": "역할별 문장"
+  },
+  {
+   "id": "R7",
+   "page": "프로그램이 발행 권한을 쥔 자료",
+   "text": "임의발행가능이 적혀 있어야 맞다",
+   "type": "과장",
+   "source": "양식 24쪽 Ⅱ-7 비고는 작성 예시",
+   "verdict": "problem",
+   "disposition": "fixed",
+   "disposition_note": "보유 유형별 문장(프로그램이면 그 발행 조건과 대조)"
+  },
+  {
+   "id": "R8",
+   "page": "권한 없는 자료 32개",
+   "text": "살아 있는 권한이 없다",
+   "type": "과장",
+   "source": "메타데이터 수정 권한 등은 안 봄",
+   "verdict": "problem",
+   "disposition": "fixed",
+   "disposition_note": "「이 자료가 보는 권한(…) 가운데」, 한계에 범위"
+  },
+  {
+   "id": "R9",
+   "page": "권한 없는 자료 ①1나",
+   "text": "이 주소들과 대조",
+   "type": "내부 모순",
+   "source": "주소 없음",
+   "verdict": "problem",
+   "disposition": "fixed",
+   "disposition_note": "「대조할 권한 주소 없음」"
+  },
+  {
+   "id": "R10",
+   "page": "자료 102개 쪽수",
+   "text": "3~4쪽, 12쪽",
+   "type": "사실 오류",
+   "source": "D24와 같음",
+   "verdict": "problem",
+   "disposition": "fixed",
+   "disposition_note": "쪽수 고침"
+  },
+  {
+   "id": "R11",
+   "page": "자료 102개 4절",
+   "text": "요구 내용(상장 금지 요건 문구)",
+   "type": "조건 누락",
+   "source": "원문 13~14쪽 제11조①2·6·12·13호 조건, ②는 종합 고려, '밈'은 원문에 없음, 주요 지갑과 관리계정 구분",
+   "verdict": "problem",
+   "disposition": "fixed",
+   "disposition_note": "행마다 제11조①N호 조건, 머리 「조문 내용」, '밈' 뺌, 주요 지갑 대응은 해석으로 밝힘"
+  },
+  {
+   "id": "R12",
+   "page": "사건 자료 2·3번",
+   "text": "관련 거래",
+   "type": "사실 오류",
+   "source": "앞 장면 거래가 섞임(devnet 거래 종류)",
+   "verdict": "problem",
+   "disposition": "fixed",
+   "disposition_note": "D21과 같음, 리허설 다시 돌려 자료 새로 만듦"
+  },
+  {
+   "id": "R13",
+   "page": "사건 자료 3번(대량 발행)",
+   "text": "제4조②13·제11조 유지심사 반영, 권한 변화 검토 자료",
+   "type": "근거 부족",
+   "source": "원문 제4조①1가 3쪽·제11조①1호 13쪽·③ 15쪽",
+   "verdict": "problem",
+   "disposition": "fixed",
+   "disposition_note": "공급량 사건은 「공급량 변화 검토 자료」, DAXA_SUPPLY"
+  },
+  {
+   "id": "R14",
+   "page": "6절 누락",
+   "text": "키 서명자 멀티시그·미확인 업그레이드 권한 항목 없음",
+   "type": "누락",
+   "source": "next_checks 규칙",
+   "verdict": "problem",
+   "disposition": "fixed",
+   "disposition_note": "두 항목 추가(같은 업그레이드 주소 공유 관찰은 넣지 않음)"
+  },
+  {
+   "id": "R15",
+   "page": "자료 7절",
+   "text": "USDC·USDG처럼",
+   "type": "근거 부족",
+   "source": "출처 없음, USDC 자료와 어긋남",
+   "verdict": "problem",
+   "disposition": "fixed",
+   "disposition_note": "종목 이름 없이, 보유자 신원은 체인으로 확인 못 함"
+  },
+  {
+   "id": "R16",
+   "page": "자료 7절",
+   "text": "DAXA 문구는 스마트컨트랙트 함수 기준",
+   "type": "과장",
+   "source": "함수 용어는 ①3나·②13뿐",
+   "verdict": "problem",
+   "disposition": "fixed",
+   "disposition_note": "「제4조①3나·②13 문구는」(대시보드 방법 탭도)"
+  },
+  {
+   "id": "R17",
+   "page": "자료 제11조 행",
+   "text": "작성 시각 기준 상태",
+   "type": "과장",
+   "source": "Squads·프로그램은 저장값",
+   "verdict": "problem",
+   "disposition": "fixed",
+   "disposition_note": "권한·공급량은 작성 시각, Squads·프로그램은 11-20 저장값"
+  },
+  {
+   "id": "R18",
+   "page": "token-PUMP",
+   "text": "프로그램 규칙",
+   "type": "근거 부족",
+   "source": "권한 계정에 관리자 후보 주소(감사 에이전트 RPC)",
+   "verdict": "problem",
+   "disposition": "partial",
+   "disposition_note": "일반 항목(관리자 역할 확인)만 넣음. 특정 주소는 직접 확인하지 않아 넣지 않음"
+  },
+  {
+   "id": "R19",
+   "page": "token-META",
+   "text": "구성 변경 관리자 있음",
+   "type": "근거 부족",
+   "source": "squads.json: config_authority = 유일 투표권자",
+   "verdict": "problem",
+   "disposition": "fixed",
+   "disposition_note": "「투표권자와 같은 주소」"
+  },
+  {
+   "id": "R20",
+   "page": "token-REZ 6절",
+   "text": "같은 멀티시그 두 항목",
+   "type": "중복",
+   "source": "업그레이드 권한 멀티시그 = 동결 금고 멀티시그",
+   "verdict": "problem",
+   "disposition": "fixed",
+   "disposition_note": "Squads 항목을 먼저, 같은 멀티시그는 '위의 멀티시그'로"
+  },
+  {
+   "id": "R21",
+   "page": "자료 감시 범위",
+   "text": "그 멀티시그의 승인 기준을 감시",
+   "type": "근거 부족",
+   "source": "새 Squads는 기준 상태 없음",
+   "verdict": "problem",
+   "disposition": "fixed",
+   "disposition_note": "토큰별 '다음 비교부터 감시'"
+  },
+  {
+   "id": "R22",
+   "page": "report.token_events",
+   "text": "loop 모드 건수",
+   "type": "가능성",
+   "source": "bd.EVENTS import 때 한 번 읽음",
+   "verdict": "problem",
+   "disposition": "fixed",
+   "disposition_note": "매번 파일을 다시 읽음"
+  },
+  {
+   "id": "R23",
+   "page": "자료 표현",
+   "text": "권한이 해제됐다 / 조사 「을」",
+   "type": "표현",
+   "source": "처음부터 없는 경우와 구별 안 됨",
+   "verdict": "problem",
+   "disposition": "fixed",
+   "disposition_note": "「권한이 없다(해제했거나 처음부터 두지 않음)」, 이름 뒤 조사 없는 꼴"
+  }
+ ],
+ "coverage": [
+  {
+   "target": "대시보드 행",
+   "unit": "토큰",
+   "expected": 99,
+   "read": 99
+  },
+  {
+   "target": "자료 HTML",
+   "unit": "문서",
+   "expected": 102,
+   "read": 102
+  },
+  {
+   "target": "DAXA 조항",
+   "unit": "조항",
+   "read": "대시보드 쪽 10곳, 자료 쪽 9개"
+  }
+ ],
+ "disposition_record": "조사/검토_종합.md 6절"
+}

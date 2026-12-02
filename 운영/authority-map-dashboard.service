@@ -1,0 +1,16 @@
+# 라이브 대시보드 다시 만들기(systemd, authority-map-dashboard.timer가 10분마다 부른다). 2026-12-02 <서버 VM>.
+# 대시보드 폴더는 Caddy가 https://34-71-133-130.sslip.io 로 연다(운영/서버_운영.md). 쓰기는 다 쓴 뒤 바꿔 넣는다.
+[Unit]
+Description=Authority map dashboard rebuild
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=authmap
+WorkingDirectory=/opt/authority-map
+Environment=LANG=C.UTF-8 PYTHONUTF8=1 PYTHONIOENCODING=utf-8
+ExecStart=/opt/authority-map/.venv/bin/python /opt/authority-map/점검/build_dashboard.py
+Nice=15
+CPUWeight=30
+MemoryMax=300M
+TimeoutStartSec=300

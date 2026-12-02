@@ -1,0 +1,2 @@
+  장면: signer1 승인(제안 #7, 1/2): https://explorer.solana.com/tx/4THbsvDKh9z4uH3Zn5F5Q6Pc1VuxVPNpbm1FdTp39B2Q6fvgwhUPvB47WJJ4gDBWjMh8fbcEH9Lib6D2gbhr7sqe?cluster=devnet
+보냄 완료 10:09:21  (명령이 끝난 시각, 확정 응답 뒤)

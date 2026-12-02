@@ -1,0 +1,61 @@
+{
+ "_note": "체인에 이름표(IDL·security.txt)가 없거나 짧은 프로그램의 이름. 출처는 Orb 탐색기(orbmarkets.io, Helius 운영) 표기, 2026-11-20 직접 확인. 체인 밖 정보라 '탐색기 표기'로 밝힌다.",
+ "circAbx64bbsscPbQzZAUvuXpHqrCe6fLMzc2uKXz9g": {
+  "name": "Helium Circuit Breaker",
+  "source": "Orb 탐색기 표기 + 체인 IDL(circuit_breaker)",
+  "upgrade_note": "Orb: Helium Multisig"
+ },
+ "6HW8dXjtiTGkD4jzXs7igdFmZExPpmwUrRN5195xGup": {
+  "name": "Access Protocol",
+  "source": "Orb 탐색기 표기",
+  "upgrade_note": "Orb: Magna Multisig"
+ },
+ "SKRiHLtLyB8bbhcJ5HBPYMiLh9GcFLdPaSwozqLteha": {
+  "name": "SKR Inflation Program",
+  "source": "Orb 탐색기 표기 + 체인 IDL(skr)",
+  "upgrade_note": "Orb: \"SMV\" Multisig"
+ },
+ "Ec7reZd3UgZEzng2CCCs46EQK5XZWTQmd9dF2K25TYpV": {
+  "name": "SOON LayerZero OFT",
+  "source": "Orb 탐색기 표기",
+  "upgrade_note": "Orb: Squads Multisig v4"
+ },
+ "AEauWRrpn9Cs6GXujzdp1YhMmv2288kBt3SdEcPYEerr": {
+  "name": "Metaplex Realms Governance",
+  "source": "Orb 탐색기 표기",
+  "upgrade_note": "Orb: Squads Multisig v3"
+ },
+ "BCE3naS4LHAfGeiN34dTTR42vBcKMC8tafF8SBDTAD5c": {
+  "name": "BMT LayerZero OFT",
+  "source": "Orb 탐색기 표기",
+  "upgrade_note": "Orb: BXo1…AffU(이름 없음)"
+ },
+ "paxosVkYuJBKUQoZGAidRA47Qt4uidqG5fAt5kmr1nR": {
+  "name": "Paxos LayerZero OFT",
+  "source": "Orb 탐색기 표기",
+  "upgrade_note": "Orb: Immutable"
+ },
+ "333UA891CYPpAJAthphPT3hg1EkUBLhNFoP9HoWW3nug": {
+  "name": "Pump Transfer Hook Auth",
+  "source": "Orb 탐색기 표기",
+  "upgrade_note": "Orb: Immutable"
+ },
+ "FUTARELBfJfQ8RDGhg1wdhddq1odMAJUePHFuBYfUxKq": {
+  "name": "MetaDAO Futarchy",
+  "source": "Orb 탐색기 표기",
+  "upgrade_note": "Orb: MetaDAO Vault Multisig"
+ },
+ "_squads_voters": {
+  "CUPoiqkK4hxyCiJcLC4yE9AtJP1MoV1vFV2vx3jqwWeS": "FUTARELBfJfQ8RDGhg1wdhddq1odMAJUePHFuBYfUxKq"
+ },
+ "ntTrjS9nYGsRCijV3v6Ks4QgMcEWp1SkoVnoTj4zxPJ": {
+  "name": "GEOD Wormhole NTT",
+  "source": "Orb 탐색기 표기",
+  "upgrade_note": "Orb: Eb7z…sjjt(이름 없음)"
+ },
+ "HRPXLCqspQocTjfcX4rvAPaY9q6Gwb1rrD3xXWrfJWdW": {
+  "name": "LayerZero OFT",
+  "source": "Orb 탐색기 표기",
+  "upgrade_note": "Orb: GrvP…hmwZ(이름 없음)"
+ }
+}

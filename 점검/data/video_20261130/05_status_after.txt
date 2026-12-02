@@ -1,0 +1,2 @@
+DEMO 토큰 5ZKvJDK6ALKEAVEFP1snw7nMN1zxMS4hUwJfKt1Q8rH2
+  발행 권한 멀티시그 B(1/5) / 동결 권한 멀티시그 A(3/5) / 공급량 3,375,000

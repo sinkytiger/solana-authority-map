@@ -1,0 +1,3 @@
+  되돌리기: mintAuthority → A(3/5): https://explorer.solana.com/tx/55jsFKUda8bEkRUYzKR8E1rVWYR6QbxPfdom8DSomtUwTw6ZHBhymb5yGBFfrShfYcvoMG5RmS3sD3Q4MD3HWydy?cluster=devnet
+DEMO 토큰 5ZKvJDK6ALKEAVEFP1snw7nMN1zxMS4hUwJfKt1Q8rH2
+  발행 권한 멀티시그 A(3/5) / 동결 권한 멀티시그 A(3/5) / 공급량 3,375,000

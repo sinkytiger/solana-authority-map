@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>솔라나 상장 토큰 권한 지도 — 기획 한 장</title>
+<style>
+  @page { size: A4; margin: 0; }
+  :root {
+    --g: #1F6B4A; --gl: #EAF4EE;
+    --k1: #262626; --k2: #595959; --k3: #7F7F7F; --k4: #A6A6A6; --k5: #D9D9D9;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { background: #fff; }
+  body {
+    width: 210mm; height: 297mm; overflow: hidden;
+    font-family: "Noto Sans KR", sans-serif; color: var(--k1);
+    font-size: 10.5px; line-height: 1.5; position: relative;
+  }
+  .band { height: 6mm; background: var(--g); }
+  .page { padding: 6mm 12mm 0 12mm; }
+  header { display: flex; justify-content: space-between; align-items: flex-end;
+           border-bottom: 1px solid var(--k5); padding-bottom: 2.5mm; margin-bottom: 3mm; }
+  h1 { font-size: 24px; font-weight: 700; line-height: 1.25; letter-spacing: -0.3px; }
+  .meta { font-size: 9.5px; color: var(--k2); text-align: right; line-height: 1.45; }
+  .lead { border-left: 3px solid var(--g); background: var(--gl); border-radius: 4px;
+          padding: 2.4mm 3.5mm; font-size: 12px; font-weight: 500; margin-bottom: 3.2mm; }
+  .lead b { color: var(--g); }
+  .cols { display: grid; grid-template-columns: 1fr 1fr; column-gap: 6mm; }
+  section { margin-bottom: 2.8mm; }
+  h2 { font-size: 14px; font-weight: 700; color: var(--g); margin-bottom: 1.2mm;
+       padding-bottom: 0.6mm; border-bottom: 1px solid var(--k5); }
+  h2 .n { color: var(--k3); font-weight: 500; margin-right: 1.5mm; }
+  ul { padding-left: 3.6mm; }
+  li { margin-bottom: 0.9mm; }
+  li::marker { color: var(--k4); }
+  .s { font-size: 9.5px; color: var(--k2); }
+  b { font-weight: 700; }
+  table { width: 100%; border-collapse: collapse; font-size: 9.5px; line-height: 1.4; }
+  th { color: var(--g); background: var(--gl); font-weight: 700; text-align: left; padding: 1mm 1.4mm; }
+  td { padding: 1mm 1.4mm; border-bottom: 1px solid var(--k5); vertical-align: top; }
+  td.st { white-space: nowrap; color: var(--k2); }
+  td.fn { white-space: nowrap; }
+  .big { font-size: 14px; font-weight: 700; color: var(--g); }
+  .nums { display: grid; grid-template-columns: 1fr 1fr; gap: 2mm; margin-bottom: 1.4mm; }
+  .num { background: var(--gl); border-left: 3px solid var(--g); border-radius: 4px; padding: 1.4mm 2.4mm; }
+  .num .lab { font-size: 9.5px; color: var(--k2); }
+  ol { padding-left: 4mm; }
+  .tl td:first-child { white-space: nowrap; font-weight: 700; color: var(--k1); width: 17mm; }
+  .decide { border-left: 3px solid var(--g); background: var(--gl); border-radius: 4px; padding: 1.6mm 3mm; }
+  footer { position: absolute; left: 12mm; right: 12mm; bottom: 7mm; border-top: 1px solid var(--k5);
+           padding-top: 1.6mm; font-size: 9.5px; color: var(--k3); display: flex; justify-content: space-between; gap: 6mm; }
+  footer .src { line-height: 1.45; }
+</style>
+</head>
+<body>
+<div class="band"></div>
+<div class="page">
+  <header>
+    <h1>솔라나 상장 토큰 '권한 지도'<br><span style="font-size:14px;color:var(--k2);font-weight:500">기획 한 장, 부산 블록체인 해커톤 2026 트랙 3 Secure the Chain</span></h1>
+    <div class="meta">작성 2026-11-19, 수정 2026-11-20<br>이름 미정, 초안</div>
+  </header>
+
+  <div class="lead">거래소가 상장한 솔라나 토큰의 <b>추가 발행·동결 권한</b>을 <b>누가 어떤 모양으로 쥐는지</b> 몇 분 간격으로 읽어 바뀌면 알려 주고, <b>DAXA 모범사례 심사 항목별로</b> 정리한 보고서를 만들어 주는 거래소용 도구</div>
+
+  <div class="cols">
+    <div>
+      <section>
+        <h2><span class="n">1</span>문제</h2>
+        <ul>
+          <li><b>규정은 요구한다.</b> DAXA 「가상자산 거래지원 모범사례」(개정 2025.6.1) 제4조②13 중요사건 관련 함수의 접근통제권 심사, 제4조④ 관리계정 통제권 이전·추가 등으로 동일성을 잃을 우려가 있으면 인지한 시점에 "지체없이" 심사 개시, 제11조 분기 1회 이상 유지심사(발행·운영 주체가 제공한 브릿지판 포함).</li>
+          <li><b>묶어 주는 도구가 없다.</b> 상장 목록 전체의 권한 보유 구조를 읽어 심사 항목별로 묶는 공개 도구는 찾지 못했다. 거래소 대응은 사고 뒤에 온다.
+            <span class="s">이더리움 계열: UXLINK(2025-09) 멀티시그 침해 → 대량 발행 → 업비트 유의 9/23, 종료 11/3. PLA(2024-02) 무단 발행 17.9억 개. 솔라나: BONK(2026-07) DAO 금고 거버넌스 공격(토큰 권한과는 무관) → 업비트 9/7 종료(코인원도 같은 날 종료 결정, 보도).</span></li>
+          <li><b>권한은 양날이다.</b> 2025-11 업비트 해킹 때 솔레이어 재단은 멀티시그로 쥔 동결권으로 LAYER 약 23억 원의 이동을 막았다. 그래서 "있냐"보다 "누가, 어떻게 쥐냐"가 중요하다.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2><span class="n">2</span>고객</h2>
+        <ul>
+          <li><b>거래소 상장·감시팀</b>: 상장 심사, 분기 유지심사, 통제권 변화 시 심사 개시 검토, 사고 때 동결 가능 토큰 파악</li>
+          <li class="s">확장: 해외 거래소·수탁사·지갑 → 월 구독</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2><span class="n">3</span>기능</h2>
+        <table>
+          <tr><th>기능</th><th>내용</th><th>상태</th></tr>
+          <tr><td class="fn"><b>권한 지도</b></td><td>CoinGecko로 연결된 상장 토큰 99개 × 추가 발행·동결·Token-2022 확장 × 보유 모양(키 하나 / 내장 멀티시그 m-of-n / Squads 기준·타임락 / PDA→프로그램·업그레이드 권한 / 폐기 주소)</td><td class="st">작동</td></tr>
+          <tr><td class="fn"><b>변화 감시</b></td><td>보유자 변경, 멀티시그 기준 하향, 꺼진 기능 켜짐 → 디스코드 알림(텔레그램은 구현만, 미시험)</td><td class="st">작동(devnet 시연)</td></tr>
+          <tr><td class="fn"><b>심사 보고서</b></td><td>토큰별 1장, DAXA 제4조②13·④·제11조 항목별 체인 증거(주소·거래 링크). 민트 계정의 치명·높음 사건 때 자동 생성(멀티시그·Squads 계정 사건은 아직 기록만)</td><td class="st">작동</td></tr>
+        </table>
+        <p class="s" style="margin-top:1mm">화면: 정적 웹 대시보드 + 알림 봇. 감시는 몇 분 간격 일괄 조회로 자체 구현.</p>
+      </section>
+
+      <section>
+        <h2><span class="n">4</span>데모 3분</h2>
+        <ol>
+          <li>국내 상장 솔라나 토큰 지도(실측, 기준일 표시)</li>
+          <li>LAYER 펼치기: 동결권을 쥔 멀티시그, 업비트 사고 이야기</li>
+          <li>devnet 시험 토큰의 발행 권한을 3/5 → 1/5로 바꾸면 알림과 "제4조④ 심사 개시 검토" 자료가 자동 생성</li>
+        </ol>
+      </section>
+    </div>
+
+    <div>
+      <section>
+        <h2><span class="n">5</span>첫 숫자</h2>
+        <p class="s" style="margin-bottom:1mm">2026-11-19 업비트·빗썸 상장, CoinGecko 기본 체인이 솔라나인 토큰 45개</p>
+        <div class="nums">
+          <div class="num"><span class="big">12</span> <span class="lab">/ 45 추가 발행 권한 살아 있음</span><br><span class="s">PDA 10(Squads 5), 내장 멀티시그 2, 키 하나 0</span></div>
+          <div class="num"><span class="big">2</span> <span class="lab">/ 45 동결 권한 살아 있음</span><br><span class="s">LAYER(PDA), USDG(키 하나)</span></div>
+        </div>
+        <ul>
+          <li><b>"있다/없다"만 세면 틀린다</b>: 폐기 주소로 넘긴 권한(MAY·PONKE), 서명자가 프로그램 주소 하나뿐인 1/1 멀티시그(BMT, 그 프로그램은 개인 키 하나가 업그레이드 가능), Token-2022 멀티시그(USDG 1/5)</li>
+          <li class="s">검증: 두 방법(노드 해석값·원본 바이트) 대조 99개 불일치 0, 민트 주소↔체인 심볼 96/99 일치, 탐색기(Orb) 대조 21개 토큰 권한 42칸 불일치 0</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2><span class="n">6</span>차별점</h2>
+        <ul>
+          <li><b>제품</b>: Helius Watchtower(오픈소스, 2026-11)는 프로그램 단위 감시가 중심이고 등록한 민트의 권한·확장 변경도 알린다. 다만 민트·동결 권한은 있다/없다만 보고 보유 구조는 해석하지 않는다(업그레이드 권한과 Squads 기준 변경은 본다). RugCheck·GoPlus는 권한 유무·주소(RugCheck는 원시 데이터)까지 준다.</li>
+          <li><b>해외 연구</b>: 이더리움 업그레이드 관리자를 단일 키 3,558 / 멀티시그 988로 분류(Salehi 외, 7,470개), 솔라나 동결 권한 악용 러그풀 후보 461건(Chen 외, 신규 토큰 10만 개). 찾은 선행연구는 m-of-n 값, 거래소 상장 토큰, Token-2022를 다루지 않았다.</li>
+          <li><b>국내 연구</b>: "스마트 계약의 심사 등" 실질심사 필요(김갑래·김준석 2021), 진입·퇴출의 계량화된 기준 미비(김갑래 2022). 찾은 국내 문헌은 무엇을 어떻게 읽을지 정하지 않았다.</li>
+          <li><b>우리</b>: 상장 목록(CoinGecko 연결분) 전체 × 보유 구조 해석 × DAXA 심사 항목별 정리 × 다른 체인 토큰의 솔라나판</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2><span class="n">7</span>일정</h2>
+        <table class="tl">
+          <tr><td>~11/20</td><td>완료: 권한 지도, Squads 기준, PDA 프로그램 이름, 감시, 디스코드 알림, 검토 자료, 대시보드, devnet 데모, 탐색기 대조</td></tr>
+          <tr><td>11/25</td><td>예선 시작, 디스코드에서 제출물·심사 기준 확인</td></tr>
+          <tr><td>~12/6</td><td>데모 기록 정리, 발표 자료, 다른 체인 토큰의 프로그램 이름, 남은 매핑(ROA) 확인</td></tr>
+          <tr><td>12/7~9</td><td>영상·발표 자료·제출(대회 전 작업 공개)</td></tr>
+          <tr><td>12/15</td><td>BIFC 데모데이</td></tr>
+        </table>
+      </section>
+
+      <section>
+        <h2><span class="n">8</span>한계와 정할 것</h2>
+        <ul>
+          <li>규정의 '스마트컨트랙트 함수' 문구를 솔라나 권한에 대응시킨 것, 멀티시그 기준 하향·구성원 변경, 영구 위임 변경, 전송 훅 켜짐을 '통제권 이전·추가'로 보아 제4조④ 검토 대상으로 표시하는 것은 우리 해석이다.</li>
+          <li>'키 하나'가 기관 보관 장치(MPC·HSM)인지는 체인에서 보이지 않는다(선행연구도 같은 한계: Fröwis·Böhme 2023).</li>
+        </ul>
+        <div class="decide" style="margin-top:1.2mm"><b>정할 것</b>: 이름, 팀원 모집 여부(프론트엔드)</div>
+      </section>
+    </div>
+  </div>
+</div>
+<footer>
+  <div class="src">자료: DAXA 「가상자산 거래지원 모범사례」(2025.6.1), 블록미디어(2025-12-01), 바이라인네트워크(2025-12-08), The Block(2024-02-13, 2025-09-23), 블루밍비트(업비트 공지 전재), Halborn(2026-07-13), 비즈워치(2026-08-12), Helius Watchtower GitHub, Salehi 외(arXiv 2206.00716), Chen 외(arXiv 2603.24625), Fröwis·Böhme(FC 2023 워크숍), 자본시장연구원 이슈보고서 21-27·22-13, Orb 탐색기(2026-11-20), 자체 집계(솔라나 공개 RPC, 2026-11-19)</div>
+  <div style="white-space:nowrap">1 / 1</div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,396 @@
+{
+ "_note": "추가 발행 권한이 브릿지 프로그램 주소인 상장 토큰. 판정 규칙과 원문은 identify_bridges.py 머리말. 브릿지 구조라는 것이지 매번 정상 브릿지 물량이라는 뜻은 아니다(브릿지 취약점으로 담보 없이 발행된 사례가 있다).",
+ "checked_at": "2026-11-30T08:14:34+09:00",
+ "sources": {
+  "wormhole_wtt": "https://wormhole.com/docs/reference/contract-addresses/ · wormhole/solana/modules/token_bridge/program/src/accounts.rs",
+  "wormhole_ntt": "native-token-transfers/solana/programs/example-native-token-transfers/src/lib.rs·config.rs",
+  "ccip": "chainlink-ccip/chains/solana/contracts/programs/base-token-pool/src/common.rs",
+  "layerzero_oft": "LayerZero-Labs/devtools examples/oft-solana/programs/oft/src/state/oft.rs · metadata.layerzero-api.com/v1/metadata/deployments(solana-mainnet endpointV2) · data/oft_admin_20261121.json(OftConfig)"
+ },
+ "counts": {
+  "민트": 99,
+  "발행 권한이 PDA": 51,
+  "발행 권한 없음": 31,
+  "발행 권한이 키·멀티시그 등(PDA 아님)": 17,
+  "브릿지 판정": 33,
+  "판정 제외": 18,
+  "판정:Wormhole 토큰 브릿지": 11,
+  "판정:LayerZero OFT": 12,
+  "판정:Chainlink CCIP": 3,
+  "판정:Wormhole NTT": 7
+ },
+ "mints": {
+  "AavE1kKKnesPw4MuRJmJ9jZs9QzEE8CPxQ3ViczUDfc1": {
+   "symbol": "AAVE",
+   "kind": "wormhole_ntt",
+   "authority": "2qMmvHtRyRHSnhHPBUE5j9B77i4ryF8s6cN2iMyfZuNY",
+   "program": "NTTP3iwxwt7192zoXPFuERtfFGCDjSedAurGSnGaZMD",
+   "evidence": "발행 권한 = PDA('token_authority', 프로그램), Config 계정의 mint = 이 토큰",
+   "label": "Wormhole NTT"
+  },
+  "8bUbe1ujsM1G3JEbBWVVCXa2widmuPdKUB2rGKMYFw7R": {
+   "symbol": "AGI",
+   "kind": "wormhole_wtt",
+   "authority": "BCD75RNBHrJJpW4dXVagL5mPjzRLnVZq4YirJdjEYMV7",
+   "program": "wormDTUJ6AWPNvk59vGQbDvGJmqbDTdgWgAqcLBCgUb",
+   "evidence": "발행 권한 = PDA('mint_signer', Wormhole 토큰 브릿지)",
+   "label": "Wormhole 토큰 브릿지"
+  },
+  "C1MHyoTJpRTeS9AQCyspNVu2EWAYCZwmJ1jNkEArFP1f": {
+   "symbol": "APE",
+   "kind": "layerzero_oft",
+   "authority": "Gy6X83nN8ENZhfzZ6yjRoYwDSk4QMg3x5dNv8b2RhvdG",
+   "program": "6U1gVgVs5A1Uys9sKRWHucE1o6ZvfDFXrnJuNkbX49EE",
+   "evidence": "발행 권한 계정 = 발행형(Native) OFTStore, token_mint = 이 토큰, 엔드포인트 = LayerZero Endpoint V2",
+   "label": "LayerZero OFT"
+  },
+  "9LzCMqDgTKYz9Drzqnpgee3SGa89up3a247ypMj2xrqM": {
+   "symbol": "AUDIO",
+   "kind": "wormhole_wtt",
+   "authority": "BCD75RNBHrJJpW4dXVagL5mPjzRLnVZq4YirJdjEYMV7",
+   "program": "wormDTUJ6AWPNvk59vGQbDvGJmqbDTdgWgAqcLBCgUb",
+   "evidence": "발행 권한 = PDA('mint_signer', Wormhole 토큰 브릿지)",
+   "label": "Wormhole 토큰 브릿지"
+  },
+  "G8LfyGVsjsLzetJ5RWZVAhMo4H9cb58ET1Z6gEZJQdPM": {
+   "symbol": "AVA",
+   "kind": "wormhole_wtt",
+   "authority": "BCD75RNBHrJJpW4dXVagL5mPjzRLnVZq4YirJdjEYMV7",
+   "program": "wormDTUJ6AWPNvk59vGQbDvGJmqbDTdgWgAqcLBCgUb",
+   "evidence": "발행 권한 = PDA('mint_signer', Wormhole 토큰 브릿지)",
+   "label": "Wormhole 토큰 브릿지"
+  },
+  "EPeUFDgHRxs9xxEPVaL6kfGQvCon7jmAWKVUHuux1Tpz": {
+   "symbol": "BAT",
+   "kind": "wormhole_wtt",
+   "authority": "BCD75RNBHrJJpW4dXVagL5mPjzRLnVZq4YirJdjEYMV7",
+   "program": "wormDTUJ6AWPNvk59vGQbDvGJmqbDTdgWgAqcLBCgUb",
+   "evidence": "발행 권한 = PDA('mint_signer', Wormhole 토큰 브릿지)",
+   "label": "Wormhole 토큰 브릿지"
+  },
+  "Bi11Je4MH3PpyCNiuTAepRbsA5U6DK3DJy79ZFthddX": {
+   "symbol": "BILL",
+   "kind": "wormhole_ntt",
+   "authority": "DTzepPogzbqp9s49tLDtXWB2jun7ZwDQGc7SThFKk8M8",
+   "program": "nTTW7PJXscNHpsVcyQZU64e3bHg1aWAKwMhy3fTeARA",
+   "evidence": "발행 권한 = PDA('token_authority', 프로그램), Config 계정의 mint = 이 토큰",
+   "label": "Wormhole NTT"
+  },
+  "bioJ9JTqW62MLz7UKHU69gtKhPpGi1BQhccj2kmSvUJ": {
+   "symbol": "BIO",
+   "kind": "wormhole_ntt",
+   "authority": "9DibuWf7HEomcDcLMZEaAE3bsXtMLhXUBMSVXvNAqvBE",
+   "program": "ntt11hdA4n1PupHhLyT1fsjg4YF9agVz3CTuzLRQs1H",
+   "evidence": "발행 권한 = PDA('token_authority', 프로그램), Config 계정의 mint = 이 토큰",
+   "label": "Wormhole NTT"
+  },
+  "4qQeZ5LwSz6HuupUu8jCtgXyW1mYQcNbFAW1sWZp89HL": {
+   "symbol": "CAKE",
+   "kind": "layerzero_oft",
+   "authority": "2r1KQ7hAPLpuWLVKpNVhKyxxCQ36mLhE74sRsa2z39Ax",
+   "program": "4S4vn2PZubb8BukEJsXEGdcuTYCgnnwaaona6YMLM4dS",
+   "evidence": "발행 권한 계정 = 발행형(Native) OFTStore, token_mint = 이 토큰, 엔드포인트 = LayerZero Endpoint V2",
+   "label": "LayerZero OFT"
+  },
+  "AFJtnuqGMaj5jAo6Pwxo28r1f7XAXXTSA8q3rG3q8b4A": {
+   "symbol": "CARV",
+   "kind": "layerzero_oft",
+   "authority": "B5rkCehYe9DE7XJjTsSnRWd9ST8Xhv9DL5YfQ4HVHmSN",
+   "program": "HRPXLCqspQocTjfcX4rvAPaY9q6Gwb1rrD3xXWrfJWdW",
+   "evidence": "발행 권한 = OFT 계정(OftConfig, mint 일치, 직접 발행 주소 없음)",
+   "label": "LayerZero OFT"
+  },
+  "chipCAT7vi5CZtbZsn9z7iMPXvFwyAnKz3QFu8XVuHm": {
+   "symbol": "CHIP",
+   "kind": "wormhole_ntt",
+   "authority": "8TqFPwpcwoo8QwvdtqrWw5jsKW17C7DKfUbnRYGUoYpF",
+   "program": "NTtMvjvNe1VswxY2KWqrTQZk32bfmbo64BcXLmqNrjm",
+   "evidence": "발행 권한 = PDA('token_authority', 프로그램), Config 계정의 mint = 이 토큰",
+   "label": "Wormhole NTT"
+  },
+  "AeXrLftu8chuY4ctc6oDeG4dUx6Yr4aqeakUMFNvACdg": {
+   "symbol": "CPOOL",
+   "kind": "layerzero_oft",
+   "authority": "BCtWmFRmrRB7WqjdX3FXK34TybwKu89Uzqne1ZbdYogb",
+   "program": "8hQ8mxZZGPNLAAyTCQ8ButyfqjW5isUBBJWYXbFYxiMv",
+   "evidence": "발행 권한 계정 = 발행형(Native) OFTStore, token_mint = 이 토큰, 엔드포인트 = LayerZero Endpoint V2",
+   "label": "LayerZero OFT"
+  },
+  "85aM5XJhdDeUw4MbGKM56zmWnsRyh76zUVut97uPjiCg": {
+   "symbol": "DAO",
+   "kind": "wormhole_wtt",
+   "authority": "BCD75RNBHrJJpW4dXVagL5mPjzRLnVZq4YirJdjEYMV7",
+   "program": "wormDTUJ6AWPNvk59vGQbDvGJmqbDTdgWgAqcLBCgUb",
+   "evidence": "발행 권한 = PDA('mint_signer', Wormhole 토큰 브릿지)",
+   "label": "Wormhole 토큰 브릿지"
+  },
+  "DuEy8wWrzCUun5ZbbG9hkVqXqqicpTQw8gB7nEAzpCHQ": {
+   "symbol": "FLUID",
+   "kind": "ccip",
+   "authority": "GtbZc2G4319RTN6BcAe3tkjkhAwpc7eWd3X8nowPtSxW",
+   "program": "5qVj6zEJ92BPsLFEYAfc6SXgzFhQ5qVEqpNMi5DWR6PJ",
+   "evidence": "발행 권한 = PDA('ccip_tokenpool_signer', mint, 프로그램)",
+   "label": "Chainlink CCIP"
+  },
+  "6LX8BhMQ4Sy2otmAWj7Y5sKd9YTVVUgfMsBzT6B9W7ct": {
+   "symbol": "FRAX",
+   "kind": "wormhole_wtt",
+   "authority": "BCD75RNBHrJJpW4dXVagL5mPjzRLnVZq4YirJdjEYMV7",
+   "program": "wormDTUJ6AWPNvk59vGQbDvGJmqbDTdgWgAqcLBCgUb",
+   "evidence": "발행 권한 = PDA('mint_signer', Wormhole 토큰 브릿지)",
+   "label": "Wormhole 토큰 브릿지"
+  },
+  "7JA5eZdCzztSfQbJvS8aVVxMFfd81Rs9VvwnocV1mKHu": {
+   "symbol": "GEOD",
+   "kind": "wormhole_ntt",
+   "authority": "AJihE2yBYmC8kTDRtj2oDGcDQduSvPQekkXZ1LSAwA5F",
+   "program": "ntTrjS9nYGsRCijV3v6Ks4QgMcEWp1SkoVnoTj4zxPJ",
+   "evidence": "발행 권한 = PDA('token_authority', 프로그램), Config 계정의 mint = 이 토큰",
+   "label": "Wormhole NTT"
+  },
+  "J3umBWqhSjd13sag1E1aUojViWvPYA5dFNyqpKuX3WXj": {
+   "symbol": "HOME",
+   "kind": "layerzero_oft",
+   "authority": "CBWft1bvyCX3UEVtN4FQMfYSAUoUVY7VCz9vK1mXo6rR",
+   "program": "Hy1aPYd9zB7qwEdskZa8jFWyVKVPpRoH5o2sNh5pXPxf",
+   "evidence": "발행 권한 계정 = 발행형(Native) OFTStore, token_mint = 이 토큰, 엔드포인트 = LayerZero Endpoint V2",
+   "label": "LayerZero OFT"
+  },
+  "1NJMqVM4PadjuzYmeB7zV7q7DV8oB3ExaQCd9x6KsLz": {
+   "symbol": "INJ",
+   "kind": "layerzero_oft",
+   "authority": "5uVJjzgHV5a3o7cn9ynR2wXDA9i3dXwiBxBMRG5wYYKn",
+   "program": "6N5uuDXo3NUdF9Ea732d7rZxNNp1gJdYGt1wuBWJoFLt",
+   "evidence": "발행 권한 계정 = 발행형(Native) OFTStore, token_mint = 이 토큰, 엔드포인트 = LayerZero Endpoint V2",
+   "label": "LayerZero OFT"
+  },
+  "LinkhB3afbBKb2EQQu7s7umdZceV3wcvAUJhQAfQ23L": {
+   "symbol": "LINK",
+   "kind": "ccip",
+   "authority": "BCk1GxBKRdoPX3hGXfKxbe6cLENAikuMts9eLxsM7A9S",
+   "program": "41FGToCmdaWa1dgZLKFAjvmx6e6AjVTX7SVRibvsMGVB",
+   "evidence": "발행 권한 = PDA('ccip_tokenpool_signer', mint, 프로그램)",
+   "label": "Chainlink CCIP"
+  },
+  "ABt79MkRXUsoHuV2CVQT32YMXQhTparKFjmidQxgiQ6E": {
+   "symbol": "ORDER",
+   "kind": "layerzero_oft",
+   "authority": "Efvf2QfcPAJc8XCd1MV1MN1JLNDZRKj2ZbJ3xg6pAf7",
+   "program": "GZGX6QfUo62VbPyYqPZS6t27Uke1dJmoAP6V3rw6ntTH",
+   "evidence": "발행 권한 계정 = 발행형(Native) OFTStore, token_mint = 이 토큰, 엔드포인트 = LayerZero Endpoint V2",
+   "label": "LayerZero OFT"
+  },
+  "PEAQjk7SRS6rXHVFFmpRr7zrC4g5ZuEebpwTxvaLr3b": {
+   "symbol": "PEAQ",
+   "kind": "layerzero_oft",
+   "authority": "Hd6dAx5G2SJ1cxyXJvvaXdfCgn9mYLfvAcPYk9xXy2Gt",
+   "program": "3nuw8PfKAcf6yeRjN6LMw4JezEsVigTJdpqjsKJ3QZf9",
+   "evidence": "발행 권한 계정 = 발행형(Native) OFTStore, token_mint = 이 토큰, 엔드포인트 = LayerZero Endpoint V2",
+   "label": "LayerZero OFT"
+  },
+  "6CAsXfiCXZfP8APCG6Vma2DFMindopxiqYQN4LSQfhoC": {
+   "symbol": "POKT",
+   "kind": "wormhole_wtt",
+   "authority": "BCD75RNBHrJJpW4dXVagL5mPjzRLnVZq4YirJdjEYMV7",
+   "program": "wormDTUJ6AWPNvk59vGQbDvGJmqbDTdgWgAqcLBCgUb",
+   "evidence": "발행 권한 = PDA('mint_signer', Wormhole 토큰 브릿지)",
+   "label": "Wormhole 토큰 브릿지"
+  },
+  "D6xWgRCSHoMEB5fqPwk3p6Stxirn5ytm2WwboSTTx4oE": {
+   "symbol": "PYBOBO",
+   "kind": "layerzero_oft",
+   "authority": "5SzrLr36oiHijsGkPi9YsnirbryJBhd8Sz1ehFkJSpK3",
+   "program": "B89LhNLF391WydfYut5nPt5Y2zhfJ16HDmYfFVVNcXcu",
+   "evidence": "발행 권한 계정 = 발행형(Native) OFTStore, token_mint = 이 토큰, 엔드포인트 = LayerZero Endpoint V2",
+   "label": "LayerZero OFT"
+  },
+  "3DK98MXPz8TRuim7rfQnebSLpA7VSoc79Bgiee1m4Zw5": {
+   "symbol": "REZ",
+   "kind": "wormhole_ntt",
+   "authority": "EZvJTg31xML6hWatc1r4kAmkEJp71fA7eVRUWaYFc93a",
+   "program": "NtTtwqVX4SCNECrZ8ZmEaxAPFcm5r7Szx4tBmYLU17p",
+   "evidence": "발행 권한 = PDA('token_authority', 프로그램), Config 계정의 mint = 이 토큰",
+   "label": "Wormhole NTT"
+  },
+  "4eDf52YYzL6i6gbZ6FXqrLUPXbtP61f1gPSFM66M4XHe": {
+   "symbol": "SOON",
+   "kind": "layerzero_oft",
+   "authority": "HizhG4ReokRRjtGe16yD5J5nVbZiZ3BZG5X3HnVxCdXN",
+   "program": "Ec7reZd3UgZEzng2CCCs46EQK5XZWTQmd9dF2K25TYpV",
+   "evidence": "발행 권한 계정 = 발행형(Native) OFTStore, token_mint = 이 토큰, 엔드포인트 = LayerZero Endpoint V2",
+   "label": "LayerZero OFT"
+  },
+  "J3NKxxXZcnNiMjKw9hYb2K4LUxgwB6t1FtPtQVsv3KFr": {
+   "symbol": "SPX",
+   "kind": "wormhole_wtt",
+   "authority": "BCD75RNBHrJJpW4dXVagL5mPjzRLnVZq4YirJdjEYMV7",
+   "program": "wormDTUJ6AWPNvk59vGQbDvGJmqbDTdgWgAqcLBCgUb",
+   "evidence": "발행 권한 = PDA('mint_signer', Wormhole 토큰 브릿지)",
+   "label": "Wormhole 토큰 브릿지"
+  },
+  "ChVzxWRmrTeSgwd3Ui3UumcN8KX7VK3WaD4KGeSKpypj": {
+   "symbol": "SUSHI",
+   "kind": "wormhole_wtt",
+   "authority": "BCD75RNBHrJJpW4dXVagL5mPjzRLnVZq4YirJdjEYMV7",
+   "program": "wormDTUJ6AWPNvk59vGQbDvGJmqbDTdgWgAqcLBCgUb",
+   "evidence": "발행 권한 = PDA('mint_signer', Wormhole 토큰 브릿지)",
+   "label": "Wormhole 토큰 브릿지"
+  },
+  "4Njvi3928U3figEF5tf8xvjLC5GqUN33oe4XTJNe7xXC": {
+   "symbol": "T",
+   "kind": "wormhole_wtt",
+   "authority": "BCD75RNBHrJJpW4dXVagL5mPjzRLnVZq4YirJdjEYMV7",
+   "program": "wormDTUJ6AWPNvk59vGQbDvGJmqbDTdgWgAqcLBCgUb",
+   "evidence": "발행 권한 = PDA('mint_signer', Wormhole 토큰 브릿지)",
+   "label": "Wormhole 토큰 브릿지"
+  },
+  "2Dyzu65QA9zdX1UeE7Gx71k7fiwyUK6sZdrvJ7auq5wm": {
+   "symbol": "TURBO",
+   "kind": "wormhole_wtt",
+   "authority": "BCD75RNBHrJJpW4dXVagL5mPjzRLnVZq4YirJdjEYMV7",
+   "program": "wormDTUJ6AWPNvk59vGQbDvGJmqbDTdgWgAqcLBCgUb",
+   "evidence": "발행 권한 = PDA('mint_signer', Wormhole 토큰 브릿지)",
+   "label": "Wormhole 토큰 브릿지"
+  },
+  "USDSwr9ApdHk5bvJKMjzff41FfuX8bSxdKcR81vTwcA": {
+   "symbol": "USDS",
+   "kind": "layerzero_oft",
+   "authority": "BEvTHkTyXooyaJzP8egDUC7WQK8cyRrq5WvERZNWhuah",
+   "program": "SKYTAiJRkgexqQqFoqhXdCANyfziwrVrzjhBaCzdbKW",
+   "evidence": "발행 권한 계정 = 발행형(Native) OFTStore, token_mint = 이 토큰, 엔드포인트 = LayerZero Endpoint V2",
+   "label": "LayerZero OFT"
+  },
+  "WCTk5xWdn5SYg56twGj32sUF3W4WFQ48ogezLBuYTBY": {
+   "symbol": "WCT",
+   "kind": "wormhole_ntt",
+   "authority": "Ssq3uBqU9zNAJYyxpajjPg2D9eoCdL1uKecSMpbjqNK",
+   "program": "nttLq3ZsKu9uAFWuBGksdZTPAjkMRyPkxp61CJPsntA",
+   "evidence": "발행 권한 = PDA('token_authority', 프로그램), Config 계정의 mint = 이 토큰",
+   "label": "Wormhole NTT"
+  },
+  "WLFinEv6ypjkczcS83FZqFpgFZYwQXutRbxGe7oC16g": {
+   "symbol": "WLFI",
+   "kind": "ccip",
+   "authority": "9K2KxrYBDQSUTWqPfg2rv4U9ewVbGkbLP4DoSNVXiw6X",
+   "program": "7P6rUNQRi8aPCjn4iJXauWCYhrXCjdFhKveq8VnswUpg",
+   "evidence": "발행 권한 = PDA('ccip_tokenpool_signer', mint, 프로그램)",
+   "label": "Chainlink CCIP"
+  },
+  "4Zp52aF4hZi9fzH19xpbWKYKQvgLyCN67KFbrQDqeTKh": {
+   "symbol": "ZAMA",
+   "kind": "layerzero_oft",
+   "authority": "H9UdnuUqDJ5RV2GguybxsQb7CBQN7kQGBpKxk2dzQzx3",
+   "program": "A8W6AL4JhE4EDDcfXZ1Q8vQpwp83AnPj4UZ6y86gVFKN",
+   "evidence": "발행 권한 계정 = 발행형(Native) OFTStore, token_mint = 이 토큰, 엔드포인트 = LayerZero Endpoint V2",
+   "label": "LayerZero OFT"
+  }
+ },
+ "not_bridge_or_unknown": [
+  {
+   "symbol": "2Z",
+   "mint": "J6pQQ3FAcJQeWPPGppWRb4nM8jU3wLyYbRrLh7feMfvd",
+   "program": null,
+   "why": "발행 권한 PDA의 프로그램을 찾지 못함"
+  },
+  {
+   "symbol": "ACS",
+   "mint": "5MAYDfq5yxtudAhtfyuMBuHZjgAbaS9tbEyEQYAhDS5y",
+   "program": "6HW8dXjtiTGkD4jzXs7igdFmZExPpmwUrRN5195xGup",
+   "why": "알려진 브릿지 구조와 맞지 않음"
+  },
+  {
+   "symbol": "BLEND",
+   "mint": "BWsnyEa1XtsNRdgPaDoA1WVUonF7BBGZTd2zc72NQsWT",
+   "program": null,
+   "why": "발행 권한 PDA의 프로그램을 찾지 못함"
+  },
+  {
+   "symbol": "ENA",
+   "mint": "72QvBVwpxqmheEPfaCwWSWqEFsUy3rhWt6JhQBMNTwD1",
+   "why": "LayerZero OFT지만 직접 발행 주소(minter)가 있어 브릿지 물량인지 가릴 수 없음"
+  },
+  {
+   "symbol": "FLOCK",
+   "mint": "FmysnoAQ7ifx3La6C7D9cM5tcpoTxEnakbnZPhrC2pJi",
+   "program": null,
+   "why": "발행 권한 PDA의 프로그램을 찾지 못함"
+  },
+  {
+   "symbol": "GHX",
+   "mint": "Cy52Ts2GwSzdkhCihB5i1Vu6sApzgqktNNFyHbsdgwm7",
+   "program": "DEbrdGj3HsRsAzx6uH4MKyREKxVAfBydijLUF3ygsFfh",
+   "why": "알려진 브릿지 구조와 맞지 않음"
+  },
+  {
+   "symbol": "GRASS",
+   "mint": "Grass7B4RdKfBCjTKgSqnXkqjwiGvQyFbuSCUJr3XXjs",
+   "program": null,
+   "why": "발행 권한 PDA의 프로그램을 찾지 못함"
+  },
+  {
+   "symbol": "HNT",
+   "mint": "hntyVP6YFm1Hg25TN9WGLqM12b8TQmcknKrdu1oxWux",
+   "program": "circAbx64bbsscPbQzZAUvuXpHqrCe6fLMzc2uKXz9g",
+   "why": "알려진 브릿지 구조와 맞지 않음"
+  },
+  {
+   "symbol": "HOLO",
+   "mint": "69RX85eQoEsnZvXGmLNjYcWgVkp9r2JjahVm99KbJETU",
+   "program": null,
+   "why": "발행 권한 PDA의 프로그램을 찾지 못함"
+  },
+  {
+   "symbol": "LAYER",
+   "mint": "LAYER4xPpTCb3QL8S9u41EAhAX7mhBn8Q6xMTwY2Yzc",
+   "program": null,
+   "why": "발행 권한 PDA의 프로그램을 찾지 못함"
+  },
+  {
+   "symbol": "META",
+   "mint": "METAwkXcqyXKy1AtsSgJ8JiUHwGCafnZL38n3vYmeta",
+   "program": null,
+   "why": "발행 권한 PDA의 프로그램을 찾지 못함"
+  },
+  {
+   "symbol": "MPLX",
+   "mint": "METAewgxyPbgwsseH8T16a39CQ5VyVxZi9zXiDPY18m",
+   "program": "AEauWRrpn9Cs6GXujzdp1YhMmv2288kBt3SdEcPYEerr",
+   "why": "알려진 브릿지 구조와 맞지 않음"
+  },
+  {
+   "symbol": "ORCA",
+   "mint": "orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE",
+   "program": null,
+   "why": "발행 권한 PDA의 프로그램을 찾지 못함"
+  },
+  {
+   "symbol": "RENDER",
+   "mint": "rndrizKT3MK1iimdxRdWabcF7Zg7AR5T4nud4EkHBof",
+   "program": "circiqFCstNzaFBji1udQ6txgQBrn29pVSYHNJQo3wZ",
+   "why": "알려진 브릿지 구조와 맞지 않음"
+  },
+  {
+   "symbol": "SD",
+   "mint": "4qnVjPG8DxoYYJifS83iExe3GWnM4JK4b6mBZRaR4gs9",
+   "program": "DEbrdGj3HsRsAzx6uH4MKyREKxVAfBydijLUF3ygsFfh",
+   "why": "알려진 브릿지 구조와 맞지 않음"
+  },
+  {
+   "symbol": "SKR",
+   "mint": "SKRbvo6Gf7GondiT3BbTfuRDPqLWei4j2Qy2NPGZhW3",
+   "program": "SKRiHLtLyB8bbhcJ5HBPYMiLh9GcFLdPaSwozqLteha",
+   "why": "알려진 브릿지 구조와 맞지 않음"
+  },
+  {
+   "symbol": "STRK",
+   "mint": "HsRpHQn6VbyMs5b5j5SV6xQ2VvpvvCCzu19GjytVSCoz",
+   "program": "dahPEoZGXfyV58JqqH85okdHmpN8U2q8owgPUXSCPxe",
+   "why": "알려진 브릿지 구조와 맞지 않음"
+  },
+  {
+   "symbol": "USDE",
+   "mint": "DEkqHyPN7GMRJ5cArtQFAWefqbZb33Hyf6s5iCwjEonT",
+   "why": "LayerZero OFT지만 직접 발행 주소(minter)가 있어 브릿지 물량인지 가릴 수 없음"
+  }
+ ]
+}

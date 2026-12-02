@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{TITLE}}</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap">
+<style>
+  :root { --g: #1F6B4A; --gl: #EAF4EE; --k1: #262626; --k2: #595959; --k3: #7F7F7F; --k5: #D9D9D9; --paper: #FFFFFF; }
+  @page {
+    size: A4; margin: 18mm 14mm 16mm;
+    @top-left { content: "{{HEADER}}"; font: 400 9.5px "Noto Sans KR", sans-serif; color: #7F7F7F; border-top: 1.5px solid #1F6B4A; vertical-align: bottom; padding-bottom: 3mm; }
+    @bottom-left { content: "자료: 솔라나 RPC(권한·공급량은 작성 시각에 다시 읽음, Squads 판별·프로그램 식별은 2026-11-21 저장 파일, OFT 관리자·위임자는 2026-11-30), Orb 탐색기 표기, DAXA 「가상자산 거래지원 모범사례」(개정 2025.6.1)"; font: 400 9.5px "Noto Sans KR", sans-serif; color: #7F7F7F; }
+    @bottom-right { content: counter(page) " / " counter(pages); font: 400 9.5px "Noto Sans KR", sans-serif; color: #7F7F7F; }
+  }
+  @page :first { margin-top: 12mm; @top-left { content: none; border: 0; } }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: var(--paper); color: var(--k1); }
+  body { font-family: "Noto Sans KR", sans-serif; font-size: 10.5px; line-height: 1.6; word-break: keep-all; }
+  .sheet { max-width: 182mm; margin: 0 auto; }
+  .band { height: 5mm; background: var(--g); margin-bottom: 6mm; }
+  h1 { font-size: 24px; font-weight: 700; line-height: 1.3; margin: 0; }
+  .sub { display: flex; justify-content: space-between; gap: 6mm; margin: 2mm 0 5mm; color: var(--k2); font-size: 9.5px; border-bottom: 1px solid var(--k5); padding-bottom: 2.5mm; }
+  .kind { color: var(--g); font-weight: 700; font-size: 12px; }
+  h2 { font-size: 14px; font-weight: 700; color: var(--g); margin: 6mm 0 2mm; break-after: avoid; }
+  .glance { border-top: 1.5px solid var(--g); border-bottom: 1px solid var(--k5); padding: 2.5mm 0; margin: 0 0 1mm; }
+  .glance dl { display: grid; grid-template-columns: 24mm 1fr; gap: 1.6mm 3mm; margin: 0; font-size: 12px; line-height: 1.55; }
+  .glance dt { color: var(--g); font-weight: 700; }
+  .glance dd { margin: 0; }
+  .glance .more { margin: 1.6mm 0 0; color: var(--k3); font-size: 9.5px; }
+  .lead { border-left: 3px solid var(--g); background: var(--gl); border-radius: 4px; padding: 3mm 4mm; font-size: 12px; }
+  .lead ul { margin: 0; padding-left: 4mm; }
+  .lead li + li { margin-top: 1mm; }
+  table { width: 100%; border-collapse: collapse; font-size: 9.5px; line-height: 1.5; }
+  thead th { color: var(--g); background: var(--gl); font-weight: 700; text-align: left; padding: 1.6mm 2mm; border-bottom: 1px solid var(--g); }
+  td, tbody th { padding: 1.6mm 2mm; vertical-align: top; text-align: left; }
+  tbody tr:last-child td, tbody tr:last-child th { border-bottom: 1px solid var(--k5); }
+  tbody th { font-weight: 500; color: var(--k2); width: 28mm; }
+  .num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .nowrap { white-space: nowrap; font-weight: 500; }
+  tr { break-inside: avoid; }
+  a { color: var(--g); overflow-wrap: anywhere; word-break: break-all; }
+  .links { margin: 0; padding-left: 4mm; font-size: 9.5px; }
+  .limits { margin: 0; padding-left: 4mm; color: var(--k2); font-size: 9.5px; }
+  abbr { text-decoration: none; }
+  @media screen { body { padding: 10mm 4mm; background: var(--paper); } }
+</style>
+</head>
+<body>
+<div class="sheet">
+  <div class="band"></div>
+  <h1>{{TITLE}}</h1>
+  <div class="sub"><span class="kind">{{KIND}}</span><span>작성 {{MADE}}, 체인 읽은 시각 {{READ_AT}}</span></div>
+  {{GLANCE}}
+  <h2>1. 검토 요약</h2>
+  <div class="lead"><ul>{{LEAD}}</ul></div>
+
+  <h2>2. 토큰 정보</h2>
+  <table><tbody>{{INFO}}</tbody></table>
+
+  <h2>3. 권한별 보유 구조</h2>
+  <table>
+    <thead><tr><th scope="col">권한</th><th scope="col">보유 구조</th><th scope="col" class="num">최소 서명</th><th scope="col">주소</th><th scope="col">설명</th></tr></thead>
+    <tbody>{{AUTH}}</tbody>
+  </table>
+
+  <h2>4. DAXA 모범사례 항목 대조</h2>
+  <table>
+    <thead><tr><th scope="col">조항</th><th scope="col">조문 내용(요약)</th><th scope="col">이 토큰의 체인 사실</th><th scope="col">검토 메모</th></tr></thead>
+    <tbody>{{DAXA}}</tbody>
+  </table>
+
+  <h2>5. 체인 증거</h2>
+  <ul class="links">{{LINKS}}</ul>
+
+  <h2>6. 다음 확인할 것</h2>
+  <ul class="links">{{CHECKS}}</ul>
+
+  <h2>7. 한계</h2>
+  <ul class="limits">
+    <li>DAXA 모범사례 제4조①3나·②13 문구는 스마트컨트랙트 함수 기준이다. 솔라나 토큰 권한에 대응시킨 것은 이 자료의 해석이다.</li>
+    <li>이 자료가 보는 권한은 추가 발행·동결·영구 위임·전송 훅 설정·전송 수수료 설정·민트 닫기다. 메타데이터 수정 권한 등은 보지 않았다.</li>
+    <li>키 하나가 기관 보관 장치로 지켜지는지, 프로그램 주소 뒤의 프로그램이 무엇인지는 체인만으로 확인하지 못할 수 있다.</li>
+    <li>이 자료는 검토 대상을 알리는 것까지다. 거래지원 유지·종료 판단은 거래소의 심의 절차가 한다.</li>
+    <li>최소 서명 수는 위험 순위가 아니다. 규제받는 발행사가 권한을 직접 쥐는 경우도 있다(보유자가 누구인지는 체인만으로 확인하지 못한다). 「수정 경로」는 권한을 쥔 프로그램을 고칠 수 있는 쪽의 서명 수다. 「관리자 경로」「직접 발행 경로」「위임자 경로」는 LayerZero OFT 설정을 해독해 센 것이다(관리자 11개는 2026-11-21, 22개로 넓히고 엔드포인트 위임자를 더한 것은 2026-11-30, 공개 소스 기준 해석). Wormhole NTT 소유자 등 다른 프로그램 안의 관리자 역할은 세지 않았다.</li>
+    {{EXTRA_LIMITS}}
+  </ul>
+</div>
+</body>
+</html>

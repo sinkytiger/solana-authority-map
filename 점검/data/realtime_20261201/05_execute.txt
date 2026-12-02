@@ -1,0 +1,2 @@
+  장면: 제안 #7 실행: https://explorer.solana.com/tx/cnCt2omJHJXhrggZezbxF6rfKmLWYyedhiG6d4UE1NZwJFeNnRJLR3YjkvwW6CmNrGEgZXjEKp269fsisX5dk2b?cluster=devnet
+보냄 완료 10:10:15  (명령이 끝난 시각, 확정 응답 뒤)

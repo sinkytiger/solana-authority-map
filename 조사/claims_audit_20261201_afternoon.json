@@ -1,0 +1,364 @@
+{
+ "auditor": "independent_subagent",
+ "auditor_note": "general-purpose 서브에이전트 2개(기술·출처 A, 정합·과장 B), 산출물을 쓰지 않은 에이전트. 지적은 데이터·코드·원문으로 직접 다시 확인",
+ "date": "2026-12-01",
+ "claims": [
+  {
+   "file": "발표 live",
+   "text": "메인넷 4시간 측정에서 알림은 블록보다 중앙값 0.5초…",
+   "type": "기준 혼합",
+   "verdict": "fixed",
+   "finding": "B-A1·A-18",
+   "fix": "민트 계정 웹소켓 알림 + 블록부터 비교 기록 약 17초(2건)"
+  },
+  {
+   "file": "영상 자막 0:41",
+   "text": "알림 2,275건이 블록보다 중앙값 0.5초",
+   "type": "범위 누락",
+   "verdict": "fixed",
+   "finding": "B-A2·A-6"
+  },
+  {
+   "file": "제출 초안",
+   "text": "메인넷에서 {측정 시간}시간 재 보니 알림은…",
+   "type": "범위 누락",
+   "verdict": "fixed",
+   "finding": "B-A3"
+  },
+  {
+   "file": "README 15행",
+   "text": "(devnet 시험 2~13초, 메인넷 지연은 재지 않음)",
+   "type": "내부 모순",
+   "verdict": "fixed",
+   "finding": "B-A4·A-1"
+  },
+  {
+   "file": "발표 prewarn 카드",
+   "text": "한 거래로 묶으면 2초 뒤",
+   "type": "시각 기준 혼합",
+   "verdict": "fixed",
+   "finding": "B-A5·A-19",
+   "fix": "블록 기준 3초"
+  },
+  {
+   "file": "영상 자막 1:42·1:48",
+   "text": "2초 뒤…5초 뒤 / 권한 이전 3초, 50% 13초",
+   "type": "시각 기준 혼합",
+   "verdict": "fixed",
+   "finding": "B-A6·A-19",
+   "fix": "블록 기준 3·6·4·14초"
+  },
+  {
+   "file": "영상 자막 2:02",
+   "text": "진행 중 제안 18건마다 … 계산",
+   "type": "과장",
+   "verdict": "fixed",
+   "finding": "B-A7·A-3",
+   "fix": "18건 중 권한·구성 변경 11건"
+  },
+  {
+   "file": "발표 prewarn·what",
+   "text": "실행되면 그 토큰의 최소 서명이 몇 명이 되는지 센다",
+   "type": "과장(범위)",
+   "verdict": "fixed",
+   "finding": "B-A8·A-16"
+  },
+  {
+   "file": "현업 초안",
+   "text": "멀티시그에 제안이 올라오면 실행 전에…",
+   "type": "과장",
+   "verdict": "fixed",
+   "finding": "B-A9"
+  },
+  {
+   "file": "제출 초안",
+   "text": "실행 전 경보 한계 누락",
+   "type": "한계 누락",
+   "verdict": "fixed",
+   "finding": "B-A10"
+  },
+  {
+   "file": "제출·현업 초안",
+   "text": "체인에서 끝까지 읽고",
+   "type": "과장",
+   "verdict": "fixed",
+   "finding": "B-A11"
+  },
+  {
+   "file": "제출 초안",
+   "text": "LayerZero·Wormhole 브릿지의 관리자·위임자·검증 경로 → 최소 서명",
+   "type": "과장",
+   "verdict": "fixed",
+   "finding": "B-A12"
+  },
+  {
+   "file": "제출 초안",
+   "text": "…공개 소스만 씁니다",
+   "type": "사실 오류(목록 누락)",
+   "verdict": "fixed",
+   "finding": "B-A13"
+  },
+  {
+   "file": "발표 biz",
+   "text": "누가 쓰나 / 고객은…, 다음 3개월: 시범 사용",
+   "type": "과장",
+   "verdict": "fixed",
+   "finding": "B-A14"
+  },
+  {
+   "file": "발표 biz·현업 초안",
+   "text": "통제권 이전은 인지 즉시 심사 개시(제4조④)",
+   "type": "조건 누락",
+   "verdict": "fixed",
+   "finding": "B-A15·A-13"
+  },
+  {
+   "file": "발표 prewarn 메모·gap",
+   "text": "Watchtower … 세지 않습니다",
+   "type": "근거 부족",
+   "verdict": "fixed",
+   "finding": "B-A16·A-24"
+  },
+  {
+   "file": "발표 prewarn 카드",
+   "text": "한 거래로 끝난 것은 0건",
+   "type": "조건 누락",
+   "verdict": "fixed",
+   "finding": "B-A17"
+  },
+  {
+   "file": "발표·README·영상",
+   "text": "기준 시각 12:40/12:42/11-30 18:43",
+   "type": "내부 모순",
+   "verdict": "fixed",
+   "finding": "B-A18·A-15",
+   "fix": "대시보드 13:07로 통일"
+  },
+  {
+   "file": "대시보드 템플릿",
+   "text": "미리보기 목록·치명 조건",
+   "type": "내부 모순",
+   "verdict": "fixed",
+   "finding": "B-A19·A-5"
+  },
+  {
+   "file": "발표 prewarn 메모",
+   "text": "3월부터 승인 4/5로 멈춘",
+   "type": "근거 부족",
+   "verdict": "fixed",
+   "finding": "B-A20·A-2",
+   "fix": "2026-03-10부터 투표 중, 지금 4/5(4/5가 된 것은 04-19)"
+  },
+  {
+   "file": "발표 dvn",
+   "text": "(대기 제안도 실행 전에 계산)",
+   "type": "과장",
+   "verdict": "fixed",
+   "finding": "B-A21·A-17"
+  },
+  {
+   "file": "발표 biz",
+   "text": "같은 방법을 EVM으로 넓히면 367개",
+   "type": "과장",
+   "verdict": "fixed",
+   "finding": "B-A22·A-14"
+  },
+  {
+   "file": "제출·현업 초안",
+   "text": "상장된 솔라나 토큰 99개",
+   "type": "과장(기준)",
+   "verdict": "fixed",
+   "finding": "B-A23"
+  },
+  {
+   "file": "발표 demo 메모",
+   "text": "같은 장면 등급 높음 vs 치명",
+   "type": "내부 모순",
+   "verdict": "fixed",
+   "finding": "B-A24"
+  },
+  {
+   "file": "발표 verify",
+   "text": "숫자 50건(오후)·40건(저녁)",
+   "type": "근거 부족",
+   "verdict": "fixed",
+   "finding": "B-A25",
+   "fix": "50·47·64건"
+  },
+  {
+   "file": "발표 gap",
+   "text": "표 머리 하지 않는 것, Range 미언급",
+   "type": "근거 부족",
+   "verdict": "fixed",
+   "finding": "B-A26"
+  },
+  {
+   "file": "발표 biz 메모",
+   "text": "모든 상장 코인을 다시 심사",
+   "type": "용어",
+   "verdict": "fixed",
+   "finding": "B-A27"
+  },
+  {
+   "file": "발표 prewarn 메모·README 제목·표지",
+   "text": "공개 데이터로는 / 11-30까지 / 11-30",
+   "type": "경미",
+   "verdict": "fixed",
+   "finding": "B-A28"
+  },
+  {
+   "file": "README 실행 전 경보",
+   "text": "받기 검증자 설정을 적용해 다시 센",
+   "type": "사실 오류(경미)",
+   "verdict": "fixed",
+   "finding": "A-4"
+  },
+  {
+   "file": "개선·요약",
+   "text": "전체 비교(약 13~21초)",
+   "type": "사실 오류(경미)",
+   "verdict": "fixed",
+   "finding": "A-7",
+   "fix": "12~21초, 중앙값 15"
+  },
+  {
+   "file": "개선·monitor 주석",
+   "text": "73·106초",
+   "type": "누락",
+   "verdict": "fixed",
+   "finding": "A-8",
+   "fix": "73·86·106초"
+  },
+  {
+   "file": "개선 41행",
+   "text": "11건을 모두 해독했다(4건 제외)",
+   "type": "문장 모순",
+   "verdict": "fixed",
+   "finding": "A-9"
+  },
+  {
+   "file": "보강 조사",
+   "text": "필수 검증자 1곳뿐인 경로 0개",
+   "type": "사실 오류",
+   "verdict": "fixed",
+   "finding": "A-10",
+   "fix": "필요 기준 0개, 필수 1곳은 ZAMA(필요 3)"
+  },
+  {
+   "file": "보강 조사",
+   "text": "출처가 보안 업체 분석 글 하나뿐",
+   "type": "낡은 메모",
+   "verdict": "fixed",
+   "finding": "A-11"
+  },
+  {
+   "file": "보강 조사",
+   "text": "Blockaid Bridge Sentinel(발행사용, EVM)",
+   "type": "근거 부족",
+   "verdict": "fixed",
+   "finding": "A-12"
+  },
+  {
+   "file": "개선·요약",
+   "text": "음수 200건(초 단위 절사)",
+   "type": "사실 오류(설명)",
+   "verdict": "fixed",
+   "finding": "A-20"
+  },
+  {
+   "file": "개선·요약",
+   "text": "인증서 묶음 / 0.23초 근거 파일 없음",
+   "type": "근거 부족",
+   "verdict": "fixed",
+   "finding": "A-21",
+   "fix": "측정_메모.md"
+  },
+  {
+   "file": "개선 26행",
+   "text": "진행 중 제안 11건에 돌린 결과",
+   "type": "오해 소지",
+   "verdict": "fixed",
+   "finding": "A-22"
+  },
+  {
+   "file": "개선·요약",
+   "text": "같은 거래의 알림을 1초 더 모아",
+   "type": "사실 오류(경미)",
+   "verdict": "fixed",
+   "finding": "A-23"
+  },
+  {
+   "file": "발표 dvn 출처·영상 1:12",
+   "text": "The Block만 / 두 번 알린 셈",
+   "type": "경미",
+   "verdict": "fixed",
+   "finding": "A-25"
+  },
+  {
+   "file": "대시보드 LINK 출처 줄",
+   "text": "480에서 480",
+   "type": "표시 오류(범위 밖)",
+   "verdict": "not_applied",
+   "finding": "B-범위 밖"
+  },
+  {
+   "file": "미리보기 범위",
+   "text": "OFT 관리자 변경 미계산",
+   "type": "기능 범위",
+   "verdict": "fixed",
+   "finding": "A-16 일부",
+   "fix": "같은 날 set_oft_config Admin·Delegate 미리보기를 더함(SOON 3→1). 그 뒤 감사: SOON 3건은 위임자 명령 계정 순서가 달라 실행 실패 → 치명 아님(claims_audit_20261201_oft_admin.json)"
+  }
+ ],
+ "supported": [
+  "Watchtower 대기 제안 해석·민트 멀티시그 자동 연결 없음(소스 확인)",
+  "Blockaid 2026-10-09 인용 원문",
+  "KelpDAO 116,500 rsETH·1-of-1·기본값 논쟁(The Block·CoinDesk·Hypernative)",
+  "DAXA 회원 5곳",
+  "비즈워치 법안 발의 단계·1년",
+  "체인라이트 DART 2023-09-13·기능",
+  "Range 인용 원문",
+  "빗썸 공지 인용",
+  "Hexagate 301",
+  "치명 조건 코드(impact_of·diff_verify)",
+  "devnet 다시 읽기·메인넷 계산",
+  "다시 찾기 스레드·연결 재사용",
+  "HOME 5→4·5/8→4/7",
+  "18건(높음 15·중간 3)",
+  "받기 경로 93개 필요 2/3/4곳 45/40/8, 1곳 0",
+  "493/100/99/367/284",
+  "측정 창 Squads 거래 0건(25개 직접 조회)"
+ ],
+ "coverage": [
+  {
+   "target": "rt_latency_20261201 알림",
+   "expected": 2275,
+   "read": 2275
+  },
+  {
+   "target": "blockTime 슬롯",
+   "expected": 1806,
+   "read": 1806
+  },
+  {
+   "target": "미리보기 대상(진행 중 높음·중간 중 effects 있음)",
+   "expected": 11,
+   "read": 11
+  },
+  {
+   "target": "받기 ULN 해독",
+   "expected": 11,
+   "read": 11
+  },
+  {
+   "target": "영상 자막 줄",
+   "expected": 26,
+   "read": 26
+  }
+ ],
+ "numbers": {
+  "script": "점검/review_numbers_20261201.py",
+  "n": 64,
+  "mismatch": 0
+ }
+}

@@ -1,0 +1,25 @@
+# 권한 지도 감시(systemd). 설치 순서는 운영/서버_운영.md.
+# 저장소를 /opt/authority-map에 두고 authmap 사용자로 돌린다(2026-12-02 <서버 VM>, Ubuntu 22.04·파이썬 3.10에서 돌림).
+# 예선 기간에는 알림을 끈다(--no-alert). 알림을 켜려면 --no-alert를 빼고 점검/.env에 웹후크를 넣는다.
+# 같은 서버의 다른 작업이 밀리지 않게 우선순위를 낮추고 메모리 상한을 둔다(e2-micro, 메모리 1GB).
+[Unit]
+Description=Authority map monitor (Solana listed-token authority changes)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=authmap
+WorkingDirectory=/opt/authority-map
+Environment=LANG=C.UTF-8 PYTHONUTF8=1
+ExecStart=/bin/sh /opt/authority-map/운영/run_monitor.sh loop --no-alert --log data/monitor_loop.log
+# 프로세스가 죽으면 1분 뒤 다시 켠다. 주기 안의 RPC 오류는 monitor.py가 다음 주기에 다시 시도한다.
+Restart=always
+RestartSec=60
+Nice=10
+CPUWeight=50
+MemoryHigh=300M
+MemoryMax=400M
+
+[Install]
+WantedBy=multi-user.target

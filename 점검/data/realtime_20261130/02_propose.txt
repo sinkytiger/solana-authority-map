@@ -1,0 +1,2 @@
+  장면: 발행 권한을 B(1/5)로 넘기자는 제안(제안 #4): https://explorer.solana.com/tx/4s25oygCkZZjgq3pLiXTAvu8EjpV2F4y1MGCttzVBro2zM9g9WT46Vov8cZV144EVJ2VcTWcTdZiES94oRjKF2ds?cluster=devnet
+보냄 완료 16:21:47  (화면 출력 기준. 처음 기록한 줄은 인코딩이 깨져 2026-11-30에 다시 씀)

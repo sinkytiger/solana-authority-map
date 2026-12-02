@@ -1,0 +1,7 @@
+보관 6개 → <프로젝트 폴더>\점검\demo\archive_20261130-084632
+   events_devnet.jsonl
+   monitor_state_devnet.json
+   event-20261120-151251-DEMO-b4e2f8.html
+   event-20261120-151251-DEMO-b4e2f8.pdf
+   event-20261120-151310-DEMO-14c23b.html
+   event-20261120-151330-DEMO-2a8594.html

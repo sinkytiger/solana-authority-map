@@ -1,0 +1,103 @@
+대상 PDA 61개 (본래 솔라나 토큰 관련 6개)
+  2LoNg8b8… 찾지 못함 → None
+  2qMmvHtR… 서명 거래 추적 → NTTP3iwxwt7192zoXPFuERtfFGCDjSedAurGSnGaZMD
+  2r1KQ7hA… 계정 주인 → 4S4vn2PZubb8BukEJsXEGdcuTYCgnnwaaona6YMLM4dS
+  3LNxAhNn… 계정 주인 → distZXJ5FYrPhjBhB5P2BQ9B2AsPzJ4TcUSz6hKssP1
+  3QaqDJS5… 계정 주인 → G1SRHec1Mig66xKJ169kmmVRy4WX81VLKCUfdExThQdo
+  3QqEkX1j… 계정 주인 → circAbx64bbsscPbQzZAUvuXpHqrCe6fLMzc2uKXz9g
+  3t9Fga3w… 서명 거래 추적 → DEbrdGj3HsRsAzx6uH4MKyREKxVAfBydijLUF3ygsFfh
+  4vBB5HyZ… 계정 주인 → 6HW8dXjtiTGkD4jzXs7igdFmZExPpmwUrRN5195xGup
+  4x3oQtX4… 계정 주인 → 9S6fwN8gZsr3ikUH38QWPDbLzyJTYcQd5GtrEWzoS2y9
+  5SzrLr36… 계정 주인 → B89LhNLF391WydfYut5nPt5Y2zhfJ16HDmYfFVVNcXcu
+  5g5VAgeB… 계정 주인 → BcRpUE1jvLvgchaYntfi2weReWVG8THCRLFy73CmxjHo
+  5uVJjzgH… 계정 주인 → 6N5uuDXo3NUdF9Ea732d7rZxNNp1gJdYGt1wuBWJoFLt
+  69RX85eQ… 민트 주소 자신이 권한 → None
+  6NZcfjuC… 계정 주인 → G1SRHec1Mig66xKJ169kmmVRy4WX81VLKCUfdExThQdo
+  6R6zRZFn… 찾지 못함 → None
+  6sM9u78x… 계정 주인 → BcRpUE1jvLvgchaYntfi2weReWVG8THCRLFy73CmxjHo
+  74EHGqcq… 계정 주인 → G1SRHec1Mig66xKJ169kmmVRy4WX81VLKCUfdExThQdo
+  75sq4xbQ… 계정 주인 → paxosVkYuJBKUQoZGAidRA47Qt4uidqG5fAt5kmr1nR
+  76pV3FfB… 서명 거래 추적 → 41FGToCmdaWa1dgZLKFAjvmx6e6AjVTX7SVRibvsMGVB
+  8TqFPwpc… 서명 거래 추적 → NTtMvjvNe1VswxY2KWqrTQZk32bfmbo64BcXLmqNrjm
+  8wX49KNN… 계정 주인 → woo98ny1QLULqdTzpNM8PiJpwfzL5MJ9pAmLw1rfvk7
+  9DibuWf7… 서명 거래 추적 → ntt11hdA4n1PupHhLyT1fsjg4YF9agVz3CTuzLRQs1H
+  9K2KxrYB… 서명 거래 추적 → 7P6rUNQRi8aPCjn4iJXauWCYhrXCjdFhKveq8VnswUpg
+  9SBbd5mX… 계정 주인 → BcRpUE1jvLvgchaYntfi2weReWVG8THCRLFy73CmxjHo
+  9esm7E4W… 서명 거래 추적 → DEbrdGj3HsRsAzx6uH4MKyREKxVAfBydijLUF3ygsFfh
+  AJihE2yB… 서명 거래 추적 → ntTrjS9nYGsRCijV3v6Ks4QgMcEWp1SkoVnoTj4zxPJ
+  AU33LXZP… 찾지 못함 → None
+  AYPtjx4H… 찾지 못함 → None
+  AuVW19qw… 계정 주인 → paxosVkYuJBKUQoZGAidRA47Qt4uidqG5fAt5kmr1nR
+  B5rkCehY… 계정 주인 → HRPXLCqspQocTjfcX4rvAPaY9q6Gwb1rrD3xXWrfJWdW
+  BCD75RNB… 서명 거래 추적 → wormDTUJ6AWPNvk59vGQbDvGJmqbDTdgWgAqcLBCgUb
+  BCk1GxBK… 서명 거래 추적 → 41FGToCmdaWa1dgZLKFAjvmx6e6AjVTX7SVRibvsMGVB
+  BCtWmFRm… 계정 주인 → 8hQ8mxZZGPNLAAyTCQ8ButyfqjW5isUBBJWYXbFYxiMv
+  BDgQUkjT… 서명 거래 추적 → 41FGToCmdaWa1dgZLKFAjvmx6e6AjVTX7SVRibvsMGVB
+  BEvTHkTy… 계정 주인 → SKYTAiJRkgexqQqFoqhXdCANyfziwrVrzjhBaCzdbKW
+  BHkk3RTd… 서명 거래 추적 → AEauWRrpn9Cs6GXujzdp1YhMmv2288kBt3SdEcPYEerr
+  BWsnyEa1… 민트 주소 자신이 권한 → None
+  BfWsvypx… 계정 주인 → G1SRHec1Mig66xKJ169kmmVRy4WX81VLKCUfdExThQdo
+  CBWft1bv… 계정 주인 → Hy1aPYd9zB7qwEdskZa8jFWyVKVPpRoH5o2sNh5pXPxf
+  CFyeujXV… 계정 주인 → circiqFCstNzaFBji1udQ6txgQBrn29pVSYHNJQo3wZ
+  CdxPHbQj… 계정 주인 → paxosVkYuJBKUQoZGAidRA47Qt4uidqG5fAt5kmr1nR
+  CgibEDFA… 계정 주인 → BCE3naS4LHAfGeiN34dTTR42vBcKMC8tafF8SBDTAD5c
+  CzSG2jcc… 계정 주인 → G1SRHec1Mig66xKJ169kmmVRy4WX81VLKCUfdExThQdo
+  D2hZiYnF… 계정 주인 → 5sVQd9aeB4GtFA3PFRK7gkGCNCQzovxh7faaGccwQXuU
+  DMdBa812… 계정 주인 → 333UA891CYPpAJAthphPT3hg1EkUBLhNFoP9HoWW3nug
+  DTzepPog… 서명 거래 추적 → nTTW7PJXscNHpsVcyQZU64e3bHg1aWAKwMhy3fTeARA
+  E6ZSahby… 찾지 못함 → None
+  EZvJTg31… 서명 거래 추적 → NtTtwqVX4SCNECrZ8ZmEaxAPFcm5r7Szx4tBmYLU17p
+  Efvf2Qfc… 계정 주인 → GZGX6QfUo62VbPyYqPZS6t27Uke1dJmoAP6V3rw6ntTH
+  FMNn5sor… 계정 주인 → SKRiHLtLyB8bbhcJ5HBPYMiLh9GcFLdPaSwozqLteha
+  FmysnoAQ… 민트 주소 자신이 권한 → None
+  FvULawNP… 서명 거래 추적 → dahPEoZGXfyV58JqqH85okdHmpN8U2q8owgPUXSCPxe
+  GdJywa1M… 계정 주인 → G1SRHec1Mig66xKJ169kmmVRy4WX81VLKCUfdExThQdo
+  GoFoFfED… 서명 거래 추적 → 22441JJX6T5G5TiPGjfkFPEuUqdtfbMD77zSuzf8x5Di
+  GtbZc2G4… 서명 거래 추적 → 5qVj6zEJ92BPsLFEYAfc6SXgzFhQ5qVEqpNMi5DWR6PJ
+  Gy6X83nN… 계정 주인 → 6U1gVgVs5A1Uys9sKRWHucE1o6ZvfDFXrnJuNkbX49EE
+  H9UdnuUq… 계정 주인 → A8W6AL4JhE4EDDcfXZ1Q8vQpwp83AnPj4UZ6y86gVFKN
+  HVU44Qhb… 찾지 못함 → None
+  Hd6dAx5G… 계정 주인 → 3nuw8PfKAcf6yeRjN6LMw4JezEsVigTJdpqjsKJ3QZf9
+  HizhG4Re… 계정 주인 → Ec7reZd3UgZEzng2CCCs46EQK5XZWTQmd9dF2K25TYpV
+  Ssq3uBqU… 서명 거래 추적 → nttLq3ZsKu9uAFWuBGksdZTPAjkMRyPkxp61CJPsntA
+  프로그램 22441JJX… 이름 이름 없음 (-) 업그레이드 권한 프로그램 주소
+  프로그램 333UA891… 이름 이름 없음 (-) 업그레이드 권한 없음(불변 프로그램)
+  프로그램 3nuw8PfK… 이름 이름 없음 (-) 업그레이드 권한 Squads 1/1
+  프로그램 41FGToCm… 이름 burnmint_token_pool (Anchor IDL(체인)) 업그레이드 권한 프로그램 주소
+  프로그램 4S4vn2PZ… 이름 이름 없음 (-) 업그레이드 권한 Squads 3/6
+  프로그램 5qVj6zEJ… 이름 이름 없음 (-) 업그레이드 권한 프로그램 주소
+  프로그램 5sVQd9ae… 이름 oft (Anchor IDL(체인)) 업그레이드 권한 Squads 4/10
+  프로그램 6HW8dXjt… 이름 이름 없음 (-) 업그레이드 권한 Squads 2/4
+  프로그램 6N5uuDXo… 이름 이름 없음 (-) 업그레이드 권한 Squads 3/5
+  프로그램 6U1gVgVs… 이름 이름 없음 (-) 업그레이드 권한 Squads 3/7
+  프로그램 7P6rUNQR… 이름 이름 없음 (-) 업그레이드 권한 프로그램 주소
+  프로그램 8hQ8mxZZ… 이름 이름 없음 (-) 업그레이드 권한 Squads 2/3
+  프로그램 9S6fwN8g… 이름 oft (Anchor IDL(체인)) 업그레이드 권한 Squads 4/10
+  프로그램 A8W6AL4J… 이름 oft (Anchor IDL(체인)) 업그레이드 권한 Squads 4/6
+  프로그램 AEauWRrp… 이름 이름 없음 (-) 업그레이드 권한 프로그램 주소
+  프로그램 B89LhNLF… 이름 이름 없음 (-) 업그레이드 권한 Squads 3/5
+  프로그램 BCE3naS4… 이름 이름 없음 (-) 업그레이드 권한 키 하나
+  프로그램 BcRpUE1j… 이름 이름 없음 (-) 업그레이드 권한 Squads 2/4
+  프로그램 DEbrdGj3… 이름 이름 없음 (-) 업그레이드 권한 프로그램 주소
+  프로그램 Ec7reZd3… 이름 이름 없음 (-) 업그레이드 권한 Squads 3/5
+  프로그램 G1SRHec1… 이름 이름 없음 (-) 업그레이드 권한 없음(불변 프로그램)
+  프로그램 GZGX6QfU… 이름 oft (Anchor IDL(체인)) 업그레이드 권한 프로그램 주소
+  프로그램 HRPXLCqs… 이름 이름 없음 (-) 업그레이드 권한 키 하나
+  프로그램 Hy1aPYd9… 이름 이름 없음 (-) 업그레이드 권한 Squads 5/8
+  프로그램 NTTP3iwx… 이름 이름 없음 (-) 업그레이드 권한 프로그램 주소
+  프로그램 NTtMvjvN… 이름 이름 없음 (-) 업그레이드 권한 프로그램 주소
+  프로그램 NtTtwqVX… 이름 이름 없음 (-) 업그레이드 권한 Squads 2/3
+  프로그램 SKRiHLtL… 이름 skr (Anchor IDL(체인)) 업그레이드 권한 Squads 4/10, 타임락 24시간
+  프로그램 SKYTAiJR… 이름 이름 없음 (-) 업그레이드 권한 프로그램 주소
+  프로그램 circAbx6… 이름 circuit_breaker (Anchor IDL(체인)) 업그레이드 권한 Squads 3/5
+  프로그램 circiqFC… 이름 circuit_breaker (Anchor IDL(체인)) 업그레이드 권한 Squads 4/13
+  프로그램 dahPEoZG… 이름 이름 없음 (-) 업그레이드 권한 Squads 3/5
+  프로그램 distZXJ5… 이름 emission_distributor (Anchor IDL(체인)) 업그레이드 권한 Squads 4/13
+  프로그램 nTTW7PJX… 이름 이름 없음 (-) 업그레이드 권한 프로그램 주소
+  프로그램 ntTrjS9n… 이름 이름 없음 (-) 업그레이드 권한 키 하나
+  프로그램 ntt11hdA… 이름 이름 없음 (-) 업그레이드 권한 Squads 3/8
+  프로그램 nttLq3Zs… 이름 이름 없음 (-) 업그레이드 권한 Squads 4/6
+  프로그램 paxosVkY… 이름 이름 없음 (-) 업그레이드 권한 없음(불변 프로그램)
+  프로그램 woo98ny1… 이름 oft (Anchor IDL(체인)) 업그레이드 권한 프로그램 주소
+  프로그램 wormDTUJ… 이름 이름 없음 (-) 업그레이드 권한 프로그램 주소
+판정: {'찾지 못함': 6, '서명 거래 추적': 18, '계정 주인': 34, '민트 주소 자신이 권한': 3} | RPC: {'getMultipleAccounts': 143, 'getSignaturesForAddress': 61, 'getTransaction': 1083, 'getAccountInfo': 40}

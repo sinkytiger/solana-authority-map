@@ -1,0 +1,842 @@
+{
+ "_note": "LayerZero OFT 설정 22개의 관리자·위임자·직접 발행 주소와 서명 모양. 만든 법은 oft_paths.py 머리말",
+ "checked_at": "2026-11-30T18:32:01",
+ "state_taken_at": "2026-11-30T18:24:39+09:00",
+ "resolved_squads": {
+  "2ZgW3Y7o9Ws3CCWWUF2TBry5wSVuM4M98s7xD4XWDUda": {
+   "status": "squads_확인",
+   "multisig": "GPuMML3FeJXTr948CvTwSYANHm74RSW5iUibw5T6vSfa",
+   "vault_index": 0,
+   "n_sigs": 25,
+   "multisig_addr_recomputed_ok": true,
+   "create_key": "4npaLy7ee1kHm2hwDYEkqfQ9kFZ5qGBirp2N4JqVq3gb",
+   "config_authority": null,
+   "threshold": 3,
+   "time_lock_sec": 0,
+   "members": [
+    {
+     "key": "WHLQnrnrRHo17aYhAfSB2SeFfJwnFSXfy3jtAQ6pjcA",
+     "mask": 7,
+     "vote": true,
+     "on_curve": true
+    },
+    {
+     "key": "5UicfGHPmm5CC9gRbSjw4cAUny9fLpvvoKz7t2A9mjZS",
+     "mask": 7,
+     "vote": true,
+     "on_curve": true
+    },
+    {
+     "key": "5iGiu5vjTSjrgA1J5ksWQhzkFmzQebWhYKBCqkFtwcbT",
+     "mask": 7,
+     "vote": true,
+     "on_curve": true
+    },
+    {
+     "key": "6EdhcNL53EKpgQXrkxCMJuRTck3NeRfkNMHQsPXqLKnj",
+     "mask": 7,
+     "vote": true,
+     "on_curve": true
+    },
+    {
+     "key": "AX21LY4kKUH8XVx8txayGPoN1WC3S1sYCniMKjiBgnMn",
+     "mask": 7,
+     "vote": true,
+     "on_curve": true
+    },
+    {
+     "key": "CVVHn3eHdXQaxGd6hJw4YTZfndxu6YDmotSjty2MLd3z",
+     "mask": 7,
+     "vote": true,
+     "on_curve": true
+    },
+    {
+     "key": "F5DgVnzgEgfyE7gjfUhmoEkP61pwnEfNSdbStRWPNZZ7",
+     "mask": 7,
+     "vote": true,
+     "on_curve": true
+    }
+   ],
+   "voters": 7
+  },
+  "GCBQiL8vgkWeEgug227WTdzfK48Q8hNwfVSsmmkg3L2G": {
+   "status": "squads_확인",
+   "multisig": "2BKH1GkYDFpW573cqzdUe2YZbGpFEPVXmPsT1FYQPMcj",
+   "vault_index": 0,
+   "n_sigs": 9,
+   "multisig_addr_recomputed_ok": true,
+   "create_key": "6jjuC5KdLm1zPYut2k5LxBrqzC3C4kVCpLmLNoxSPC8Z",
+   "config_authority": null,
+   "threshold": 2,
+   "time_lock_sec": 0,
+   "members": [
+    {
+     "key": "GFFSbAnEUmJeWMFFu7pmrEkwkcV5kdfq5mwfVY3FK3eJ",
+     "mask": 7,
+     "vote": true,
+     "on_curve": true
+    },
+    {
+     "key": "H6ukPdp4iMP6uKSM3ankiEqDzXansarJBanZD2pJuHnG",
+     "mask": 3,
+     "vote": true,
+     "on_curve": true
+    },
+    {
+     "key": "HethWMR9ncy7TdDvQpVkcyjq7JvLM5h3gchF6knk5iNz",
+     "mask": 7,
+     "vote": true,
+     "on_curve": true
+    }
+   ],
+   "voters": 3
+  },
+  "3j2cPSRvAgiJyKw5F65xrLe2DznujKxrRqr4evXrK7QD": {
+   "status": "squads_확인",
+   "multisig": "8yzfALr4rnNxVtmy26Up538EQEon7s9qTbareCUv465k",
+   "vault_index": 0,
+   "n_sigs": 5,
+   "multisig_addr_recomputed_ok": true,
+   "create_key": "AL58A7PmZbyi28wDYyu6u7SgDwpyzqKfmTLjBF8JNwSj",
+   "config_authority": null,
+   "threshold": 5,
+   "time_lock_sec": 0,
+   "members": [
+    {
+     "key": "NnrqvjQfMJoLYxcZJozyyXUgFgeMjsiUPH2pumDWVRL",
+     "mask": 7,
+     "vote": true,
+     "on_curve": true
+    },
+    {
+     "key": "4PSSzHeUgAkkhVzBrZGJtDUDB4CE3L2Q2Ht9rNXbfACi",
+     "mask": 7,
+     "vote": true,
+     "on_curve": true
+    },
+    {
+     "key": "58c7bFFcHPTV3wxGKYML1L6xyKVuGHRmK14cGNq4XqZC",
+     "mask": 7,
+     "vote": true,
+     "on_curve": true
+    },
+    {
+     "key": "5kyDVdnnE7Exa2g2veAc1Sc7SkvDtJStpCoQGgQzrQAy",
+     "mask": 7,
+     "vote": true,
+     "on_curve": true
+    },
+    {
+     "key": "9AWV6vioDdR1frv1aETizmP2ughaGND8T8t8kfF1adyB",
+     "mask": 7,
+     "vote": true,
+     "on_curve": true
+    },
+    {
+     "key": "BDQ2MYN9mAustR2NiiWC7ec6inMEWgLd4Uf9Yn4P3ext",
+     "mask": 7,
+     "vote": true,
+     "on_curve": true
+    },
+    {
+     "key": "CNPPxFAErADpJmHrvZyPsS6U2WRTbrdrsjSvhLsJctmH",
+     "mask": 7,
+     "vote": true,
+     "on_curve": true
+    },
+    {
+     "key": "Dq5JfSjUbnf2f6B4cz1JtiAAQ9E69cZDfwa8Vvuiwm8w",
+     "mask": 7,
+     "vote": true,
+     "on_curve": true
+    }
+   ],
+   "voters": 8
+  },
+  "GWkCo8hvDPZu2KrxnLKhVrAmVaWNaAmZTKTiATq2MF36": {
+   "status": "squads_확인",
+   "multisig": "FzUCNVYb78WqNZwdhrLtbauJS3EeDkXkLEnVbEswN69U",
+   "vault_index": 0,
+   "n_sigs": 2,
+   "multisig_addr_recomputed_ok": true,
+   "create_key": "2fmACQmYYzneWNbatfXpAdongHkNLht8sXt9jnFbWQQV",
+   "config_authority": null,
+   "threshold": 3,
+   "time_lock_sec": 0,
+   "members": [
+    {
+     "key": "68fEvJTrAjVvSi4v6LFeFb5ek8NqKQcuyVzPfLNtemxs",
+     "mask": 7,
+     "vote": true,
+     "on_curve": true
+    },
+    {
+     "key": "8jTFyF52kJUGw2AJEj5gQcLVgjqMi8Fm8GcYBMrWmAd1",
+     "mask": 7,
+     "vote": true,
+     "on_curve": true
+    },
+    {
+     "key": "9Q2ZaCDUdxJNjUKYvKwfupUKjELTccJkBW6puwjLk77g",
+     "mask": 7,
+     "vote": true,
+     "on_curve": true
+    },
+    {
+     "key": "EjmHZZRMDgJBXwzD3GceYuv9QLZC8tjSer78PRKeHbs1",
+     "mask": 7,
+     "vote": true,
+     "on_curve": true
+    },
+    {
+     "key": "GkZ1Zr3FDu1ek7KWwuQQwDHijN66JrZQYM1jK2KZR1Cj",
+     "mask": 7,
+     "vote": true,
+     "on_curve": true
+    }
+   ],
+   "voters": 5
+  },
+  "6aQHPsgaSxCGwf1uAVetEmzuz9bpv9Rn4bq9jTg91RH8": {
+   "status": "squads_거래_없음",
+   "n_sigs": 25
+  },
+  "GTDGNHKGF3VdUDHWHfNNwo8cFbJZsFtm7H9pUu7m2xW4": {
+   "status": "squads_확인",
+   "multisig": "G97eJFX7rsdYRUQDWyV75Y9paLKwGKeAReBncRSTqBSs",
+   "vault_index": 0,
+   "n_sigs": 25,
+   "multisig_addr_recomputed_ok": true,
+   "create_key": "JCb1xAfcDzocQahieauRZP25irsCD1TiDtKg6H45kCbD",
+   "config_authority": null,
+   "threshold": 1,
+   "time_lock_sec": 0,
+   "members": [
+    {
+     "key": "9eUvDL74DVFpM4cHqxBFCfFuowWTNQQtUkqSgdSdENap",
+     "mask": 7,
+     "vote": true,
+     "on_curve": true
+    }
+   ],
+   "voters": 1
+  },
+  "Bki281PWosCBLYpCPzAACSXsCU6CHykuxazkUCxCu5qy": {
+   "status": "squads_확인",
+   "multisig": "BxYpchCWkKmpXhQYgdxLqSdcBBjEWY2ZCX35xJNnvxeA",
+   "vault_index": 0,
+   "n_sigs": 20,
+   "multisig_addr_recomputed_ok": true,
+   "create_key": "DRL8teFnXEbViGZBNzLSDcryHqr6RCaghvoncqYNUfj7",
+   "config_authority": null,
+   "threshold": 3,
+   "time_lock_sec": 0,
+   "members": [
+    {
+     "key": "2vAaidBDBt515qY2HwyNpsHrV9SDw5CFDpjwqa4PqqLH",
+     "mask": 7,
+     "vote": true,
+     "on_curve": true
+    },
+    {
+     "key": "57Ze6q4W9EBNp3JygSHXRksoyvtw1i9Bgb3pwTc2S7Jp",
+     "mask": 7,
+     "vote": true,
+     "on_curve": true
+    },
+    {
+     "key": "9Wub7AWreeitsb1GQA3bn2onHef2Rr7MV2B1M8RU1HgG",
+     "mask": 7,
+     "vote": true,
+     "on_curve": true
+    },
+    {
+     "key": "A4AxV9q3fQzRsZ53S1g6Qwx1tkK6k33rNJheuxmFUSrc",
+     "mask": 7,
+     "vote": true,
+     "on_curve": true
+    },
+    {
+     "key": "AGcm4dBv9tEfYpPnKmj8ssTS6F3zpd1Z33FAG9SxUhGy",
+     "mask": 7,
+     "vote": true,
+     "on_curve": false
+    }
+   ],
+   "voters": 5
+  }
+ },
+ "paths": {
+  "Gy6X83nN8ENZhfzZ6yjRoYwDSk4QMg3x5dNv8b2RhvdG": {
+   "tokens": [
+    "APE"
+   ],
+   "layout": "OFTStore",
+   "program": "6U1gVgVs5A1Uys9sKRWHucE1o6ZvfDFXrnJuNkbX49EE",
+   "token_mint": "C1MHyoTJpRTeS9AQCyspNVu2EWAYCZwmJ1jNkEArFP1f",
+   "admin": "2ZgW3Y7o9Ws3CCWWUF2TBry5wSVuM4M98s7xD4XWDUda",
+   "admin_shape": {
+    "kind": "squads",
+    "threshold": 3,
+    "voters": 7,
+    "time_lock": 0,
+    "multisig": "GPuMML3FeJXTr948CvTwSYANHm74RSW5iUibw5T6vSfa",
+    "source": "Squads 금고 재계산"
+   },
+   "delegate": "2ZgW3Y7o9Ws3CCWWUF2TBry5wSVuM4M98s7xD4XWDUda",
+   "delegate_shape": {
+    "kind": "squads",
+    "threshold": 3,
+    "voters": 7,
+    "time_lock": 0,
+    "multisig": "GPuMML3FeJXTr948CvTwSYANHm74RSW5iUibw5T6vSfa",
+    "source": "Squads 금고 재계산"
+   },
+   "minter": null,
+   "minter_shape": null,
+   "in_20261121": false
+  },
+  "CgibEDFAqYShHNU68qarJfYfVHYwH6WXgDeQgDmEXaSi": {
+   "tokens": [
+    "BMT"
+   ],
+   "layout": "OFTStore",
+   "program": "BCE3naS4LHAfGeiN34dTTR42vBcKMC8tafF8SBDTAD5c",
+   "token_mint": "FQgtfugBdpFN7PZ6NdPrZpVLDBrPGxXesi4gVu3vErhY",
+   "admin": "ATyRZK67Rdw9nKfnWif5KNaL8g9nJpbvDoWF7LyEZjRx",
+   "admin_shape": {
+    "kind": "key"
+   },
+   "delegate": "ATyRZK67Rdw9nKfnWif5KNaL8g9nJpbvDoWF7LyEZjRx",
+   "delegate_shape": {
+    "kind": "key"
+   },
+   "minter": null,
+   "minter_shape": null,
+   "in_20261121": true
+  },
+  "2r1KQ7hAPLpuWLVKpNVhKyxxCQ36mLhE74sRsa2z39Ax": {
+   "tokens": [
+    "CAKE"
+   ],
+   "layout": "OFTStore",
+   "program": "4S4vn2PZubb8BukEJsXEGdcuTYCgnnwaaona6YMLM4dS",
+   "token_mint": "4qQeZ5LwSz6HuupUu8jCtgXyW1mYQcNbFAW1sWZp89HL",
+   "admin": "B8QbApqemf987jBEusvtc9vFnpsnDFNm1mQRmZtjv4wV",
+   "admin_shape": {
+    "kind": "squads",
+    "threshold": 3,
+    "voters": 6,
+    "time_lock": 0,
+    "multisig": "BGia6cEAXaSyT7yQvRWPTc1LmEF9bC7hh2Efo4JC1KN4",
+    "source": "Squads 금고 재계산"
+   },
+   "delegate": "CQyLJnhNoqqTnYhRNLdVsSWonEMDcnLD5bEYxTHNt3Nv",
+   "delegate_shape": {
+    "kind": "key"
+   },
+   "minter": null,
+   "minter_shape": null,
+   "in_20261121": false
+  },
+  "B5rkCehYe9DE7XJjTsSnRWd9ST8Xhv9DL5YfQ4HVHmSN": {
+   "tokens": [
+    "CARV"
+   ],
+   "layout": "OftConfig",
+   "program": "HRPXLCqspQocTjfcX4rvAPaY9q6Gwb1rrD3xXWrfJWdW",
+   "token_mint": "AFJtnuqGMaj5jAo6Pwxo28r1f7XAXXTSA8q3rG3q8b4A",
+   "admin": "CtQfGPW63CLaFiTq8H6AVg4PuNHVy3cyUw2GS61BNWgx",
+   "admin_shape": {
+    "kind": "squads",
+    "owner": "11111111111111111111111111111111",
+    "threshold": 3,
+    "voters": 5,
+    "time_lock": 0,
+    "multisig": "6tHkwHQpHfLcMEtRsausHH9X51uFsWDtvNtqDrk7uXAU"
+   },
+   "delegate": "6Pf6wJFk6vznzRUizbmwTzPUXgHHEPi5U7A7ELnDuEsB",
+   "delegate_shape": {
+    "kind": "key"
+   },
+   "minter": null,
+   "minter_shape": null,
+   "in_20261121": true
+  },
+  "9SBbd5mXvCimWXpggkE8PJpXMjBddDhWWZY1eW1BhvUF": {
+   "tokens": [
+    "CHZ"
+   ],
+   "layout": "OFTStore",
+   "program": "BcRpUE1jvLvgchaYntfi2weReWVG8THCRLFy73CmxjHo",
+   "token_mint": "6eftxVbSAunVEoxUWdGhPdxg5UdsJ8Wkwy5w5YFuxouw",
+   "admin": "HW77HECsPDRYsMNbu3aXwXxXB1chqsUNoFQXvcQFoKkt",
+   "admin_shape": {
+    "kind": "squads",
+    "threshold": 2,
+    "voters": 4,
+    "time_lock": 0,
+    "multisig": "7dmYoorhTDsz85mEbYpg7vzGXf48kcCe7bT15RP437bi",
+    "source": "Squads 금고 재계산"
+   },
+   "delegate": "HW77HECsPDRYsMNbu3aXwXxXB1chqsUNoFQXvcQFoKkt",
+   "delegate_shape": {
+    "kind": "squads",
+    "threshold": 2,
+    "voters": 4,
+    "time_lock": 0,
+    "multisig": "7dmYoorhTDsz85mEbYpg7vzGXf48kcCe7bT15RP437bi",
+    "source": "Squads 금고 재계산"
+   },
+   "minter": null,
+   "minter_shape": null,
+   "in_20261121": false
+  },
+  "BCtWmFRmrRB7WqjdX3FXK34TybwKu89Uzqne1ZbdYogb": {
+   "tokens": [
+    "CPOOL"
+   ],
+   "layout": "OFTStore",
+   "program": "8hQ8mxZZGPNLAAyTCQ8ButyfqjW5isUBBJWYXbFYxiMv",
+   "token_mint": "AeXrLftu8chuY4ctc6oDeG4dUx6Yr4aqeakUMFNvACdg",
+   "admin": "GCBQiL8vgkWeEgug227WTdzfK48Q8hNwfVSsmmkg3L2G",
+   "admin_shape": {
+    "kind": "squads",
+    "threshold": 2,
+    "voters": 3,
+    "time_lock": 0,
+    "multisig": "2BKH1GkYDFpW573cqzdUe2YZbGpFEPVXmPsT1FYQPMcj",
+    "source": "Squads 금고 재계산"
+   },
+   "delegate": "GCBQiL8vgkWeEgug227WTdzfK48Q8hNwfVSsmmkg3L2G",
+   "delegate_shape": {
+    "kind": "squads",
+    "threshold": 2,
+    "voters": 3,
+    "time_lock": 0,
+    "multisig": "2BKH1GkYDFpW573cqzdUe2YZbGpFEPVXmPsT1FYQPMcj",
+    "source": "Squads 금고 재계산"
+   },
+   "minter": null,
+   "minter_shape": null,
+   "in_20261121": false
+  },
+  "D2hZiYnFqNS9YgNRoDtK7zajKjxc68139niZ1MmD8aae": {
+   "tokens": [
+    "ENA"
+   ],
+   "layout": "OftConfig",
+   "program": "5sVQd9aeB4GtFA3PFRK7gkGCNCQzovxh7faaGccwQXuU",
+   "token_mint": "72QvBVwpxqmheEPfaCwWSWqEFsUy3rhWt6JhQBMNTwD1",
+   "admin": "EWZCJs2JRo3tMKgDt8FGx7MccD8sKv4QEcdsY9ZhVKZA",
+   "admin_shape": {
+    "kind": "squads",
+    "owner": "11111111111111111111111111111111",
+    "threshold": 4,
+    "voters": 10,
+    "time_lock": 0,
+    "multisig": "7AyrFeSL72DCB98knQh33hHre1sUmBAQodwmHfX5qP7D"
+   },
+   "delegate": "EWZCJs2JRo3tMKgDt8FGx7MccD8sKv4QEcdsY9ZhVKZA",
+   "delegate_shape": {
+    "kind": "squads",
+    "owner": "11111111111111111111111111111111",
+    "threshold": 4,
+    "voters": 10,
+    "time_lock": 0,
+    "multisig": "7AyrFeSL72DCB98knQh33hHre1sUmBAQodwmHfX5qP7D"
+   },
+   "minter": "EWZCJs2JRo3tMKgDt8FGx7MccD8sKv4QEcdsY9ZhVKZA",
+   "minter_shape": {
+    "kind": "squads",
+    "owner": "11111111111111111111111111111111",
+    "threshold": 4,
+    "voters": 10,
+    "time_lock": 0,
+    "multisig": "7AyrFeSL72DCB98knQh33hHre1sUmBAQodwmHfX5qP7D"
+   },
+   "in_20261121": true
+  },
+  "CBWft1bvyCX3UEVtN4FQMfYSAUoUVY7VCz9vK1mXo6rR": {
+   "tokens": [
+    "HOME"
+   ],
+   "layout": "OFTStore",
+   "program": "Hy1aPYd9zB7qwEdskZa8jFWyVKVPpRoH5o2sNh5pXPxf",
+   "token_mint": "J3umBWqhSjd13sag1E1aUojViWvPYA5dFNyqpKuX3WXj",
+   "admin": "3j2cPSRvAgiJyKw5F65xrLe2DznujKxrRqr4evXrK7QD",
+   "admin_shape": {
+    "kind": "squads",
+    "threshold": 5,
+    "voters": 8,
+    "time_lock": 0,
+    "multisig": "8yzfALr4rnNxVtmy26Up538EQEon7s9qTbareCUv465k",
+    "source": "Squads 금고 재계산"
+   },
+   "delegate": "3j2cPSRvAgiJyKw5F65xrLe2DznujKxrRqr4evXrK7QD",
+   "delegate_shape": {
+    "kind": "squads",
+    "threshold": 5,
+    "voters": 8,
+    "time_lock": 0,
+    "multisig": "8yzfALr4rnNxVtmy26Up538EQEon7s9qTbareCUv465k",
+    "source": "Squads 금고 재계산"
+   },
+   "minter": null,
+   "minter_shape": null,
+   "in_20261121": false
+  },
+  "5uVJjzgHV5a3o7cn9ynR2wXDA9i3dXwiBxBMRG5wYYKn": {
+   "tokens": [
+    "INJ"
+   ],
+   "layout": "OFTStore",
+   "program": "6N5uuDXo3NUdF9Ea732d7rZxNNp1gJdYGt1wuBWJoFLt",
+   "token_mint": "1NJMqVM4PadjuzYmeB7zV7q7DV8oB3ExaQCd9x6KsLz",
+   "admin": "GWkCo8hvDPZu2KrxnLKhVrAmVaWNaAmZTKTiATq2MF36",
+   "admin_shape": {
+    "kind": "squads",
+    "threshold": 3,
+    "voters": 5,
+    "time_lock": 0,
+    "multisig": "FzUCNVYb78WqNZwdhrLtbauJS3EeDkXkLEnVbEswN69U",
+    "source": "Squads 금고 재계산"
+   },
+   "delegate": "GWkCo8hvDPZu2KrxnLKhVrAmVaWNaAmZTKTiATq2MF36",
+   "delegate_shape": {
+    "kind": "squads",
+    "threshold": 3,
+    "voters": 5,
+    "time_lock": 0,
+    "multisig": "FzUCNVYb78WqNZwdhrLtbauJS3EeDkXkLEnVbEswN69U",
+    "source": "Squads 금고 재계산"
+   },
+   "minter": null,
+   "minter_shape": null,
+   "in_20261121": false
+  },
+  "6sM9u78x4XpUbaJnJfNVaGW8mSd41ACQ2jt861r3SvDy": {
+   "tokens": [
+    "INTER"
+   ],
+   "layout": "OFTStore",
+   "program": "BcRpUE1jvLvgchaYntfi2weReWVG8THCRLFy73CmxjHo",
+   "token_mint": "HagS3VmAuhx5QJnHcuMAJF4wwVDE58CiX5SFZCYFrVe",
+   "admin": "HW77HECsPDRYsMNbu3aXwXxXB1chqsUNoFQXvcQFoKkt",
+   "admin_shape": {
+    "kind": "squads",
+    "threshold": 2,
+    "voters": 4,
+    "time_lock": 0,
+    "multisig": "7dmYoorhTDsz85mEbYpg7vzGXf48kcCe7bT15RP437bi",
+    "source": "Squads 금고 재계산"
+   },
+   "delegate": "HW77HECsPDRYsMNbu3aXwXxXB1chqsUNoFQXvcQFoKkt",
+   "delegate_shape": {
+    "kind": "squads",
+    "threshold": 2,
+    "voters": 4,
+    "time_lock": 0,
+    "multisig": "7dmYoorhTDsz85mEbYpg7vzGXf48kcCe7bT15RP437bi",
+    "source": "Squads 금고 재계산"
+   },
+   "minter": null,
+   "minter_shape": null,
+   "in_20261121": false
+  },
+  "5g5VAgeBFn4XrYxarh85RWr5QvaAxdHZn5R1c235DR6H": {
+   "tokens": [
+    "JUV"
+   ],
+   "layout": "OFTStore",
+   "program": "BcRpUE1jvLvgchaYntfi2weReWVG8THCRLFy73CmxjHo",
+   "token_mint": "HE6bLNs16qgQo2jVSMXDSCnxQahjdVrww7qQPrHrZtEw",
+   "admin": "HW77HECsPDRYsMNbu3aXwXxXB1chqsUNoFQXvcQFoKkt",
+   "admin_shape": {
+    "kind": "squads",
+    "threshold": 2,
+    "voters": 4,
+    "time_lock": 0,
+    "multisig": "7dmYoorhTDsz85mEbYpg7vzGXf48kcCe7bT15RP437bi",
+    "source": "Squads 금고 재계산"
+   },
+   "delegate": "HW77HECsPDRYsMNbu3aXwXxXB1chqsUNoFQXvcQFoKkt",
+   "delegate_shape": {
+    "kind": "squads",
+    "threshold": 2,
+    "voters": 4,
+    "time_lock": 0,
+    "multisig": "7dmYoorhTDsz85mEbYpg7vzGXf48kcCe7bT15RP437bi",
+    "source": "Squads 금고 재계산"
+   },
+   "minter": null,
+   "minter_shape": null,
+   "in_20261121": false
+  },
+  "Efvf2QfcPAJc8XCd1MV1MN1JLNDZRKj2ZbJ3xg6pAf7": {
+   "tokens": [
+    "ORDER"
+   ],
+   "layout": "OFTStore",
+   "program": "GZGX6QfUo62VbPyYqPZS6t27Uke1dJmoAP6V3rw6ntTH",
+   "token_mint": "ABt79MkRXUsoHuV2CVQT32YMXQhTparKFjmidQxgiQ6E",
+   "admin": "6aQHPsgaSxCGwf1uAVetEmzuz9bpv9Rn4bq9jTg91RH8",
+   "admin_shape": {
+    "kind": "unknown",
+    "note": "squads_거래_없음"
+   },
+   "delegate": "6aQHPsgaSxCGwf1uAVetEmzuz9bpv9Rn4bq9jTg91RH8",
+   "delegate_shape": {
+    "kind": "unknown",
+    "note": "squads_거래_없음"
+   },
+   "minter": null,
+   "minter_shape": null,
+   "in_20261121": true
+  },
+  "CdxPHbQjNbxyaDBjA92Bbka3YFC9t3JVyQ2cA1mSbNBR": {
+   "tokens": [
+    "PAXG"
+   ],
+   "layout": "OFTStore",
+   "program": "paxosVkYuJBKUQoZGAidRA47Qt4uidqG5fAt5kmr1nR",
+   "token_mint": "5GgRAEmv8ZxF2PR5hY72Qs5x1bnQ6UK2RbTPoqJ3wSwW",
+   "admin": "2apBGMsS6ti9RyF5TwQTDswXBWskiJP2LD4cUEDqYJjk",
+   "admin_shape": {
+    "kind": "key"
+   },
+   "delegate": "2apBGMsS6ti9RyF5TwQTDswXBWskiJP2LD4cUEDqYJjk",
+   "delegate_shape": {
+    "kind": "key"
+   },
+   "minter": null,
+   "minter_shape": null,
+   "in_20261121": true
+  },
+  "Hd6dAx5G2SJ1cxyXJvvaXdfCgn9mYLfvAcPYk9xXy2Gt": {
+   "tokens": [
+    "PEAQ"
+   ],
+   "layout": "OFTStore",
+   "program": "3nuw8PfKAcf6yeRjN6LMw4JezEsVigTJdpqjsKJ3QZf9",
+   "token_mint": "PEAQjk7SRS6rXHVFFmpRr7zrC4g5ZuEebpwTxvaLr3b",
+   "admin": "GTDGNHKGF3VdUDHWHfNNwo8cFbJZsFtm7H9pUu7m2xW4",
+   "admin_shape": {
+    "kind": "squads",
+    "threshold": 1,
+    "voters": 1,
+    "time_lock": 0,
+    "multisig": "G97eJFX7rsdYRUQDWyV75Y9paLKwGKeAReBncRSTqBSs",
+    "source": "Squads 금고 재계산"
+   },
+   "delegate": "GTDGNHKGF3VdUDHWHfNNwo8cFbJZsFtm7H9pUu7m2xW4",
+   "delegate_shape": {
+    "kind": "squads",
+    "threshold": 1,
+    "voters": 1,
+    "time_lock": 0,
+    "multisig": "G97eJFX7rsdYRUQDWyV75Y9paLKwGKeAReBncRSTqBSs",
+    "source": "Squads 금고 재계산"
+   },
+   "minter": null,
+   "minter_shape": null,
+   "in_20261121": false
+  },
+  "5SzrLr36oiHijsGkPi9YsnirbryJBhd8Sz1ehFkJSpK3": {
+   "tokens": [
+    "PYBOBO"
+   ],
+   "layout": "OFTStore",
+   "program": "B89LhNLF391WydfYut5nPt5Y2zhfJ16HDmYfFVVNcXcu",
+   "token_mint": "D6xWgRCSHoMEB5fqPwk3p6Stxirn5ytm2WwboSTTx4oE",
+   "admin": "Bki281PWosCBLYpCPzAACSXsCU6CHykuxazkUCxCu5qy",
+   "admin_shape": {
+    "kind": "squads",
+    "threshold": 3,
+    "voters": 5,
+    "time_lock": 0,
+    "multisig": "BxYpchCWkKmpXhQYgdxLqSdcBBjEWY2ZCX35xJNnvxeA",
+    "source": "Squads 금고 재계산"
+   },
+   "delegate": "6rKYL1kByvqKNZvApdyfgxNofnSJTXFHGMwtRsojqkhs",
+   "delegate_shape": {
+    "kind": "key"
+   },
+   "minter": null,
+   "minter_shape": null,
+   "in_20261121": false
+  },
+  "AuVW19qwit2bxZqcspGZLsbq2ZiqosvryTNXE8UZSeGh": {
+   "tokens": [
+    "PYUSD"
+   ],
+   "layout": "OFTStore",
+   "program": "paxosVkYuJBKUQoZGAidRA47Qt4uidqG5fAt5kmr1nR",
+   "token_mint": "2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo",
+   "admin": "2apBGMsS6ti9RyF5TwQTDswXBWskiJP2LD4cUEDqYJjk",
+   "admin_shape": {
+    "kind": "key"
+   },
+   "delegate": "2apBGMsS6ti9RyF5TwQTDswXBWskiJP2LD4cUEDqYJjk",
+   "delegate_shape": {
+    "kind": "key"
+   },
+   "minter": null,
+   "minter_shape": null,
+   "in_20261121": true
+  },
+  "HizhG4ReokRRjtGe16yD5J5nVbZiZ3BZG5X3HnVxCdXN": {
+   "tokens": [
+    "SOON"
+   ],
+   "layout": "OFTStore",
+   "program": "Ec7reZd3UgZEzng2CCCs46EQK5XZWTQmd9dF2K25TYpV",
+   "token_mint": "4eDf52YYzL6i6gbZ6FXqrLUPXbtP61f1gPSFM66M4XHe",
+   "admin": "Au79Zagcxq7gvZVZYLwiqf5EEj5fd99W4pNYkgfejqLP",
+   "admin_shape": {
+    "kind": "squads",
+    "owner": "11111111111111111111111111111111",
+    "threshold": 3,
+    "voters": 5,
+    "time_lock": 0,
+    "multisig": "H3vvWhKW6xPn9JVg8HMGPduSwciWRRadFTFjkUFAibud"
+   },
+   "delegate": "Au79Zagcxq7gvZVZYLwiqf5EEj5fd99W4pNYkgfejqLP",
+   "delegate_shape": {
+    "kind": "squads",
+    "owner": "11111111111111111111111111111111",
+    "threshold": 3,
+    "voters": 5,
+    "time_lock": 0,
+    "multisig": "H3vvWhKW6xPn9JVg8HMGPduSwciWRRadFTFjkUFAibud"
+   },
+   "minter": null,
+   "minter_shape": null,
+   "in_20261121": true
+  },
+  "4x3oQtX4MhjTKGBeXDZbtTSLZ9cUWo5waN2UChAuthtS": {
+   "tokens": [
+    "USDE"
+   ],
+   "layout": "OftConfig",
+   "program": "9S6fwN8gZsr3ikUH38QWPDbLzyJTYcQd5GtrEWzoS2y9",
+   "token_mint": "DEkqHyPN7GMRJ5cArtQFAWefqbZb33Hyf6s5iCwjEonT",
+   "admin": "EWZCJs2JRo3tMKgDt8FGx7MccD8sKv4QEcdsY9ZhVKZA",
+   "admin_shape": {
+    "kind": "squads",
+    "owner": "11111111111111111111111111111111",
+    "threshold": 4,
+    "voters": 10,
+    "time_lock": 0,
+    "multisig": "7AyrFeSL72DCB98knQh33hHre1sUmBAQodwmHfX5qP7D"
+   },
+   "delegate": "EWZCJs2JRo3tMKgDt8FGx7MccD8sKv4QEcdsY9ZhVKZA",
+   "delegate_shape": {
+    "kind": "squads",
+    "owner": "11111111111111111111111111111111",
+    "threshold": 4,
+    "voters": 10,
+    "time_lock": 0,
+    "multisig": "7AyrFeSL72DCB98knQh33hHre1sUmBAQodwmHfX5qP7D"
+   },
+   "minter": "EWZCJs2JRo3tMKgDt8FGx7MccD8sKv4QEcdsY9ZhVKZA",
+   "minter_shape": {
+    "kind": "squads",
+    "owner": "11111111111111111111111111111111",
+    "threshold": 4,
+    "voters": 10,
+    "time_lock": 0,
+    "multisig": "7AyrFeSL72DCB98knQh33hHre1sUmBAQodwmHfX5qP7D"
+   },
+   "in_20261121": true
+  },
+  "75sq4xbQ1snnWKmwZ9sDZjzaLxgiZedPcegXwCCQ2bnp": {
+   "tokens": [
+    "USDG"
+   ],
+   "layout": "OFTStore",
+   "program": "paxosVkYuJBKUQoZGAidRA47Qt4uidqG5fAt5kmr1nR",
+   "token_mint": "2u1tszSeqZ3qBWF3uNGPFc8TzMk2tdiwknnRMWGWjGWH",
+   "admin": "2apBGMsS6ti9RyF5TwQTDswXBWskiJP2LD4cUEDqYJjk",
+   "admin_shape": {
+    "kind": "key"
+   },
+   "delegate": "2apBGMsS6ti9RyF5TwQTDswXBWskiJP2LD4cUEDqYJjk",
+   "delegate_shape": {
+    "kind": "key"
+   },
+   "minter": null,
+   "minter_shape": null,
+   "in_20261121": true
+  },
+  "BEvTHkTyXooyaJzP8egDUC7WQK8cyRrq5WvERZNWhuah": {
+   "tokens": [
+    "USDS"
+   ],
+   "layout": "OFTStore",
+   "program": "SKYTAiJRkgexqQqFoqhXdCANyfziwrVrzjhBaCzdbKW",
+   "token_mint": "USDSwr9ApdHk5bvJKMjzff41FfuX8bSxdKcR81vTwcA",
+   "admin": "AYPtjx4Hc8us1ikULUedkmZ3wtiD6tmL7gK3qe4V3oHt",
+   "admin_shape": {
+    "kind": "unknown",
+    "note": "squads_거래_없음"
+   },
+   "delegate": "AYPtjx4Hc8us1ikULUedkmZ3wtiD6tmL7gK3qe4V3oHt",
+   "delegate_shape": {
+    "kind": "unknown",
+    "note": "squads_거래_없음"
+   },
+   "minter": null,
+   "minter_shape": null,
+   "in_20261121": false
+  },
+  "8wX49KNNCPqfMUb8F1x3XipDEfqZnsCP5dDqxaxHjLCw": {
+   "tokens": [
+    "WOO"
+   ],
+   "layout": "OFTStore",
+   "program": "woo98ny1QLULqdTzpNM8PiJpwfzL5MJ9pAmLw1rfvk7",
+   "token_mint": "Dz8VutERqbHR2aFL5A3s1Ky4dG1unJT1jUFXXPaY9ytX",
+   "admin": "8ATsKQ16gNa3M9hXF7zAPvkjEREmzyhrXGHM6aKPPPDm",
+   "admin_shape": {
+    "kind": "key"
+   },
+   "delegate": "8ATsKQ16gNa3M9hXF7zAPvkjEREmzyhrXGHM6aKPPPDm",
+   "delegate_shape": {
+    "kind": "key"
+   },
+   "minter": null,
+   "minter_shape": null,
+   "in_20261121": true
+  },
+  "H9UdnuUqDJ5RV2GguybxsQb7CBQN7kQGBpKxk2dzQzx3": {
+   "tokens": [
+    "ZAMA"
+   ],
+   "layout": "OFTStore",
+   "program": "A8W6AL4JhE4EDDcfXZ1Q8vQpwp83AnPj4UZ6y86gVFKN",
+   "token_mint": "4Zp52aF4hZi9fzH19xpbWKYKQvgLyCN67KFbrQDqeTKh",
+   "admin": "G9jXsKZ2XXfNEks2dmouKiJJFBWcn8SQHmMkcy3TUVf5",
+   "admin_shape": {
+    "kind": "squads",
+    "owner": "11111111111111111111111111111111",
+    "threshold": 4,
+    "voters": 6,
+    "time_lock": 0,
+    "multisig": "HB3boZwyCUmjCo2uPWfVS2WKYmdgGv2XVpRgUaX5CkxC"
+   },
+   "delegate": "G9jXsKZ2XXfNEks2dmouKiJJFBWcn8SQHmMkcy3TUVf5",
+   "delegate_shape": {
+    "kind": "squads",
+    "owner": "11111111111111111111111111111111",
+    "threshold": 4,
+    "voters": 6,
+    "time_lock": 0,
+    "multisig": "HB3boZwyCUmjCo2uPWfVS2WKYmdgGv2XVpRgUaX5CkxC"
+   },
+   "minter": null,
+   "minter_shape": null,
+   "in_20261121": true
+  }
+ }
+}

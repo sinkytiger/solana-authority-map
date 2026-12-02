@@ -1,0 +1,67 @@
+{
+ "source_date": "2026-11-19",
+ "per_exchange": {
+  "upbit": {
+   "symbols": 361,
+   "matched_symbols": 343,
+   "coin_ids": 343
+  },
+  "bithumb": {
+   "symbols": 482,
+   "matched_symbols": 481,
+   "coin_ids": 481
+  }
+ },
+ "coin_ids_union": 493,
+ "counts": {
+  "solana": 100,
+  "ethereum": 284,
+  "evm_any": 367,
+  "no_platform": 69,
+  "other_only": 30
+ },
+ "evm_keys": [
+  "abstract",
+  "arbitrum-one",
+  "avalanche",
+  "base",
+  "berachain",
+  "binance-smart-chain",
+  "blast",
+  "celo",
+  "core",
+  "cronos",
+  "ethereum",
+  "fantom",
+  "flare-network",
+  "gnosis",
+  "hyperevm",
+  "ink",
+  "kaia",
+  "katana",
+  "klay-token",
+  "kroma",
+  "linea",
+  "lisk",
+  "manta-pacific",
+  "mantle",
+  "metis-andromeda",
+  "mode",
+  "moonbeam",
+  "opbnb",
+  "optimistic-ethereum",
+  "plasma",
+  "polygon-pos",
+  "ronin",
+  "scroll",
+  "sei-v2",
+  "soneium",
+  "sonic",
+  "taiko",
+  "unichain",
+  "world-chain",
+  "x-layer",
+  "zircuit",
+  "zksync"
+ ]
+}

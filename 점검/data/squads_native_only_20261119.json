@@ -1,0 +1,309 @@
+{
+ "31rYartQwHeBMjAe2MgGpffGV57fQY3kug4BDN8tLGqQ": {
+  "status": "squads_확인",
+  "multisig": "C9sTdCdun5UHmK3PG9u8A3Jf2i8KnPYCbgirnBvrGEzP",
+  "vault_index": 0,
+  "n_sigs": 25,
+  "multisig_addr_recomputed_ok": true,
+  "create_key": "jCyT7c4wtVY5iW7fg86ZtpHGqp7K6HqFs9M3qExX8Ch",
+  "config_authority": null,
+  "threshold": 2,
+  "time_lock_sec": 0,
+  "members": [
+   {
+    "key": "53ZJdWpiNjPRNrYYDtBaFEHoVsvq6fRnawmQ6YGTajTo",
+    "mask": 7,
+    "vote": true,
+    "on_curve": true
+   },
+   {
+    "key": "6948iiCawt6zZLp57WtAVd3V5FVGmvD7oUhR9ckk48VB",
+    "mask": 7,
+    "vote": true,
+    "on_curve": true
+   },
+   {
+    "key": "6M8ky5cy1ex51a9TfwGtC9fNTGjjWHg4mqmF6uMxBaMN",
+    "mask": 5,
+    "vote": false,
+    "on_curve": true
+   },
+   {
+    "key": "HwfgG5DMtvUPGpehRFmWMtDUnhyFUUXDJD4PCkkroWRQ",
+    "mask": 7,
+    "vote": true,
+    "on_curve": true
+   }
+  ],
+  "voters": 3
+ },
+ "3QqEkX1juz4bW8mCQBMJLWjEpHqYawvbEUvpc6iwYom3": {
+  "status": "squads_거래_없음",
+  "n_sigs": 25
+ },
+ "4vBB5HyZPUasfC4b7oTmJarE6rxLYNm6E6g9zPnAgKPC": {
+  "status": "squads_거래_없음",
+  "n_sigs": 25
+ },
+ "75sq4xbQ1snnWKmwZ9sDZjzaLxgiZedPcegXwCCQ2bnp": {
+  "status": "squads_거래_없음",
+  "n_sigs": 25
+ },
+ "7671j7qpSf9X5KbQDraXReGK8Dxg5xGjr9n913BWhqru": {
+  "status": "squads_확인",
+  "multisig": "Bwp3EMRE3KfmDnhFEwtZ8hty1EhneKLnMczZAu1MQzry",
+  "vault_index": 0,
+  "n_sigs": 25,
+  "multisig_addr_recomputed_ok": true,
+  "create_key": "6hx4UhmL6ak2wbW48akoPYFSbQjF72tfUb6PPpzRcUUQ",
+  "config_authority": null,
+  "threshold": 3,
+  "time_lock_sec": 0,
+  "members": [
+   {
+    "key": "SahScoe6eHCbC4a8M6BPp27bHqFVaQiDPqYpFeDCwFb",
+    "mask": 7,
+    "vote": true,
+    "on_curve": true
+   },
+   {
+    "key": "5L1ZG5vqerpB26UByFrvFKqTEGATBrrYUnwq1VxzvifU",
+    "mask": 7,
+    "vote": true,
+    "on_curve": true
+   },
+   {
+    "key": "6N6ZvbxXP8KY3VW3RsGC6PEUvVY8c7Bk48JkG3UhP51z",
+    "mask": 7,
+    "vote": true,
+    "on_curve": true
+   },
+   {
+    "key": "BaNFXTtxVYnWDi5p1Fnb9BHxVc7amKiCXzg6XKRFomxf",
+    "mask": 7,
+    "vote": true,
+    "on_curve": true
+   },
+   {
+    "key": "BePBY1xXAV57tD1Xx43kFiBHkJeEbQi7iRiHzMwkfj5x",
+    "mask": 7,
+    "vote": true,
+    "on_curve": true
+   }
+  ],
+  "voters": 5
+ },
+ "BHkk3RTd4Ue6JnqXpa9QHTXbn575ycR8hxVmYx4E254k": {
+  "status": "squads_거래_없음",
+  "n_sigs": 25
+ },
+ "BfzJzFUeE54zv6Q2QdAZR4yx7UXuYRsfkeeirrRcxDvk": {
+  "status": "squads_확인",
+  "multisig": "HrBPcYsPnqtcZnY5NS12gQUAZD7JwLA3j3b9azwRWNnU",
+  "vault_index": 0,
+  "n_sigs": 25,
+  "multisig_addr_recomputed_ok": true,
+  "create_key": "CUPoiqkK4hxyCiJcLC4yE9AtJP1MoV1vFV2vx3jqwWeS",
+  "config_authority": "CUPoiqkK4hxyCiJcLC4yE9AtJP1MoV1vFV2vx3jqwWeS",
+  "threshold": 1,
+  "time_lock_sec": 0,
+  "members": [
+   {
+    "key": "CUPoiqkK4hxyCiJcLC4yE9AtJP1MoV1vFV2vx3jqwWeS",
+    "mask": 6,
+    "vote": true,
+    "on_curve": false
+   },
+   {
+    "key": "EP3SoC2SvR3d4c2eXVBvhEMWSr2j3YtoCY3UMiQV7BPD",
+    "mask": 5,
+    "vote": false,
+    "on_curve": true
+   }
+  ],
+  "voters": 1
+ },
+ "CgibEDFAqYShHNU68qarJfYfVHYwH6WXgDeQgDmEXaSi": {
+  "status": "squads_거래_없음",
+  "n_sigs": 25
+ },
+ "CzSG2jccXqr19Xcbr7E1yCPs4nbQj3ggsZtK7BGwe56L": {
+  "status": "squads_거래_없음",
+  "n_sigs": 6
+ },
+ "DMdBa812dBW1CHVhmTyUyVcrBnSbZbfoFC7U14k4riH1": {
+  "status": "squads_거래_있으나_금고_불일치",
+  "n_sigs": 5,
+  "candidates": 18
+ },
+ "E6ZSahbyZhgat4f2UCVvErurgJbC2LjKH9jPTcG1FKbv": {
+  "status": "squads_거래_없음",
+  "n_sigs": 7
+ },
+ "FMNn5sorEBbEoGQGrh7y3xSbYGt116F12FpL2VTsohiw": {
+  "status": "squads_거래_없음",
+  "n_sigs": 25
+ },
+ "GdJywa1Mye4fA7ST5WuJw2eEsxbPPgNc7AsCT8D6Hngg": {
+  "status": "squads_거래_없음",
+  "n_sigs": 25
+ },
+ "GwH3Hiv5mACLX3ufTw1pFsrhSPon5tdw252DBs4Rx4PV": {
+  "status": "squads_확인",
+  "multisig": "BQsDWkL417U4tVE2sDnPks469pKdm6YzFgKH77doiEjF",
+  "vault_index": 0,
+  "n_sigs": 25,
+  "multisig_addr_recomputed_ok": true,
+  "create_key": "9Y5dnTFPEDxkPSaiQrvqLDLcj4cq2cnqfdj86uTWTbUq",
+  "config_authority": null,
+  "threshold": 5,
+  "time_lock_sec": 86400,
+  "members": [
+   {
+    "key": "2UsxUedKwJuJSTywPcBXKPvg2MeA1eBcBxqbUsi7PShG",
+    "mask": 2,
+    "vote": true,
+    "on_curve": true
+   },
+   {
+    "key": "4ZnVFX2c2XYSfBbYq3eegrULkcMtqChkAgshkToQKGqg",
+    "mask": 5,
+    "vote": false,
+    "on_curve": true
+   },
+   {
+    "key": "62E2yXt9pyuurzpA74r5RbAP6eswLcWjFwEW8aqoK8mn",
+    "mask": 2,
+    "vote": true,
+    "on_curve": true
+   },
+   {
+    "key": "6DWfmaUTtgeUQe5cRQoUgHycQefnCDWVY2xkT9iCkddB",
+    "mask": 2,
+    "vote": true,
+    "on_curve": true
+   },
+   {
+    "key": "6JZgVwXjsEDrhGC3Qva12nkZtuFtE27meni36CXLou1X",
+    "mask": 5,
+    "vote": false,
+    "on_curve": true
+   },
+   {
+    "key": "6Li1bEptmfD1RT3LaPUde8yMTdn2Fpr9Vf726VdSueL9",
+    "mask": 1,
+    "vote": false,
+    "on_curve": true
+   },
+   {
+    "key": "6M7BQ6cChvcS6mpm9zyKKSquawdj1Hf7izXhrutK99HV",
+    "mask": 2,
+    "vote": true,
+    "on_curve": true
+   },
+   {
+    "key": "744yfFyAtJrH9FhRNHUFbevVhSBU42G3W4q2Zs2J9Npk",
+    "mask": 2,
+    "vote": true,
+    "on_curve": true
+   },
+   {
+    "key": "8xqdLe2KW5YiYbAGNEdeH2KqP4WvXVfFgt1QbKNSEVvt",
+    "mask": 2,
+    "vote": true,
+    "on_curve": true
+   },
+   {
+    "key": "BgV5ocPwmVjVgD999RBVDLUAQQxwPm3fRedhQxxBAjyp",
+    "mask": 2,
+    "vote": true,
+    "on_curve": true
+   },
+   {
+    "key": "CjEMD2yCavkXrcgxHDe7vSnyYmRxqmAEZZ9L7HvVLZKY",
+    "mask": 5,
+    "vote": false,
+    "on_curve": true
+   },
+   {
+    "key": "F1FSHAbRu3YfEjKzyYNHoNGbzPuaoXcmJkEgGyG3gDN9",
+    "mask": 2,
+    "vote": true,
+    "on_curve": true
+   },
+   {
+    "key": "HNeMErwpEJFTMSNoK9fjhsedwvHQ7LMKxccDW9r2gumk",
+    "mask": 2,
+    "vote": true,
+    "on_curve": true
+   }
+  ],
+  "voters": 9
+ },
+ "HizhG4ReokRRjtGe16yD5J5nVbZiZ3BZG5X3HnVxCdXN": {
+  "status": "squads_거래_없음",
+  "n_sigs": 25
+ },
+ "J1oN2xq9VWKWspfwmKvycszmKf8sTG32RYtBVGo2b6F2": {
+  "status": "squads_확인",
+  "multisig": "D9hCYgC6pvjnMiyvWh1dYDShVyRarvzE9wJ6h48dEYbC",
+  "vault_index": 0,
+  "n_sigs": 25,
+  "multisig_addr_recomputed_ok": true,
+  "create_key": "AGqQuRbCfPPodVxVMptwPX3Q47yYsYnWEqqdf8LCoytV",
+  "config_authority": null,
+  "threshold": 3,
+  "time_lock_sec": 0,
+  "members": [
+   {
+    "key": "4uQdAGoumKpuxNVk8RL8vUEiTFPxQK1eCFfyyVsSnz3f",
+    "mask": 2,
+    "vote": true,
+    "on_curve": true
+   },
+   {
+    "key": "5XvTUpvELpX72CCppPN3yg4hSHbtT7Ahzpsw1XngZNHa",
+    "mask": 7,
+    "vote": true,
+    "on_curve": true
+   },
+   {
+    "key": "7MxuRuLuS3eqXVCMgxWvjx3oJsY9mF2Kp64KwE6zBLBe",
+    "mask": 7,
+    "vote": true,
+    "on_curve": true
+   },
+   {
+    "key": "ARJtrd31x6FUAS2oJmgDwjfFkPxJvgTpfWH7PAuTMe1L",
+    "mask": 1,
+    "vote": false,
+    "on_curve": true
+   },
+   {
+    "key": "ATpT3VAShhxeJhLeKRifWrdsZsFQh5vu1CMqVzJFWbtt",
+    "mask": 7,
+    "vote": true,
+    "on_curve": true
+   },
+   {
+    "key": "BCrutWu1AFr2f6hoVZf25jYy7ZH1EdVdeipoWo8dbo5A",
+    "mask": 1,
+    "vote": false,
+    "on_curve": true
+   },
+   {
+    "key": "DfjFrU4CbuHG6WdKsueFkh3mRSgYGMmn6ZBHpWTtjJHC",
+    "mask": 1,
+    "vote": false,
+    "on_curve": true
+   },
+   {
+    "key": "EgmDhEn7JohNMdcMWa7GWsgZLEYtenpQPmSUfYWhWAV8",
+    "mask": 7,
+    "vote": true,
+    "on_curve": true
+   }
+  ],
+  "voters": 5
+ }
+}

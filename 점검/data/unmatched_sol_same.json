@@ -1,0 +1,16 @@
+{
+ "source": "CoinGecko 코인 목록에서 같은 심볼로 솔라나 주소가 있는 미연결 종목(작업 저장소에서 계산)",
+ "symbols": [
+  "ACM",
+  "AFC",
+  "ARK",
+  "ATM",
+  "BAR",
+  "CITY",
+  "GRAM",
+  "IOTX",
+  "PSG",
+  "TAO",
+  "USDP"
+ ]
+}

@@ -1,0 +1,410 @@
+{
+ "checked_at": "2026-11-30T14:14:35",
+ "coverage": [
+  {
+   "target": "identify_bridges",
+   "unit": "발행 권한이 PDA인 민트",
+   "expected": 51,
+   "read": 51,
+   "note": "mints.json(11-20) 기준 PDA 51개, 판정 때 체인 재조회 기준 51개"
+  },
+  {
+   "target": "read_proposals(메인넷 검증)",
+   "unit": "멀티시그",
+   "expected": 25,
+   "read": 25,
+   "numbers_expected": 147,
+   "numbers_read": 139,
+   "zero_read": [],
+   "detail": [
+    {
+     "multisig": "2BKH1GkY",
+     "tx_index": 11,
+     "stale": 7,
+     "want": 4,
+     "read": 4
+    },
+    {
+     "multisig": "5Hxbuf29",
+     "tx_index": 18,
+     "stale": 17,
+     "want": 1,
+     "read": 1
+    },
+    {
+     "multisig": "73qS84UT",
+     "tx_index": 154,
+     "stale": 154,
+     "want": 0,
+     "read": 0
+    },
+    {
+     "multisig": "7AyrFeSL",
+     "tx_index": 123,
+     "stale": 109,
+     "want": 10,
+     "read": 10
+    },
+    {
+     "multisig": "7MTrMJbv",
+     "tx_index": 7,
+     "stale": 6,
+     "want": 1,
+     "read": 1
+    },
+    {
+     "multisig": "7dmYoorh",
+     "tx_index": 36,
+     "stale": 9,
+     "want": 10,
+     "read": 10
+    },
+    {
+     "multisig": "8yzfALr4",
+     "tx_index": 7,
+     "stale": 4,
+     "want": 3,
+     "read": 3
+    },
+    {
+     "multisig": "A86dDwR2",
+     "tx_index": 210,
+     "stale": 208,
+     "want": 2,
+     "read": 2
+    },
+    {
+     "multisig": "AxhjTdxc",
+     "tx_index": 9,
+     "stale": 9,
+     "want": 0,
+     "read": 0
+    },
+    {
+     "multisig": "BGia6cEA",
+     "tx_index": 315,
+     "stale": 285,
+     "want": 10,
+     "read": 10
+    },
+    {
+     "multisig": "BQsDWkL4",
+     "tx_index": 103,
+     "stale": 99,
+     "want": 4,
+     "read": 4
+    },
+    {
+     "multisig": "Bins1KqA",
+     "tx_index": 279,
+     "stale": 212,
+     "want": 10,
+     "read": 10
+    },
+    {
+     "multisig": "Bwp3EMRE",
+     "tx_index": 53,
+     "stale": 23,
+     "want": 10,
+     "read": 10
+    },
+    {
+     "multisig": "BxYpchCW",
+     "tx_index": 26,
+     "stale": 24,
+     "want": 2,
+     "read": 2
+    },
+    {
+     "multisig": "C9sTdCdu",
+     "tx_index": 245,
+     "stale": 86,
+     "want": 10,
+     "read": 10
+    },
+    {
+     "multisig": "D9hCYgC6",
+     "tx_index": 251,
+     "stale": 184,
+     "want": 10,
+     "read": 2
+    },
+    {
+     "multisig": "EyP54gEr",
+     "tx_index": 6,
+     "stale": 2,
+     "want": 4,
+     "read": 4
+    },
+    {
+     "multisig": "F7itfPsE",
+     "tx_index": 23,
+     "stale": 18,
+     "want": 5,
+     "read": 5
+    },
+    {
+     "multisig": "FXyzyVsm",
+     "tx_index": 190,
+     "stale": 160,
+     "want": 10,
+     "read": 10
+    },
+    {
+     "multisig": "FzUCNVYb",
+     "tx_index": 0,
+     "stale": 0,
+     "want": 0,
+     "read": 0
+    },
+    {
+     "multisig": "G97eJFX7",
+     "tx_index": 41,
+     "stale": 0,
+     "want": 10,
+     "read": 10
+    },
+    {
+     "multisig": "GPuMML3F",
+     "tx_index": 68,
+     "stale": 58,
+     "want": 10,
+     "read": 10
+    },
+    {
+     "multisig": "H3vvWhKW",
+     "tx_index": 11,
+     "stale": 4,
+     "want": 7,
+     "read": 7
+    },
+    {
+     "multisig": "HB3boZwy",
+     "tx_index": 5,
+     "stale": 0,
+     "want": 5,
+     "read": 5
+    },
+    {
+     "multisig": "HrBPcYsP",
+     "tx_index": 9,
+     "stale": 0,
+     "want": 9,
+     "read": 9
+    }
+   ],
+   "note": "읽어야 할 번호 중 계정이 닫힌(정리된) 것은 읽은 수에서 빠진다"
+  },
+  {
+   "target": "read_program_settings.targets",
+   "unit": "설정 계정",
+   "candidates_pda": 72,
+   "ntt_tokens": 7,
+   "ccip_tokens": 3,
+   "matched": 32,
+   "by_kind": {
+    "oft_store": 19,
+    "oft_config": 3,
+    "ntt_config": 7,
+    "ccip_state": 3
+   },
+   "ntt_found": 7,
+   "ccip_found": 3,
+   "oft_tokens_in_oft_admin_file": 11,
+   "note": "NTT 7개·CCIP 3개 브릿지 토큰은 모두 설정 계정을 찾아야 한다"
+  },
+  {
+   "target": "read_program_settings.targets",
+   "unit": "11-21에 해독한 OFT 계정",
+   "expected": 11,
+   "read": 11,
+   "missing": []
+  },
+  {
+   "target": "read_program_settings.scan_peers",
+   "unit": "프로그램",
+   "programs": 25,
+   "peers": 382,
+   "owned": 104,
+   "found_but_none_owned": [
+    {
+     "program": "4S4vn2PZ",
+     "tokens": "CAKE",
+     "found": 10,
+     "owned": 0
+    }
+   ],
+   "detail": [
+    {
+     "program": "3nuw8PfK",
+     "tokens": "PEAQ",
+     "found": 5,
+     "owned": 4
+    },
+    {
+     "program": "4S4vn2PZ",
+     "tokens": "CAKE",
+     "found": 10,
+     "owned": 0
+    },
+    {
+     "program": "5sVQd9ae",
+     "tokens": "ENA",
+     "found": 18,
+     "owned": 17
+    },
+    {
+     "program": "6N5uuDXo",
+     "tokens": "INJ",
+     "found": 2,
+     "owned": 1
+    },
+    {
+     "program": "6U1gVgVs",
+     "tokens": "APE",
+     "found": 9,
+     "owned": 9
+    },
+    {
+     "program": "8hQ8mxZZ",
+     "tokens": "CPOOL",
+     "found": 1,
+     "owned": 1
+    },
+    {
+     "program": "9S6fwN8g",
+     "tokens": "USDE",
+     "found": 19,
+     "owned": 19
+    },
+    {
+     "program": "A8W6AL4J",
+     "tokens": "ZAMA",
+     "found": 16,
+     "owned": 1
+    },
+    {
+     "program": "B89LhNLF",
+     "tokens": "PYBOBO",
+     "found": 2,
+     "owned": 2
+    },
+    {
+     "program": "BCE3naS4",
+     "tokens": "BMT",
+     "found": 3,
+     "owned": 1
+    },
+    {
+     "program": "BcRpUE1j",
+     "tokens": "CHZ·INTER·JUV",
+     "found": 176,
+     "owned": 7
+    },
+    {
+     "program": "Ec7reZd3",
+     "tokens": "SOON",
+     "found": 4,
+     "owned": 4
+    },
+    {
+     "program": "GZGX6QfU",
+     "tokens": "ORDER",
+     "found": 9,
+     "owned": 9
+    },
+    {
+     "program": "HRPXLCqs",
+     "tokens": "CARV",
+     "found": 62,
+     "owned": 2
+    },
+    {
+     "program": "Hy1aPYd9",
+     "tokens": "HOME",
+     "found": 8,
+     "owned": 2
+    },
+    {
+     "program": "NTTP3iwx",
+     "tokens": "AAVE",
+     "found": 1,
+     "owned": 1
+    },
+    {
+     "program": "NTtMvjvN",
+     "tokens": "CHIP",
+     "found": 1,
+     "owned": 1
+    },
+    {
+     "program": "NtTtwqVX",
+     "tokens": "REZ",
+     "found": 1,
+     "owned": 1
+    },
+    {
+     "program": "SKYTAiJR",
+     "tokens": "USDS",
+     "found": 1,
+     "owned": 1
+    },
+    {
+     "program": "nTTW7PJX",
+     "tokens": "BILL",
+     "found": 1,
+     "owned": 1
+    },
+    {
+     "program": "ntTrjS9n",
+     "tokens": "GEOD",
+     "found": 1,
+     "owned": 1
+    },
+    {
+     "program": "ntt11hdA",
+     "tokens": "BIO",
+     "found": 3,
+     "owned": 3
+    },
+    {
+     "program": "nttLq3Zs",
+     "tokens": "WCT",
+     "found": 3,
+     "owned": 3
+    },
+    {
+     "program": "paxosVkY",
+     "tokens": "PAXG·PYUSD·USDG",
+     "found": 19,
+     "owned": 7
+    },
+    {
+     "program": "woo98ny1",
+     "tokens": "WOO",
+     "found": 7,
+     "owned": 6
+    }
+   ]
+  },
+  {
+   "target": "read_program_settings.scan_peers",
+   "unit": "소속 0개 프로그램 점검",
+   "detail": [
+    {
+     "program": "4S4vn2PZ",
+     "stores_in_targets": 1,
+     "peer_accounts": 10,
+     "match_if_eid_little_endian": 0
+    }
+   ]
+  },
+  {
+   "target": "report.event_reports(메인넷)",
+   "unit": "민트 계정 치명·높음 사건",
+   "expected": 27,
+   "read": 27,
+   "missing": []
+  }
+ ]
+}

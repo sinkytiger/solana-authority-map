@@ -1,0 +1,16 @@
+{
+ "network": "devnet",
+ "symbol": "DEMO",
+ "mint": "5ZKvJDK6ALKEAVEFP1snw7nMN1zxMS4hUwJfKt1Q8rH2",
+ "token_account": "ARxReR7TgbGeVdGNVbY29NypDUk6VRvmP6h8sJygJe95",
+ "multisig_a": "7Mdf4FxEpDTfnyLCm3uKgUWZ9WwnDn68Up2zGjSwe8yb",
+ "multisig_b": "CXQrJzFYC1fGbg3i22kDVRguE2yXovN11jf3iHAzyHWj",
+ "single_key": "GSMJippC6F8TZ5RawmmFUEYsdHj762BvADJpm8SoM8zW",
+ "squads": [
+  "5gM7LLDE6omH7RdNCW11HfRFhjNFZHPZqx6mHe3WgbTC"
+ ],
+ "vault_of": {
+  "5gM7LLDE6omH7RdNCW11HfRFhjNFZHPZqx6mHe3WgbTC": "E4GkTMbU6LDJ8mNAjm2YJGmgB62q4HbTu7AZsZToS3US"
+ },
+ "squads_vault": "E4GkTMbU6LDJ8mNAjm2YJGmgB62q4HbTu7AZsZToS3US"
+}

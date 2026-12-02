@@ -1,0 +1,2 @@
+  장면: 제안 #6를 만들기·승인 2명·실행까지 거래 하나로: https://explorer.solana.com/tx/T5sudynmyKEkY8uqKHpXUMCKjFgAzeUDecHyrcJYZDec41i3qG6tUCQ9sZeaocrfRzRgz7doZfRWUTX7CqRd8rR?cluster=devnet
+보냄 완료 16:28:56

@@ -1,0 +1,598 @@
+{
+ "auditor": "independent_subagent",
+ "auditor_note": "2026-12-01 감사. 산출물을 쓰지 않은 general-purpose 서브에이전트 2개(기술 주장 약 75개·문제 26 / 정합·과장 약 300개·문제 30). 원문: LayerZero-v2 endpoint·uln·messagelib-interface·OFT, NTT, Squads v4 lib·execute, Token-2022, LayerZero 메타데이터, Jito 멤풀 중단 보도. 지적은 데이터·코드·원문으로 직접 다시 확인한 뒤 반영(META 구성원 권한, CAKE 받기 한도, 파일 시각, 재연결 로그, 검토 자료 쓰기 시각, 15건 집계)",
+ "verdict_counts": {
+  "fixed": 40,
+  "not_applied": 1,
+  "supported": 9
+ },
+ "numbers": {
+  "file": "점검/data/review_realtime_20261130_numbers.json",
+  "n": 47,
+  "mismatch": 0
+ },
+ "chain_reread": {
+  "verify_reread": {
+   "accounts": 285,
+   "read_now": 285,
+   "unread_now": 0,
+   "differs_from_state": 0,
+   "diff": [],
+   "state_taken_at": "2026-11-30T19:25:18+09:00"
+  },
+  "uln302_lib_pda": {
+   "computed": "2XgGZG4oP29U3w5h4nTk1V2LFHL23zKDPJjs3psGzLKQ",
+   "default_lib_values": {
+    "2XgGZG4oP29U3w5h4nTk1V2LFHL23zKDPJjs3psGzLKQ": 33
+   },
+   "all_match": true
+  },
+  "delegate_key_now": [
+   "BMT",
+   "CAKE",
+   "CARV",
+   "PAXG",
+   "PYBOBO",
+   "PYUSD",
+   "USDG",
+   "WOO"
+  ]
+ },
+ "coverage": [
+  {
+   "target": "squads_history.py",
+   "unit": "실행된 제안",
+   "expected": 112,
+   "read": 112,
+   "failed": 0,
+   "per_multisig": {
+    "2BKH1G": 3,
+    "5Hxbuf": 1,
+    "7AyrFe": 10,
+    "7MTrMJ": 1,
+    "7dmYoo": 10,
+    "8yzfAL": 2,
+    "A86dDw": 2,
+    "BGia6c": 9,
+    "Bins1K": 9,
+    "Bwp3EM": 8,
+    "BxYpch": 2,
+    "C9sTdC": 9,
+    "D9hCYg": 1,
+    "EyP54g": 4,
+    "F7itfP": 2,
+    "FXyzyV": 10,
+    "G97eJF": 10,
+    "GPuMML": 8,
+    "H3vvWh": 3,
+    "HB3boZ": 2,
+    "HrBPcY": 6
+   }
+  },
+  {
+   "target": "squads_history.py relevel",
+   "unit": "제안(139건 창)",
+   "expected": 139,
+   "read": 139,
+   "missing": []
+  },
+  {
+   "target": "read_program_settings.scan_verify",
+   "unit": "LayerZero 받기 경로(소속 확인된 상대 주소)",
+   "owned_peers": 103,
+   "with_chain": 93,
+   "recv_config_paths": 93,
+   "no_chain_by_token": {
+    "CAKE": 10
+   },
+   "oapp_registry": 22,
+   "lz_targets": 22
+  },
+  {
+   "target": "read_program_settings.scan_verify",
+   "unit": "NTT 중계기 상대 주소(토큰별: 관리자 상대 수 / 중계기 상대 수)",
+   "per_token": {
+    "AAVE": [
+     1,
+     1
+    ],
+    "BILL": [
+     1,
+     1
+    ],
+    "BIO": [
+     3,
+     3
+    ],
+    "CHIP": [
+     1,
+     1
+    ],
+    "GEOD": [
+     1,
+     1
+    ],
+    "REZ": [
+     1,
+     1
+    ],
+    "WCT": [
+     3,
+     3
+    ]
+   },
+   "zero_tpeer": []
+  },
+  {
+   "target": "oft_paths.py",
+   "unit": "OFT 설정",
+   "expected": 22,
+   "read": 22,
+   "shape_unknown": {
+    "admin": [
+     "ORDER",
+     "USDS"
+    ],
+    "delegate": [
+     "ORDER",
+     "USDS"
+    ]
+   }
+  },
+  {
+   "target": "recheck_events_20261130.py",
+   "unit": "사건",
+   "expected": 42,
+   "read": 42,
+   "unread": 0,
+   "verdicts": {
+    "발행 합 ≥ 증가(차이는 소각일 수 있음, 소각 미대조)": 9,
+    "미대조(거래 많음)": 12,
+    "일치": 19,
+    "일치(발행 쪽)": 2
+   }
+  },
+  {
+   "target": "squads_ws(메인넷 감시)",
+   "unit": "구독",
+   "expected": 176,
+   "log_176_ok": true,
+   "mints": 99,
+   "token_multisigs": 15,
+   "programs": 37
+  }
+ ],
+ "claims": [
+  {
+   "id": "T1/C10",
+   "auditor_run": "기술·정합",
+   "page": "발표 prewarn·자막 1:28·대시보드·squads_history",
+   "text": "한 거래로 묶이면 어떤 방법으로도 미리 알 수 없다",
+   "type": "과장·단정",
+   "verdict": "fixed",
+   "fix": "공개 체인 데이터로는 미리 알 수 없다(공개 멤풀 없음)"
+  },
+  {
+   "id": "T2/C11",
+   "auditor_run": "기술·정합",
+   "page": "README·대시보드·prewarn",
+   "text": "5분 비교로는 낼 수 없다 / 실시간이면 잡는다",
+   "type": "과장·단정",
+   "verdict": "fixed",
+   "fix": "5분 비교는 그 사이 비교가 돌 때만 잡혀 놓치기 쉽다, 실시간도 보장 없음"
+  },
+  {
+   "id": "T3/T4/C9",
+   "auditor_run": "기술·정합",
+   "page": "README·요약·대시보드·발표 prewarn·live·what·자막",
+   "text": "몇 초 안에 알린다·2초 뒤 경보를 냈다",
+   "type": "근거 부족·과장",
+   "verdict": "fixed",
+   "fix": "감시가 사건을 찍은 시각(2~13초)과 검토 자료 완료(9~21초)를 나눠 적고 알림 끔·메인넷 미측정을 밝힘, 요약.md에 블록 시각·자료 완료 열 추가"
+  },
+  {
+   "id": "T5",
+   "auditor_run": "기술",
+   "page": "대시보드 사전 경보 가능성 META 행",
+   "text": "1명이 한 거래로 만들기·승인·실행 가능",
+   "type": "사실 오류",
+   "verdict": "fixed",
+   "fix": "구성원 권한 비트로 고름: META는 제안·투표 권한 구성원이 함께 서명해야"
+  },
+  {
+   "id": "T6/C24",
+   "auditor_run": "기술·정합",
+   "page": "개선 문서·검토_20261130",
+   "text": "Squads v4는 실행 때 타임락만 확인",
+   "type": "사실 오류",
+   "verdict": "fixed",
+   "fix": "실행 조건은 승인 완료·실행 권한·타임락, 벌리는 장치는 타임락뿐"
+  },
+  {
+   "id": "T7/C18",
+   "auditor_run": "기술·정합",
+   "page": "squads_ws 머리말·서버_운영",
+   "text": "다시 붙기 1~60초",
+   "type": "내부 모순",
+   "verdict": "fixed",
+   "fix": "1~120초"
+  },
+  {
+   "id": "T8/C21",
+   "auditor_run": "기술·정합",
+   "page": "README·요약·개선",
+   "text": "176개 한 번에 1013, 90초 시험",
+   "type": "근거 부족",
+   "verdict": "fixed",
+   "fix": "콘솔 출력을 옮겨 적은 기록임과 원인 미구분을 밝힘(ws_limit_test.txt)"
+  },
+  {
+   "id": "T9/C4",
+   "auditor_run": "기술·정합",
+   "page": "발표 next",
+   "text": "다음 단계: 민트 계정 실시간 구독",
+   "type": "낡은 문장",
+   "verdict": "fixed",
+   "fix": "브릿지 설정·검증 경로 계정 실시간 구독"
+  },
+  {
+   "id": "T10/C2",
+   "auditor_run": "기술·정합",
+   "page": "발표 verify",
+   "text": "숫자 41건 재계산",
+   "type": "사실 오류",
+   "verdict": "fixed",
+   "fix": "숫자 50건(오후)·40건(저녁)"
+  },
+  {
+   "id": "T11/C22",
+   "auditor_run": "기술·정합",
+   "page": "발표 verify",
+   "text": "42건 대조 불일치 0(12건 미대조)",
+   "type": "과장",
+   "verdict": "fixed",
+   "fix": "일치 21(2건 발행 쪽만), 소각 미대조 9, 미대조 12, 불일치 0"
+  },
+  {
+   "id": "T12",
+   "auditor_run": "기술",
+   "page": "발표 dvn",
+   "text": "받기 경로 93개 … 1곳뿐인 경로 0",
+   "type": "범위 미표시",
+   "verdict": "fixed",
+   "fix": "체인 확인된 경로, CAKE 10개 제외를 적음"
+  },
+  {
+   "id": "T13/C15",
+   "auditor_run": "기술·정합",
+   "page": "발표 dvn·대시보드 검증 경로·자막 2:03",
+   "text": "검증자를 바꾸면 위조 메시지로 발행될 수 있다",
+   "type": "해석 표시 누락",
+   "verdict": "fixed",
+   "fix": "공개 소스 기준 해석, 일시정지·받기 한도 단서"
+  },
+  {
+   "id": "T14/C6",
+   "auditor_run": "기술·정합",
+   "page": "검토 자료 7. 한계(템플릿)",
+   "text": "관리자·직접 발행 경로만, 2026-11-21",
+   "type": "낡은 문장",
+   "verdict": "fixed",
+   "fix": "위임자 경로·22개·11-30 반영, 토큰 자료 99개 다시 만듦"
+  },
+  {
+   "id": "T15",
+   "auditor_run": "기술",
+   "page": "via_phrase(CARV)",
+   "text": "위임자·수정 경로에 해석 표시 없음",
+   "type": "해석 표시 누락",
+   "verdict": "fixed",
+   "fix": "관리자·위임자 경로는 해석이라고 붙임"
+  },
+  {
+   "id": "T16/C27",
+   "auditor_run": "기술·정합",
+   "page": "대시보드 최소 서명 주석",
+   "text": "고칠 수 있는 쪽(업그레이드)만",
+   "type": "내부 모순",
+   "verdict": "fixed",
+   "fix": "고치거나 관리하는 쪽(업그레이드·관리자·직접 발행·위임자)"
+  },
+  {
+   "id": "T17/C13",
+   "auditor_run": "기술·정합",
+   "page": "README·대시보드·발표·자막·squads_history",
+   "text": "멀티시그별 최근 10건 창",
+   "type": "근거 부족",
+   "verdict": "fixed",
+   "fix": "마지막 구성 변경 뒤 최근 최대 10건, 닫힌 제안 계정 제외, 한 거래 0건은 닫히지 않은 계정 기준"
+  },
+  {
+   "id": "T18/C24",
+   "auditor_run": "기술·정합",
+   "page": "개선 문서",
+   "text": "PEAQ 12~23초 제안이 엔드포인트 명령",
+   "type": "데이터 불일치",
+   "verdict": "fixed",
+   "fix": "9건 중 5건, #37은 107초"
+  },
+  {
+   "id": "T19/C21",
+   "auditor_run": "기술·정합",
+   "page": "개선 문서",
+   "text": "25개 구독 0.7초",
+   "type": "근거 부족",
+   "verdict": "fixed",
+   "fix": "문장 뺌"
+  },
+  {
+   "id": "T20",
+   "auditor_run": "기술",
+   "page": "README 한계",
+   "text": "23개 타임락 없음, 2개(META·PEAQ) 1/1",
+   "type": "오독 소지",
+   "verdict": "fixed",
+   "fix": "23개 중 META·PEAQ 2개 1/1, 2개는 24시간 타임락"
+  },
+  {
+   "id": "T21",
+   "auditor_run": "기술",
+   "page": "README·요약·발표 limits",
+   "text": "끝 상태 비교 한계 미기재",
+   "type": "근거 부족",
+   "verdict": "fixed",
+   "fix": "끝 상태만 비교, 검증 경로는 실시간 아님, 한 거래 안 바꿨다 되돌리면 설정 비교로는 안 보임"
+  },
+  {
+   "id": "T22",
+   "auditor_run": "기술",
+   "page": "발표 limits",
+   "text": "실시간 구독 한계 없음",
+   "type": "과장 가능성",
+   "verdict": "fixed",
+   "fix": "공개 웹소켓 끊김·놓침, 그때는 5분 비교"
+  },
+  {
+   "id": "T23/C16",
+   "auditor_run": "기술·정합",
+   "page": "monitor 머리말·--no-ws 도움말·squads_ws·README",
+   "text": "Squads 구독만 적음",
+   "type": "낡은 문장",
+   "verdict": "fixed",
+   "fix": "176개 구독 설명으로 고치고, Squads 목록이 비어도 민트 구독은 켜지게 코드 고침"
+  },
+  {
+   "id": "T24",
+   "auditor_run": "기술",
+   "page": "README",
+   "text": "거래가 확정되면",
+   "type": "용어",
+   "verdict": "fixed",
+   "fix": "confirmed 단계에 오르면"
+  },
+  {
+   "id": "T25",
+   "auditor_run": "기술",
+   "page": "개선 문서·squads_ws",
+   "text": "내장 멀티시그 서명자·기준이 바뀔 때",
+   "type": "근거 부족",
+   "verdict": "fixed",
+   "fix": "SPL 내장 멀티시그는 만든 뒤 바뀌지 않아 사실상 닫힘·이상만 잡는다"
+  },
+  {
+   "id": "T26",
+   "auditor_run": "기술",
+   "page": "발표 what",
+   "text": "실시간 대상과 검증 경로가 섞임",
+   "type": "표현",
+   "verdict": "fixed",
+   "fix": "(브릿지 설정·검증 경로는 5분)"
+  },
+  {
+   "id": "C1",
+   "auditor_run": "정합",
+   "page": "발표 dvn",
+   "text": "받기 검증자·라이브러리 변경 12건",
+   "type": "분류 오류",
+   "verdict": "fixed",
+   "fix": "15건(감시 OFT 것 12건)"
+  },
+  {
+   "id": "C3/C25",
+   "auditor_run": "정합",
+   "page": "발표 how·기획_결정",
+   "text": "검증 경로 285개",
+   "type": "분류 오류",
+   "verdict": "fixed",
+   "fix": "검증 경로 계정 285개"
+  },
+  {
+   "id": "C5",
+   "auditor_run": "정합",
+   "page": "사건 검토 자료 5절(report.py related_txs)",
+   "text": "직전 비교 전 거래를 「이번 사건 거래」로 붙임",
+   "type": "내부 모순·사실 오류",
+   "verdict": "fixed",
+   "fix": "코드: since 뒤 거래만 붙이고 앞은 「직전 비교 전」, Squads 제안 사건은 민트 거래를 붙이지 않고 실시간 알림의 거래 서명을 실음. 이미 만든 사건 자료 38개 표시 고침(14건 직전 비교 전, 4건 Squads)"
+  },
+  {
+   "id": "C7",
+   "auditor_run": "정합",
+   "page": "토큰·사건 자료 꼬리말",
+   "text": "Squads 구성·프로그램 식별 2026-11-20 저장값",
+   "type": "낡은 문장",
+   "verdict": "fixed",
+   "fix": "2026-11-21 저장 파일, OFT 관리자·위임자 2026-11-30"
+  },
+  {
+   "id": "C8",
+   "auditor_run": "정합",
+   "page": "토큰 자료 제4조④ 메모",
+   "text": "멀티시그·Squads 변화는 기록만",
+   "type": "내부 모순",
+   "verdict": "fixed",
+   "fix": "Squads 제안 사전 경보 자료·중간 이상 알림을 적음"
+  },
+  {
+   "id": "C12",
+   "auditor_run": "정합",
+   "page": "자막 1:41",
+   "text": "민트 구독으로 3초 만에 잡았다",
+   "type": "유리한 값만",
+   "verdict": "fixed",
+   "fix": "권한 이전 3초, 50% 발행 13초"
+  },
+  {
+   "id": "C14",
+   "auditor_run": "정합",
+   "page": "README·발표 메모·자막",
+   "text": "지금 18건",
+   "type": "시점 누락",
+   "verdict": "fixed",
+   "fix": "2026-11-30 18:43 비교 기준(12-01 07:46에도 같음), 자막은 비교 시각을 붙임"
+  },
+  {
+   "id": "C17",
+   "auditor_run": "정합",
+   "page": "README 폴더 목록",
+   "text": "oft_paths.py 없음, 출처 조회에 CCIP 없음",
+   "type": "누락",
+   "verdict": "fixed",
+   "fix": "추가"
+  },
+  {
+   "id": "C19",
+   "auditor_run": "정합",
+   "page": "서버_운영",
+   "text": "5분마다 RPC 몇 번, 민트 사건만 자료",
+   "type": "낡은 문장",
+   "verdict": "fixed",
+   "fix": "읽는 범위·15초 안팎·사전 경보 자료 반영"
+  },
+  {
+   "id": "C20",
+   "auditor_run": "정합",
+   "page": "서버_운영",
+   "text": "새 가상환경 확인",
+   "type": "근거 부족",
+   "verdict": "fixed",
+   "fix": "실시간 구독·websockets 전의 확인이고 그 뒤 다시 확인하지 않았다고 밝힘"
+  },
+  {
+   "id": "C23",
+   "auditor_run": "정합",
+   "page": "조사/검토_20261130.md",
+   "text": "그 뒤 바뀐 한계 문장",
+   "type": "낡은 문장",
+   "verdict": "fixed",
+   "fix": "맨 위에 이후 보완 안내"
+  },
+  {
+   "id": "C26",
+   "auditor_run": "정합",
+   "page": "monitor 사건 문구·report 한계",
+   "text": "비교 간격 안에 올라와 바로 끝남",
+   "type": "낡은 문장",
+   "verdict": "fixed",
+   "fix": "직전 확인 뒤 올라와 바로 끝남, 한 거래·알림 놓침으로 고침"
+  },
+  {
+   "id": "C28",
+   "auditor_run": "정합",
+   "page": "README·대시보드·개선",
+   "text": "공급 1% 넘게",
+   "type": "표현",
+   "verdict": "fixed",
+   "fix": "1% 이상"
+  },
+  {
+   "id": "C29",
+   "auditor_run": "정합",
+   "page": "대시보드 숨긴 빈 상태 문장",
+   "text": "그 뒤로는 감시를 돌리지 않았다",
+   "type": "사실 오류",
+   "verdict": "fixed",
+   "fix": "감시가 멈춘 동안의 변화는 … 로 바꿈"
+  },
+  {
+   "id": "C30a",
+   "auditor_run": "정합",
+   "page": "README 102",
+   "text": "--no-alert면 .env의 SOLANA_RPC_URL이 안 읽힘",
+   "type": "누락",
+   "verdict": "fixed",
+   "fix": "주의 한 줄"
+  },
+  {
+   "id": "C30b",
+   "auditor_run": "정합",
+   "page": "발표 cover·end",
+   "text": "[발표자 이름]·[GitHub 주소]·[대시보드 주소] 자리표시자",
+   "type": "제출 전 할 일",
+   "verdict": "not_applied",
+   "fix": "사용자 입력이 필요해 그대로 둠"
+  },
+  {
+   "id": "S1",
+   "text": "LayerZero-v2 endpoint·ULN 계정 구조와 씨앗(OAppRegistry, ReceiveConfig, ReceiveLibraryConfig), get_config 합치기 규칙, 위임자 권한(set_config·set_receive_library·skip·nilify·burn·clear, init_*)",
+   "type": "묶음 확인",
+   "verdict": "supported"
+  },
+  {
+   "id": "S2",
+   "text": "ULN verify의 dvn은 아무 서명자, commit_verification은 설정 검증자 확인만 셈(위임자 경로 해석의 근거, README·대시보드·자료는 해석 표시)",
+   "type": "묶음 확인",
+   "verdict": "supported"
+  },
+  {
+   "id": "S3",
+   "text": "SetConfigParams 바이트 위치와 종류 1·2·3, Squads 명령 이름·로그 형식, SQ_EXEC·SQ_DIRECT",
+   "type": "묶음 확인",
+   "verdict": "supported"
+  },
+  {
+   "id": "S4",
+   "text": "NTT TransceiverPeer·RegisteredTransceiver 구조와 receive_message 검사",
+   "type": "묶음 확인",
+   "verdict": "supported"
+  },
+  {
+   "id": "S5",
+   "text": "타임락 24시간 2개·없음 23개·1/1 2개, 지난 실행 112/112·5분 안 14·1분 안 10·최단 12초·한 거래 0",
+   "type": "묶음 확인",
+   "verdict": "supported"
+  },
+  {
+   "id": "S6",
+   "text": "구독 176개(60·60·56), 비교 사이 최소 10초, 실시간 비교를 부르는 조건",
+   "type": "묶음 확인",
+   "verdict": "supported"
+  },
+  {
+   "id": "S7",
+   "text": "검증 경로 계정 285개(해독 실패 0), 93개 경로 모두 ULN302, 위임자 키 하나 8개, CAKE·CARV·PYBOBO 관리자 Squads 3명 승인",
+   "type": "묶음 확인",
+   "verdict": "supported"
+  },
+  {
+   "id": "S8",
+   "text": "최소 서명 1명 13개(새로 1명이 된 토큰은 모두 기본 체인이 솔라나가 아님, 45개 숫자 상자 그대로)",
+   "type": "묶음 확인",
+   "verdict": "supported"
+  },
+  {
+   "id": "S9",
+   "text": "사건 재조회 42건 판정, 브릿지 출처 시험 기록 파일, 개인 작업 규칙(소속 기관 이름·서명 0건)",
+   "type": "묶음 확인",
+   "verdict": "supported"
+  }
+ ],
+ "not_checked": [
+  "Wormhole·CCIP 원문 일부, DAXA 원본 PDF",
+  "배포된 프로그램이 공개 소스와 같은지",
+  "메인넷 실시간 지연(실시간으로 잡은 메인넷 사례 없음)",
+  "LayerZero 공유 프로그램에서 eid 목록(187개) 밖 상대 주소 수(RPC 없이 확인 못 함)",
+  "토큰 자료 99개 중 감사자가 직접 읽은 것은 7개(같은 양식에서 생성)",
+  "영상 화면은 감사자가 보지 않음(작성자가 프레임 대조)"
+ ]
+}

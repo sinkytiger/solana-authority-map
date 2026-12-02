@@ -1,0 +1,1421 @@
+{
+ "checks": [
+  {
+   "check": "알림 수",
+   "got": 2275,
+   "want": 2275,
+   "ok": true,
+   "source": "trace.jsonl note 줄 / analysis.json"
+  },
+  {
+   "check": "blockTime 못 읽은 알림",
+   "got": 0,
+   "want": 0,
+   "ok": true,
+   "source": "blocktime_cache.json"
+  },
+  {
+   "check": "지연 p50",
+   "got": 0.474,
+   "want": 0.474,
+   "ok": true,
+   "source": "따로 계산 / analysis.json"
+  },
+  {
+   "check": "지연 p90",
+   "got": 0.924,
+   "want": 0.924,
+   "ok": true,
+   "source": "따로 계산 / analysis.json"
+  },
+  {
+   "check": "지연 p99",
+   "got": 1.281,
+   "want": 1.281,
+   "ok": true,
+   "source": "따로 계산 / analysis.json"
+  },
+  {
+   "check": "지연 최대",
+   "got": 3.008,
+   "want": 3.008,
+   "ok": true,
+   "source": "따로 계산 / analysis.json"
+  },
+  {
+   "check": "2초 이내 비율(소수 셋째)",
+   "got": 0.999,
+   "want": 0.999,
+   "ok": true,
+   "source": "따로 계산"
+  },
+  {
+   "check": "음수 지연 수",
+   "got": 200,
+   "want": 200,
+   "ok": true,
+   "source": "따로 계산"
+  },
+  {
+   "check": "슬롯 뒤처짐 최대",
+   "got": 6,
+   "want": 6,
+   "ok": true,
+   "source": "따로 계산"
+  },
+  {
+   "check": "처리 최대(초, 반올림)",
+   "got": 106,
+   "want": 106,
+   "ok": true,
+   "source": "따로 계산"
+  },
+  {
+   "check": "주기 비교 최대(초, 소수 첫째)",
+   "got": 21.3,
+   "want": 21.3,
+   "ok": true,
+   "source": "따로 계산"
+  },
+  {
+   "check": "측정 창",
+   "got": "08:13~12:12",
+   "want": "08:13~12:12",
+   "ok": true,
+   "source": "trace.jsonl 첫·끝 줄"
+  },
+  {
+   "check": "측정 시간(시간, 반올림)",
+   "got": 4,
+   "want": 4,
+   "ok": true,
+   "source": "trace.jsonl"
+  },
+  {
+   "check": "Squads 알림 수(메인넷 측정 중)",
+   "got": 0,
+   "want": 0,
+   "ok": true,
+   "source": "trace.jsonl"
+  },
+  {
+   "check": "반올림 표기",
+   "got": [
+    "0.5",
+    "1.3",
+    "3.0"
+   ],
+   "want": [
+    "0.5",
+    "1.3",
+    "3.0"
+   ],
+   "ok": true,
+   "source": "따로 계산"
+  },
+  {
+   "check": "README 지연 문장",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "README.md"
+  },
+  {
+   "check": "README 106초",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "README.md"
+  },
+  {
+   "check": "발표 live 지연",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "발표\\초안_20261125\\project\\slides\\live.html"
+  },
+  {
+   "check": "발표 live 자료",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "발표\\초안_20261125\\project\\slides\\live.html"
+  },
+  {
+   "check": "발표 prewarn 메모 지연",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "발표\\초안_20261125\\project\\slides\\prewarn.html"
+  },
+  {
+   "check": "대시보드 지연 문장",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "대시보드\\index.html"
+  },
+  {
+   "check": "devnet 블록부터 감시 기록(초)",
+   "got": {
+    "01_to_squads.txt": 4,
+    "02_propose.txt": 7,
+    "03_approve1.txt": 4,
+    "04_approve2.txt": 7,
+    "05_execute.txt": 5,
+    "06_back.txt": 3
+   },
+   "want": {
+    "01_to_squads.txt": 4,
+    "02_propose.txt": 7,
+    "03_approve1.txt": 4,
+    "04_approve2.txt": 7,
+    "05_execute.txt": 5,
+    "06_back.txt": 3
+   },
+   "ok": true,
+   "source": "block_times.json / monitor.log"
+  },
+  {
+   "check": "치명 사전 경보 줄(2명 → 1명)",
+   "got": 2,
+   "want": 2,
+   "ok": true,
+   "source": "monitor.log"
+  },
+  {
+   "check": "발표 prewarn 카드 7초",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "발표\\초안_20261125\\project\\slides\\prewarn.html"
+  },
+  {
+   "check": "README devnet 7초",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "README.md"
+  },
+  {
+   "check": "미리보기 대상 제안 수",
+   "got": 15,
+   "want": 15,
+   "ok": true,
+   "source": "impact_check_20261201.json(읽는 범위를 1번부터로 넓힌 뒤, CHZ #26 더해짐)"
+  },
+  {
+   "check": "HOME 앞뒤",
+   "got": [
+    [
+     5,
+     4
+    ]
+   ],
+   "want": [
+    [
+     5,
+     4
+    ]
+   ],
+   "ok": true,
+   "source": "impact_check"
+  },
+  {
+   "check": "HOME 구성 변화",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "impact_check"
+  },
+  {
+   "check": "최소 서명이 바뀌는 메인넷 제안",
+   "got": 4,
+   "want": 4,
+   "ok": true,
+   "source": "impact_check"
+  },
+  {
+   "check": "SOON 미리보기(제안 번호, 앞뒤)",
+   "got": [
+    [
+     6,
+     [
+      [
+       3,
+       1
+      ]
+     ]
+    ],
+    [
+     7,
+     [
+      [
+       3,
+       1
+      ]
+     ]
+    ],
+    [
+     8,
+     [
+      [
+       3,
+       1
+      ]
+     ]
+    ]
+   ],
+   "want": [
+    [
+     6,
+     [
+      [
+       3,
+       1
+      ]
+     ]
+    ],
+    [
+     7,
+     [
+      [
+       3,
+       1
+      ]
+     ]
+    ],
+    [
+     8,
+     [
+      [
+       3,
+       1
+      ]
+     ]
+    ]
+   ],
+   "ok": true,
+   "source": "impact_check"
+  },
+  {
+   "check": "SOON 제안 내용(위임자·관리자 → 같은 개인 키)",
+   "got": [
+    [
+     [
+      "lz_delegate",
+      "oft_admin"
+     ],
+     [
+      "lz_delegate",
+      "oft_admin"
+     ],
+     [
+      "lz_delegate",
+      "oft_admin"
+     ]
+    ],
+    1,
+    true
+   ],
+   "want": [
+    [
+     [
+      "lz_delegate",
+      "oft_admin"
+     ],
+     [
+      "lz_delegate",
+      "oft_admin"
+     ],
+     [
+      "lz_delegate",
+      "oft_admin"
+     ]
+    ],
+    1,
+    true
+   ],
+   "ok": true,
+   "source": "monitor_state.json effects"
+  },
+  {
+   "check": "SOON 제안 상태(투표 중, 승인 0, 거부 1, 시작일)",
+   "got": [
+    [
+     "Active",
+     0,
+     1,
+     "2025-12-30"
+    ]
+   ],
+   "want": [
+    [
+     "Active",
+     0,
+     1,
+     "2025-12-30"
+    ]
+   ],
+   "ok": true,
+   "source": "monitor_state.json"
+  },
+  {
+   "check": "SOON 위임자 명령 계정 순서(state)",
+   "got": [
+    [
+     false
+    ],
+    [
+     false
+    ],
+    [
+     false
+    ]
+   ],
+   "want": [
+    [
+     false
+    ],
+    [
+     false
+    ],
+    [
+     false
+    ]
+   ],
+   "ok": true,
+   "source": "monitor_state.json effects(read_proposals.lz_delegate_accounts)"
+  },
+  {
+   "check": "SOON 미리보기 실패 표시·치명 아님",
+   "got": [
+    [
+     6,
+     true,
+     false
+    ],
+    [
+     7,
+     true,
+     false
+    ],
+    [
+     8,
+     true,
+     false
+    ]
+   ],
+   "want": [
+    [
+     6,
+     true,
+     false
+    ],
+    [
+     7,
+     true,
+     false
+    ],
+    [
+     8,
+     true,
+     false
+    ]
+   ],
+   "ok": true,
+   "source": "impact_check"
+  },
+  {
+   "check": "미리보기 치명 제안 수(메인넷 진행 중)",
+   "got": 0,
+   "want": 0,
+   "ok": true,
+   "source": "impact_check"
+  },
+  {
+   "check": "발표 prewarn 메모 SOON",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "발표\\초안_20261125\\project\\slides\\prewarn.html"
+  },
+  {
+   "check": "대시보드 SOON 줄",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "대시보드\\index.html"
+  },
+  {
+   "check": "대시보드 실행 전 제안 등급(높음, 중간)",
+   "got": [
+    16,
+    29,
+    0
+   ],
+   "want": [
+    16,
+    29,
+    0
+   ],
+   "ok": true,
+   "source": "대시보드 index.html(읽는 범위 넓힌 뒤)"
+  },
+  {
+   "check": "대시보드 SOON 상태 칸 거부",
+   "got": 4,
+   "want": 4,
+   "ok": true,
+   "source": "대시보드 index.html(SOON #5~#8)"
+  },
+  {
+   "check": "SOON #9(같은 변경) 실행·승인·시각·계정 순서",
+   "got": [
+    "Executed",
+    3,
+    "2026-01-04 22:37",
+    [
+     true
+    ]
+   ],
+   "want": [
+    "Executed",
+    3,
+    "2026-01-04 22:37",
+    [
+     true
+    ]
+   ],
+   "ok": true,
+   "source": "메인넷 Squads 제안 #9"
+  },
+  {
+   "check": "SOON 지금 OFT 관리자·위임자 = Squads 금고",
+   "got": [
+    "Au79Zagcxq7gvZVZYLwiqf5EEj5fd99W4pNYkgfejqLP",
+    "Au79Zagcxq7gvZVZYLwiqf5EEj5fd99W4pNYkgfejqLP"
+   ],
+   "want": [
+    "Au79Zagcxq7gvZVZYLwiqf5EEj5fd99W4pNYkgfejqLP",
+    "Au79Zagcxq7gvZVZYLwiqf5EEj5fd99W4pNYkgfejqLP"
+   ],
+   "ok": true,
+   "source": "메인넷 OFTStore·OApp 등록 계정"
+  },
+  {
+   "check": "SOON 금고 = H3vv 멀티시그 금고 0",
+   "got": "Au79Zagcxq7gvZVZYLwiqf5EEj5fd99W4pNYkgfejqLP",
+   "want": "Au79Zagcxq7gvZVZYLwiqf5EEj5fd99W4pNYkgfejqLP",
+   "ok": true,
+   "source": "Squads 금고 PDA"
+  },
+  {
+   "check": "HOME 제안 상태·승인·투표 시작일",
+   "got": [
+    "Active",
+    4,
+    "2026-03-10"
+   ],
+   "want": [
+    "Active",
+    4,
+    "2026-03-10"
+   ],
+   "ok": true,
+   "source": "monitor_state.json"
+  },
+  {
+   "check": "발표 prewarn 메모 HOME",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "발표\\초안_20261125\\project\\slides\\prewarn.html"
+  },
+  {
+   "check": "받기 검증자 설정 해독",
+   "got": [
+    11,
+    11,
+    4,
+    5,
+    0
+   ],
+   "want": [
+    11,
+    11,
+    4,
+    5,
+    0
+   ],
+   "ok": true,
+   "source": "impact_check"
+  },
+  {
+   "check": "발표 verify 해독",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "발표\\초안_20261125\\project\\slides\\verify.html"
+  },
+  {
+   "check": "상장 종목(CoinGecko 연결)",
+   "got": 493,
+   "want": 493,
+   "ok": true,
+   "source": "listing_chains_20261201.json"
+  },
+  {
+   "check": "솔라나 주소(SOL 자체 포함) / 토큰",
+   "got": [
+    100,
+    99
+   ],
+   "want": [
+    100,
+    99
+   ],
+   "ok": true,
+   "source": "listing_chains / mints.json"
+  },
+  {
+   "check": "EVM·이더리움",
+   "got": [
+    367,
+    284
+   ],
+   "want": [
+    367,
+    284
+   ],
+   "ok": true,
+   "source": "listing_chains"
+  },
+  {
+   "check": "발표 biz 크기",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "발표\\초안_20261125\\project\\slides\\biz.html"
+  },
+  {
+   "check": "발표 biz DAXA",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "발표\\초안_20261125\\project\\slides\\biz.html"
+  },
+  {
+   "check": "시험 수(모두 통과)",
+   "got": 130,
+   "want": 130,
+   "ok": true,
+   "source": "python -m unittest test_monitor(비밀값 가림 5개는 다른 작업, OFT 관리자 2개·SOON 감사 2개·실행 가능성 7개·감사 반영 2개·서버 다시 붙기 1개·라이브 상태 2개 추가)"
+  },
+  {
+   "check": "발표 verify 시험 수",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "발표\\초안_20261125\\project\\slides\\verify.html"
+  },
+  {
+   "check": "진행 중 높음·중간 제안(대시보드 표)",
+   "got": 45,
+   "want": 45,
+   "ok": true,
+   "source": "대시보드 index.html(읽는 범위 넓힌 뒤)"
+  },
+  {
+   "check": "영상 자막: 민트 계정 알림 2,275건이 블록보…",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "v7.srt"
+  },
+  {
+   "check": "영상 자막: 7초 뒤 감시가 제안을 풀고, 실행되…",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "v7.srt"
+  },
+  {
+   "check": "영상 자막: 최소 서명이 5명에서 4명이 됩니다…",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "v7.srt"
+  },
+  {
+   "check": "영상 자막: 높음·중간 제안 45건 중 15건은 …",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "v7.srt"
+  },
+  {
+   "check": "영상 자막: 3초 뒤 「사전 경보 없이 실행됨」을…",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "v7.srt"
+  },
+  {
+   "check": "영상 자막: SOON 제안 3건은 내용대로면 최소…",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "v7.srt"
+  },
+  {
+   "check": "영상 자막: 권한 이전은 4초, 50% 추가 발행…",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "v7.srt"
+  },
+  {
+   "check": "영상 자막: Squads 알림의 메인넷 지연은 아…",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "v7.srt"
+  },
+  {
+   "check": "영상 길이 3분 이내",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "v7.srt 마지막 시각"
+  },
+  {
+   "check": "실시간이 부른 비교: 블록부터 기록까지(초)",
+   "got": [
+    17,
+    17
+   ],
+   "want": [
+    17,
+    17
+   ],
+   "ok": true,
+   "source": "trace.jsonl / blocktime_cache"
+  },
+  {
+   "check": "발표 live 17초",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "발표\\초안_20261125\\project\\slides\\live.html"
+  },
+  {
+   "check": "오래 기다린 묶음(30초 넘음, 초)",
+   "got": [
+    73,
+    86,
+    106
+   ],
+   "want": [
+    73,
+    86,
+    106
+   ],
+   "ok": true,
+   "source": "trace.jsonl handled"
+  },
+  {
+   "check": "개선 문서 73·86·106",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "조사\\개선_20261201_미리보기_지연.md"
+  },
+  {
+   "check": "주기 비교 최소·중앙값(초)",
+   "got": [
+    12,
+    15
+   ],
+   "want": [
+    12,
+    15
+   ],
+   "ok": true,
+   "source": "trace.jsonl full"
+  },
+  {
+   "check": "요약 12~21초",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "점검\\data\\rt_latency_20261201\\요약.md"
+  },
+  {
+   "check": "11-30 블록 기준(한 거래 경보·권한, 권한 이전, 50% 발행, 제안, 승인 완료)",
+   "got": [
+    3,
+    6,
+    4,
+    14,
+    3,
+    3
+   ],
+   "want": [
+    3,
+    6,
+    4,
+    14,
+    3,
+    3
+   ],
+   "ok": true,
+   "source": "realtime_20261130 요약.md 블록 시각 / 로그"
+  },
+  {
+   "check": "발표 prewarn 한 거래 3초",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "발표\\초안_20261125\\project\\slides\\prewarn.html"
+  },
+  {
+   "check": "devnet 요약 11-30 3초",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "점검\\data\\realtime_20261201\\요약.md"
+  },
+  {
+   "check": "필수 검증자 1곳 경로",
+   "got": [
+    [
+     [
+      "ZAMA"
+     ],
+     "이더리움",
+     3
+    ]
+   ],
+   "want": [
+    [
+     [
+      "ZAMA"
+     ],
+     "이더리움",
+     3
+    ]
+   ],
+   "ok": true,
+   "source": "monitor_state 검증 경로"
+  },
+  {
+   "check": "필요 검증자 1곳 경로 수",
+   "got": 0,
+   "want": 0,
+   "ok": true,
+   "source": "monitor_state 검증 경로"
+  },
+  {
+   "check": "발표 prewarn 기준 시각(대시보드 비교 시각)",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "발표\\초안_20261125\\project\\slides\\prewarn.html"
+  },
+  {
+   "check": "README 기준 시각(대시보드 비교 시각)",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "README.md"
+  },
+  {
+   "check": "README 실패 제안 문장",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "README.md"
+  },
+  {
+   "check": "발표 limits 모의 실행",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "발표\\초안_20261125\\project\\slides\\limits.html"
+  },
+  {
+   "check": "영상 v7 기준 시각 = 대시보드 비교 시각",
+   "got": "18:01",
+   "want": "18:01",
+   "ok": true,
+   "source": "v7.srt / 대시보드"
+  },
+  {
+   "check": "실행 가능성 대상(실행될 수 있는 높음·중간)",
+   "got": 45,
+   "want": 45,
+   "ok": true,
+   "source": "exec_check_20261201.json"
+  },
+  {
+   "check": "읽은 범위(거래 번호 합, 무효라 뺀 수, 진행 중 전체, 무효지만 실행 가능)",
+   "got": [
+    2201,
+    146,
+    95,
+    14
+   ],
+   "want": [
+    2201,
+    146,
+    95,
+    14
+   ],
+   "ok": true,
+   "source": "exec_check read"
+  },
+  {
+   "check": "높음·중간",
+   "got": [
+    16,
+    29
+   ],
+   "want": [
+    16,
+    29
+   ],
+   "ok": true,
+   "source": "exec_check"
+  },
+  {
+   "check": "무효 아닌 것·전에 읽던 18건이 모두 들어 있음·새로 찾은 것(높음)",
+   "got": [
+    31,
+    true,
+    13,
+    [
+     "7dmYoo#26"
+    ]
+   ],
+   "want": [
+    31,
+    true,
+    13,
+    [
+     "7dmYoo#26"
+    ]
+   ],
+   "ok": true,
+   "source": "exec_check / 12-01 16:58 감시 목록"
+  },
+  {
+   "check": "CHZ #26(승인, 승인 기준, 시작일, 필요 검증자, 모의 실행)",
+   "got": [
+    1,
+    2,
+    "2026-07-10",
+    [
+     2
+    ],
+    true
+   ],
+   "want": [
+    1,
+    2,
+    "2026-07-10",
+    [
+     2
+    ],
+    true
+   ],
+   "ok": true,
+   "source": "exec_check / monitor_state"
+  },
+  {
+   "check": "무효지만 실행 가능 14건의 모의 실행 실패 수",
+   "got": 14,
+   "want": 14,
+   "ok": true,
+   "source": "exec_check"
+  },
+  {
+   "check": "종류(금고·구성·배치)",
+   "got": [
+    20,
+    11,
+    14
+   ],
+   "want": [
+    20,
+    11,
+    14
+   ],
+   "ok": true,
+   "source": "exec_check"
+  },
+  {
+   "check": "모의 실행 성공·실패·못 함",
+   "got": [
+    5,
+    28,
+    1
+   ],
+   "want": [
+    5,
+    28,
+    1
+   ],
+   "ok": true,
+   "source": "exec_check"
+  },
+  {
+   "check": "실패 제안과 오류(이름 붙인 5건)",
+   "got": [
+    [
+     "2BKH1G",
+     10,
+     "명령 1번째 Custom 2006(ConstraintSeeds, 계정 peer)"
+    ],
+    [
+     "H3vvWh",
+     5,
+     "명령 1번째 Custom 0(만들 계정이 이미 있음)"
+    ],
+    [
+     "H3vvWh",
+     6,
+     "명령 1번째 Custom 2012(ConstraintAddress)"
+    ],
+    [
+     "H3vvWh",
+     7,
+     "명령 1번째 Custom 2012(ConstraintAddress)"
+    ],
+    [
+     "H3vvWh",
+     8,
+     "명령 1번째 Custom 2012(ConstraintAddress)"
+    ]
+   ],
+   "want": [
+    [
+     "2BKH1G",
+     10,
+     "명령 1번째 Custom 2006(ConstraintSeeds, 계정 peer)"
+    ],
+    [
+     "H3vvWh",
+     5,
+     "명령 1번째 Custom 0(만들 계정이 이미 있음)"
+    ],
+    [
+     "H3vvWh",
+     6,
+     "명령 1번째 Custom 2012(ConstraintAddress)"
+    ],
+    [
+     "H3vvWh",
+     7,
+     "명령 1번째 Custom 2012(ConstraintAddress)"
+    ],
+    [
+     "H3vvWh",
+     8,
+     "명령 1번째 Custom 2012(ConstraintAddress)"
+    ]
+   ],
+   "ok": true,
+   "source": "exec_check"
+  },
+  {
+   "check": "구성 변경 Squads 실행 검사 통과",
+   "got": 11,
+   "want": 11,
+   "ok": true,
+   "source": "exec_check"
+  },
+  {
+   "check": "감시 주기 결과와 같은 제안 수",
+   "got": 45,
+   "want": 45,
+   "ok": true,
+   "source": "monitor_state.json / exec_check"
+  },
+  {
+   "check": "다른 제안을 무효로 만드는 구성 변경 수·건수 분포",
+   "got": [
+    10,
+    [
+     0,
+     1,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     3,
+     3,
+     3
+    ]
+   ],
+   "want": [
+    10,
+    [
+     0,
+     1,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     3,
+     3,
+     3
+    ]
+   ],
+   "ok": true,
+   "source": "monitor_state.json(따로 셈)"
+  },
+  {
+   "check": "무효로 만드는 건수 = exec_check",
+   "got": {
+    "8yzfAL#5": 0,
+    "BQsDWk#100": 3,
+    "BQsDWk#101": 3,
+    "BQsDWk#102": 3,
+    "F7itfP#21": 2,
+    "F7itfP#22": 2,
+    "F7itfP#23": 2,
+    "GPuMML#59": 1,
+    "HB3boZ#3": 2,
+    "HB3boZ#4": 2,
+    "HB3boZ#5": 2
+   },
+   "want": {
+    "8yzfAL#5": 0,
+    "BQsDWk#100": 3,
+    "BQsDWk#101": 3,
+    "BQsDWk#102": 3,
+    "F7itfP#21": 2,
+    "F7itfP#22": 2,
+    "F7itfP#23": 2,
+    "GPuMML#59": 1,
+    "HB3boZ#3": 2,
+    "HB3boZ#4": 2,
+    "HB3boZ#5": 2
+   },
+   "ok": true,
+   "source": "따로 셈 / exec_check"
+  },
+  {
+   "check": "CPOOL #10 peer 자리 = 금고(첫 서명자), 맞는 peer와 다름",
+   "got": [
+    true,
+    true,
+    30101
+   ],
+   "want": [
+    true,
+    true,
+    30101
+   ],
+   "ok": true,
+   "source": "메인넷 거래 계정 따로 해독(eid 30101 = 이더리움)"
+  },
+  {
+   "check": "SOON 키로 넘김·되돌림·초",
+   "got": [
+    "2026-01-04 22:37:34",
+    "2026-01-05 17:02:49",
+    66315
+   ],
+   "want": [
+    "2026-01-04 22:37:34",
+    "2026-01-05 17:02:49",
+    66315
+   ],
+   "ok": true,
+   "source": "soon_key_20261201.json"
+  },
+  {
+   "check": "SOON 키 기간(시간·분)",
+   "got": [
+    18,
+    25
+   ],
+   "want": [
+    18,
+    25
+   ],
+   "ok": true,
+   "source": "따로 계산"
+  },
+  {
+   "check": "SOON 키가 보낸 거래(경로 설정·되돌림)",
+   "got": [
+    8,
+    7,
+    1
+   ],
+   "want": [
+    8,
+    7,
+    1
+   ],
+   "ok": true,
+   "source": "메인넷 거래 다시 읽음"
+  },
+  {
+   "check": "eid 30367 이름",
+   "got": "hyperliquid",
+   "want": "hyperliquid",
+   "ok": true,
+   "source": "lz_eids_20261130.json"
+  },
+  {
+   "check": "devnet: 승인 전 모의 실행 성공·대조 일치·실제 실행 = B·실행 뒤 다시 모의 실행 실패·되돌림",
+   "got": [
+    true,
+    {
+     "checked": 1,
+     "same": 1,
+     "diff": []
+    },
+    true,
+    false,
+    true
+   ],
+   "want": [
+    true,
+    {
+     "checked": 1,
+     "same": 1,
+     "diff": []
+    },
+    true,
+    false,
+    true
+   ],
+   "ok": true,
+   "source": "sim_devnet_20261201.json / demo/watch.json"
+  },
+  {
+   "check": "Squads 원문 근거 문구",
+   "got": [
+    true,
+    true,
+    true,
+    true,
+    4,
+    true
+   ],
+   "want": [
+    true,
+    true,
+    true,
+    true,
+    4,
+    true
+   ],
+   "ok": true,
+   "source": "Squads v4 3a39735 원문"
+  },
+  {
+   "check": "README: 금고·배치 34건 가운데 모의 실행 성공 5…",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "README.md"
+  },
+  {
+   "check": "README: SOON 4건(OFT 위임자 명령의 계정 순…",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "README.md"
+  },
+  {
+   "check": "README: 구성 변경 11건은 Squads 실행 검사를…",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "README.md"
+  },
+  {
+   "check": "README: 감시 Squads 25개의 거래 번호 2,2…",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "README.md"
+  },
+  {
+   "check": "README: 높음·중간은 45건(높음 16·중간 29)…",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "README.md"
+  },
+  {
+   "check": "README: 무효라 승인·실행될 수 없는 146건은 뺌…",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "README.md"
+  },
+  {
+   "check": "README: 그중 14건은 무효가 되기 전에 승인 완료돼…",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "README.md"
+  },
+  {
+   "check": "README: 31건은 무효가 아닙니다…",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "README.md"
+  },
+  {
+   "check": "README: 전에 놓친 것은 무효가 아닌 13건(높음 1…",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "README.md"
+  },
+  {
+   "check": "README: 2026-07-10부터 승인 1/2…",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "README.md"
+  },
+  {
+   "check": "README: 무효지만 실행할 수 있는 14건은 모두 지금…",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "README.md"
+  },
+  {
+   "check": "README: devnet 시험 1건(발행 권한 이전)에서…",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "README.md"
+  },
+  {
+   "check": "README: 2026-01-04 22:37 Squads …",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "README.md"
+  },
+  {
+   "check": "README: (약 18시간 25분)…",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "README.md"
+  },
+  {
+   "check": "README: LayerZero eid 30367(hype…",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "README.md"
+  },
+  {
+   "check": "README: 실행 가능성(18:01 비교…",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "README.md"
+  },
+  {
+   "check": "README: Squads v4 원문(main 3a3973…",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "README.md"
+  },
+  {
+   "check": "발표 prewarn: 2026-01-04 22시 37분 다…",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "발표\\초안_20261125\\project\\slides\\prewarn.html"
+  },
+  {
+   "check": "발표 prewarn: 약 18시간 동안 권한 지도 기준 S…",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "발표\\초안_20261125\\project\\slides\\prewarn.html"
+  },
+  {
+   "check": "발표 prewarn: 무효가 되기 전에 승인 완료돼 지금도…",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "발표\\초안_20261125\\project\\slides\\prewarn.html"
+  },
+  {
+   "check": "발표 prewarn: 처음에는 최근 번호만 읽어 18건이었…",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "발표\\초안_20261125\\project\\slides\\prewarn.html"
+  },
+  {
+   "check": "발표 prewarn: 계산할 수 있는 변경이 든 15건은 …",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "발표\\초안_20261125\\project\\slides\\prewarn.html"
+  },
+  {
+   "check": "발표 prewarn: 금고·배치 34건 중 28건은 지금 …",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "발표\\초안_20261125\\project\\slides\\prewarn.html"
+  },
+  {
+   "check": "발표 prewarn: devnet 시험 1건(발행 권한 이…",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "발표\\초안_20261125\\project\\slides\\prewarn.html"
+  },
+  {
+   "check": "대시보드 실행 가능성 줄(모의 실행·실행 검사·무효로 만듦·무효지만 실행 가능)",
+   "got": [
+    33,
+    11,
+    10,
+    14
+   ],
+   "want": [
+    33,
+    11,
+    10,
+    14
+   ],
+   "ok": true,
+   "source": "대시보드 index.html(표 줄만)"
+  },
+  {
+   "check": "발표 verify의 12/1 저녁 숫자 건수 = 이 검토 건수",
+   "got": 125,
+   "want": 125,
+   "ok": true,
+   "source": "verify.html / 이 파일"
+  }
+ ],
+ "n": 125,
+ "mismatch": 0
+}

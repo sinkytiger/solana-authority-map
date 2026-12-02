@@ -1,0 +1,479 @@
+{
+ "checked_at": "2026-11-30T14:53:21",
+ "n": 50,
+ "mismatch": 0,
+ "rows": [
+  {
+   "where": "README·발표 noise·대시보드",
+   "claim": "브릿지 발행 구조 토큰 33개",
+   "expected": 33,
+   "actual": 33,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "where": "README",
+   "claim": "브릿지 종류별 LayerZero OFT 12",
+   "expected": 12,
+   "actual": 12,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "where": "README",
+   "claim": "브릿지 종류별 Wormhole 토큰 브릿지 11",
+   "expected": 11,
+   "actual": 11,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "where": "README",
+   "claim": "브릿지 종류별 Wormhole NTT 7",
+   "expected": 7,
+   "actual": 7,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "where": "README",
+   "claim": "브릿지 종류별 Chainlink CCIP 3",
+   "expected": 3,
+   "actual": 3,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "where": "README·대시보드",
+   "claim": "OFT 직접 발행 주소가 있어 제외한 토큰 ENA·USDE",
+   "expected": [
+    "ENA",
+    "USDE"
+   ],
+   "actual": [
+    "ENA",
+    "USDE"
+   ],
+   "ok": true,
+   "note": ""
+  },
+  {
+   "where": "README",
+   "claim": "deBridge(SD)는 브릿지로 보지 않음",
+   "expected": true,
+   "actual": true,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "where": "발표 noise·영상·README",
+   "claim": "치명·높음 27건",
+   "expected": 27,
+   "actual": 27,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "where": "발표 noise·영상",
+   "claim": "그중 공급 증가 25건",
+   "expected": 25,
+   "actual": 25,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "where": "발표 noise",
+   "claim": "권한 보유자 변경 2건(USDG·PYUSD)",
+   "expected": [
+    "PYUSD",
+    "USDG"
+   ],
+   "actual": [
+    "PYUSD",
+    "USDG"
+   ],
+   "ok": true,
+   "note": ""
+  },
+  {
+   "where": "발표·README·영상",
+   "claim": "지금 기준 중간 19건",
+   "expected": 19,
+   "actual": 19,
+   "ok": true,
+   "note": "브릿지 판정 토큰이고 발행 권한 변경 기록이 없는 공급 증가"
+  },
+  {
+   "where": "발표 noise",
+   "claim": "남는 치명·높음 8건",
+   "expected": 8,
+   "actual": 8,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "where": "발표 noise foot",
+   "claim": "감시 기록 시작 2026-11-20 16:41",
+   "expected": "2026-11-20T16:41",
+   "actual": "2026-11-20T16:41",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "where": "README·발표 verify",
+   "claim": "감시 Squads 25개",
+   "expected": 25,
+   "actual": 25,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "where": "README·발표 verify",
+   "claim": "메인넷 최근 제안 139건 해독",
+   "expected": 139,
+   "actual": 139,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "where": "README·발표 prewarn·영상",
+   "claim": "진행 중 권한 관련 제안 17건(11시대)",
+   "expected": 17,
+   "actual": 17,
+   "ok": true,
+   "note": "검토 시각 상태 기준(2026-11-30T14:48)"
+  },
+  {
+   "where": "README·발표 prewarn",
+   "claim": "ORCA 발행 권한 Squads 5/9",
+   "expected": "5/9",
+   "actual": "5/9",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "where": "README·발표 prewarn",
+   "claim": "ORCA 구성원 교체 제안 3건",
+   "expected": 3,
+   "actual": 3,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "where": "README·발표 prewarn",
+   "claim": "ORCA 제안 내용 4명 제거·3명 추가",
+   "expected": true,
+   "actual": true,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "where": "README·발표 prewarn",
+   "claim": "ORCA 제안 승인 0/5",
+   "expected": true,
+   "actual": true,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "where": "README",
+   "claim": "ORCA 제안 2026-11-27부터",
+   "expected": true,
+   "actual": true,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "where": "README·발표 prewarn·영상",
+   "claim": "진행 중 제안 17건(스캔 파일 기준)",
+   "expected": 17,
+   "actual": 17,
+   "ok": true,
+   "note": "scan 2026-11-30T10:56"
+  },
+  {
+   "where": "README·발표 prewarn·대시보드",
+   "claim": "높음 15·중간 2",
+   "expected": [
+    15,
+    2
+   ],
+   "actual": [
+    15,
+    2
+   ],
+   "ok": true,
+   "note": ""
+  },
+  {
+   "where": "README·발표 verify",
+   "claim": "139건 중 1건은 제안 계정 없이 거래 계정만",
+   "expected": 1,
+   "actual": 1,
+   "ok": true,
+   "note": "proposal 칸은 PDA 주소라 늘 있음, 계정 없음은 status로 표시"
+  },
+  {
+   "where": "README·발표 prewarn",
+   "claim": "감시 Squads 25개 중 23개 타임락 없음",
+   "expected": 23,
+   "actual": 23,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "where": "README",
+   "claim": "1/1 Squads 2개(HrBPcY META 발행, G97eJF PEAQ 업그레이드)",
+   "expected": [
+    "G97eJF",
+    "HrBPcY"
+   ],
+   "actual": [
+    "G97eJF",
+    "HrBPcY"
+   ],
+   "ok": true,
+   "note": ""
+  },
+  {
+   "where": "README·발표 noise·영상",
+   "claim": "APE 출처 LayerZero, 이더리움, 필수 검증자 3곳",
+   "expected": [
+    "확인",
+    "이더리움",
+    3
+   ],
+   "actual": [
+    "확인",
+    "이더리움",
+    3
+   ],
+   "ok": true,
+   "note": ""
+  },
+  {
+   "where": "README·발표 noise",
+   "claim": "AAVE·AGI 출처 Wormholescan 이더리움",
+   "expected": [
+    "이더리움",
+    "이더리움"
+   ],
+   "actual": [
+    "이더리움",
+    "이더리움"
+   ],
+   "ok": true,
+   "note": ""
+  },
+  {
+   "where": "README·발표 noise·영상",
+   "claim": "LINK 출처 CCIP API 이더리움 4,800개",
+   "expected": [
+    "확인",
+    "이더리움",
+    4800.0
+   ],
+   "actual": [
+    "확인",
+    "이더리움",
+    4800.0
+   ],
+   "ok": true,
+   "note": ""
+  },
+  {
+   "where": "발표 prewarn·demo·영상",
+   "claim": "devnet 11:32:06 [높음] 사건",
+   "expected": true,
+   "actual": true,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "where": "발표 prewarn·demo·영상",
+   "claim": "devnet 11:33:26 [높음] 사건",
+   "expected": true,
+   "actual": true,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "where": "발표 prewarn·demo·영상",
+   "claim": "devnet 11:34:13 [치명] 사건",
+   "expected": true,
+   "actual": true,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "where": "발표 prewarn·demo·영상",
+   "claim": "devnet 11:32:49 [정보] 사건",
+   "expected": true,
+   "actual": true,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "where": "발표 demo 메모",
+   "claim": "제안 전송 11:31:55",
+   "expected": "11:31:55",
+   "actual": "11:31:55",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "where": "발표 demo 메모",
+   "claim": "실행 거래 11:33:43 전송",
+   "expected": "11:33:43",
+   "actual": "11:33:43",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "where": "발표 demo 메모",
+   "claim": "실행보다 1분 37초 먼저(11:32:06 경보)",
+   "expected": 97,
+   "actual": 97,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "where": "README·대시보드",
+   "claim": "브릿지 설정 32개",
+   "expected": 32,
+   "actual": 32,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "where": "README",
+   "claim": "LayerZero OFT 22(OFTStore 19+OftConfig 3)",
+   "expected": 22,
+   "actual": 22,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "where": "README",
+   "claim": "Wormhole NTT 7",
+   "expected": 7,
+   "actual": 7,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "where": "README",
+   "claim": "CCIP 풀 3",
+   "expected": 3,
+   "actual": 3,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "where": "README·대시보드",
+   "claim": "상대 체인 주소 계정 382개",
+   "expected": 382,
+   "actual": 382,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "where": "README·대시보드",
+   "claim": "감시 대상 설정 것으로 확인 114개",
+   "expected": 114,
+   "actual": 114,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "where": "README·대시보드",
+   "claim": "체인까지 주소 재계산 확인 104개",
+   "expected": 104,
+   "actual": 104,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "where": "README",
+   "claim": "32개 모두 해독",
+   "expected": 32,
+   "actual": 32,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "where": "README",
+   "claim": "계정 속 민트가 그 토큰과 같음 32개",
+   "expected": 32,
+   "actual": 32,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "where": "README·발표 prewarn·대시보드",
+   "claim": "관리자 키 하나 BMT·GEOD·PAXG·PYUSD·USDG·WOO",
+   "expected": [
+    "BMT",
+    "GEOD",
+    "PAXG",
+    "PYUSD",
+    "USDG",
+    "WOO"
+   ],
+   "actual": [
+    "BMT",
+    "GEOD",
+    "PAXG",
+    "PYUSD",
+    "USDG",
+    "WOO"
+   ],
+   "ok": true,
+   "note": ""
+  },
+  {
+   "where": "README·기획",
+   "claim": "LayerZero eid 187개",
+   "expected": 187,
+   "actual": 187,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "where": "README·기획",
+   "claim": "Wormhole 체인 85개",
+   "expected": 85,
+   "actual": 85,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "where": "README",
+   "claim": "프로그램 37개·업그레이드 Squads 16개(11-27)",
+   "expected": [
+    37,
+    16
+   ],
+   "actual": [
+    37,
+    16
+   ],
+   "ok": true,
+   "note": ""
+  },
+  {
+   "where": "README·발표 numbers·영상",
+   "claim": "상장 토큰 99개·기본 체인 솔라나 45개",
+   "expected": [
+    99,
+    45
+   ],
+   "actual": [
+    99,
+    45
+   ],
+   "ok": true,
+   "note": ""
+  }
+ ]
+}

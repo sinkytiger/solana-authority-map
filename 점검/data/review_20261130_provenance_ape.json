@@ -1,0 +1,21 @@
+{
+ "method": "LayerZero Scan",
+ "increase": 69600000000000,
+ "checked_at": "2026-11-30T14:19:13+09:00",
+ "status": "확인",
+ "minted": 69600000000000,
+ "traced": 69600000000000,
+ "partial": false,
+ "txs": [
+  {
+   "sig": "3Qd6ToFRrnTxhvpGfm7dZFnwjWm6GsHMoU1EF1u8Uq3sE31Pve29xc9rh4Q6GwPu314QMUvGDx86HEf7aQJwvuUJ",
+   "amount": 69600000000000,
+   "time": 1795940854,
+   "found": true,
+   "src": "이더리움",
+   "src_tx": "0x216224b32c188daf16ccc08f107d5c6a37c61e2b67b037ce9b01b85e2ea71ad7",
+   "status": "DELIVERED",
+   "dvn": 3
+  }
+ ]
+}

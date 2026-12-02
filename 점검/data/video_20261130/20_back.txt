@@ -1,0 +1,4 @@
+  되돌리기: 발행 권한 → A(3/5): https://explorer.solana.com/tx/4BwWJE1VQy9UsUvUjDsX5cvBQLLNpFcTxXs6A9uYQA5DtFHyYjj82B3wkeDw7XR2JAZrWwSM6ft9RCEABrh4pTaW?cluster=devnet
+DEMO 토큰 5ZKvJDK6ALKEAVEFP1snw7nMN1zxMS4hUwJfKt1Q8rH2
+  발행 권한 멀티시그 A(3/5) / 동결 권한 멀티시그 A(3/5)
+  Squads 멀티시그 5gM7LLDE6omH7RdNCW11HfRFhjNFZHPZqx6mHe3WgbTC 마지막 거래 번호 1

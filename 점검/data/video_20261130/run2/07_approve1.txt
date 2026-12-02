@@ -1,0 +1,1 @@
+  장면: signer1 승인(제안 #2, 1/2): https://explorer.solana.com/tx/5en3zyqLVxKhxNLKFx4ecTFT7jfzhZGj6QHk496skgSoWZZwu3s7U9Ptt82XqmLCsY4jqG6qLRmkre3CBW7uQaoT?cluster=devnet

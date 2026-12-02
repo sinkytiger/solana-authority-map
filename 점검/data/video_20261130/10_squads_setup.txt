@@ -1,0 +1,3 @@
+  Squads 멀티시그(2/3) 만들기: https://explorer.solana.com/tx/2vg6F4R2RRRhgwmF8pVSBzB671zfDrRp91BN8JxdtFeBE8KN8VHhAr8ArcNPSsePj9fFcZ8HnZ82gPM6i2Zff8JT?cluster=devnet
+  멀티시그 5gM7LLDE6omH7RdNCW11HfRFhjNFZHPZqx6mHe3WgbTC
+  금고 E4GkTMbU6LDJ8mNAjm2YJGmgB62q4HbTu7AZsZToS3US
