@@ -631,63 +631,63 @@
    "got": true,
    "want": true,
    "ok": true,
-   "source": "v7.srt"
+   "source": "v8.srt"
   },
   {
    "check": "영상 자막: 7초 뒤 감시가 제안을 풀고, 실행되…",
    "got": true,
    "want": true,
    "ok": true,
-   "source": "v7.srt"
+   "source": "v8.srt"
   },
   {
    "check": "영상 자막: 최소 서명이 5명에서 4명이 됩니다…",
    "got": true,
    "want": true,
    "ok": true,
-   "source": "v7.srt"
+   "source": "v8.srt"
   },
   {
    "check": "영상 자막: 높음·중간 제안 45건 중 15건은 …",
    "got": true,
    "want": true,
    "ok": true,
-   "source": "v7.srt"
+   "source": "v8.srt"
   },
   {
    "check": "영상 자막: 3초 뒤 「사전 경보 없이 실행됨」을…",
    "got": true,
    "want": true,
    "ok": true,
-   "source": "v7.srt"
+   "source": "v8.srt"
   },
   {
    "check": "영상 자막: SOON 제안 3건은 내용대로면 최소…",
    "got": true,
    "want": true,
    "ok": true,
-   "source": "v7.srt"
+   "source": "v8.srt"
   },
   {
    "check": "영상 자막: 권한 이전은 4초, 50% 추가 발행…",
    "got": true,
    "want": true,
    "ok": true,
-   "source": "v7.srt"
+   "source": "v8.srt"
   },
   {
-   "check": "영상 자막: Squads 알림의 메인넷 지연은 아…",
+   "check": "영상 자막: 12월 2일 새벽에는 메인넷 Squa…",
    "got": true,
    "want": true,
    "ok": true,
-   "source": "v7.srt"
+   "source": "v8.srt"
   },
   {
    "check": "영상 길이 3분 이내",
    "got": true,
    "want": true,
    "ok": true,
-   "source": "v7.srt 마지막 시각"
+   "source": "v8.srt 마지막 시각"
   },
   {
    "check": "실시간이 부른 비교: 블록부터 기록까지(초)",
@@ -845,11 +845,11 @@
    "source": "발표\\초안_20261125\\project\\slides\\limits.html"
   },
   {
-   "check": "영상 v7 기준 시각 = 대시보드 비교 시각",
+   "check": "영상 v8 기준 시각 = 대시보드 비교 시각",
    "got": "18:01",
    "want": "18:01",
    "ok": true,
-   "source": "v7.srt / 대시보드"
+   "source": "v8.srt / 대시보드"
   },
   {
    "check": "실행 가능성 대상(실행될 수 있는 높음·중간)",
@@ -1409,13 +1409,90 @@
    "source": "대시보드 index.html(표 줄만)"
   },
   {
-   "check": "발표 verify의 12/1 저녁 숫자 건수 = 이 검토 건수",
-   "got": 125,
-   "want": 125,
+   "check": "Squads 포착: 거래 성공·슬롯·블록 시각",
+   "got": [
+    true,
+    476227462,
+    1796141314
+   ],
+   "want": [
+    true,
+    476227462,
+    1796141314
+   ],
+   "ok": true,
+   "source": "메인넷 getTransaction / squads_mainnet_20261202.json"
+  },
+  {
+   "check": "Squads 포착: 알림 = 블록 뒤 초(소수 둘째)",
+   "got": 2.14,
+   "want": 2.14,
+   "ok": true,
+   "source": "trace.jsonl note / 체인 블록 시각"
+  },
+  {
+   "check": "Squads 포착: 기록 = 블록 뒤 초",
+   "got": [
+    true,
+    5
+   ],
+   "want": [
+    true,
+    5
+   ],
+   "ok": true,
+   "source": "monitor_loop.log / 체인 블록 시각"
+  },
+  {
+   "check": "Squads 포착: 기록 줄 다음이 제안 #192 사전 경보(정보)",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "monitor_loop.log"
+  },
+  {
+   "check": "Squads 포착: 실시간 줄의 거래·Squads 명령",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "monitor_loop.log"
+  },
+  {
+   "check": "README Squads 포착: 메인넷 Squads 제안 1건은 블록…",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "README.md"
+  },
+  {
+   "check": "README Squads 포착: 감시는 블록(01:08:34) 2.1…",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "README.md"
+  },
+  {
+   "check": "발표 prewarn Squads 포착",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "발표\\초안_20261125\\project\\slides\\prewarn.html"
+  },
+  {
+   "check": "대시보드 방법 문장(Squads 포착)",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "build_dashboard.squads_mainnet_text"
+  },
+  {
+   "check": "발표 verify의 12/2 숫자 건수 = 이 검토 건수",
+   "got": 134,
+   "want": 134,
    "ok": true,
    "source": "verify.html / 이 파일"
   }
  ],
- "n": 125,
+ "n": 134,
  "mismatch": 0
 }

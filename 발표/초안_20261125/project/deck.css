@@ -1,88 +1,139 @@
-/* 개인 양식: 초록 강조 하나(#1F6B4A), 연한 초록 바탕(#EAF4EE), 회색 단계. 글꼴 Noto Sans KR 한 가족.
-   글자 크기 5단계: 120 / 56 / 32 / 28 / 24 */
+/* 디자인 시안(2026-12-07): 짙은 남색 바탕 + 하늘색 강조. 사용자가 보여 준 캔바 「Cyber Security」 양식의 느낌을 옮겼다
+   (사진 소재는 쓰지 않고 점 격자·빛 번짐은 CSS로 그림). 글꼴: 한글 Noto Sans KR, 라틴 머리말·큰 숫자 Exo 2.
+   글자 크기 5단계는 그대로: 120 / 56 / 32 / 28 / 24 */
 section {
-  --green: #1F6B4A;
-  --green-soft: #EAF4EE;
-  --ink: #262626;
-  --ink-2: #595959;
-  --rule: #D9D9D9;
-  --paper: #FBFBF8;
-  --on-green: #F4FAF6;
-  background: var(--paper);
+  --cyan: #2FD4F5;
+  --blue: #1E6BFF;
+  --ink: #EEF4FF;
+  --ink-2: #AFC2E3;
+  --panel: rgba(14, 40, 96, 0.62);
+  --panel-line: rgba(47, 212, 245, 0.28);
+  --rule: rgba(140, 180, 255, 0.22);
+  --on-accent: #F2F8FF;
+  background:
+    radial-gradient(1100px 700px at 105% -10%, rgba(30, 107, 255, 0.30), transparent 62%),
+    radial-gradient(800px 520px at -8% 112%, rgba(47, 212, 245, 0.14), transparent 60%),
+    linear-gradient(160deg, #08193D 0%, #050D22 100%);
   color: var(--ink);
   font-family: 'Noto Sans KR', Arial, sans-serif;
   padding: 128px 128px 160px;
   counter-increment: page;
   word-break: keep-all;
+  isolation: isolate;
+}
+/* 바탕 점 격자(오른쪽 위로 갈수록 보임) */
+section::before {
+  content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
+  background-image: radial-gradient(rgba(120, 190, 255, 0.22) 1.6px, transparent 2.2px);
+  background-size: 36px 36px;
+  -webkit-mask-image: radial-gradient(1000px 640px at 100% 0%, #000 0%, transparent 75%);
+  mask-image: radial-gradient(1000px 640px at 100% 0%, #000 0%, transparent 75%);
+}
+/* 오른쪽 위 모서리 하늘색 막대 */
+section::after {
+  content: ""; position: absolute; right: 0; top: 0; width: 16px; height: 240px; z-index: -1;
+  background: linear-gradient(180deg, var(--cyan), rgba(47, 212, 245, 0));
 }
 
-/* 머리: 위 초록 줄 + 작은 머리말 */
-.topline { position: absolute; left: 0; top: 0; width: 1920px; height: 12px; background: var(--green); }
-.eyebrow { font-size: 24px; font-weight: 700; color: var(--green); letter-spacing: 0.02em; }
-.title { font-size: 56px; font-weight: 700; line-height: 1.25; margin-top: 12px; color: var(--ink); }
+/* 머리: 위 가는 빛줄 + 머리말 + 세로 막대 달린 제목 */
+.topline { position: absolute; left: 0; top: 0; width: 1920px; height: 6px;
+  background: linear-gradient(90deg, var(--cyan) 0%, var(--blue) 35%, rgba(30, 107, 255, 0) 70%); }
+.eyebrow { font-family: 'Exo 2', 'Noto Sans KR', sans-serif; font-size: 24px; font-weight: 700; color: var(--cyan);
+  letter-spacing: 0.08em; text-transform: uppercase; }
+.title { font-size: 56px; font-weight: 800; line-height: 1.25; margin-top: 16px; color: #FFFFFF;
+  border-left: 10px solid var(--cyan); padding-left: 30px; margin-left: -40px; }
 .lead { font-size: 32px; line-height: 1.5; color: var(--ink-2); margin-top: 24px; }
 
 /* 꼬리: 자료 출처와 쪽 번호 */
-.foot { position: absolute; left: 128px; bottom: 64px; width: 1480px; font-size: 24px; color: var(--ink-2); }
-.pg { position: absolute; right: 128px; bottom: 64px; width: 80px; font-size: 24px; color: var(--ink-2); text-align: right; }
-.pg::after { content: counter(page); }
+.foot { position: absolute; left: 128px; bottom: 64px; width: 1480px; font-size: 24px; color: #7F93B8; }
+.pg { position: absolute; right: 128px; bottom: 64px; width: 80px; font-family: 'Exo 2', sans-serif; font-weight: 700;
+  font-size: 24px; color: var(--cyan); text-align: right; }
+.pg::after { content: counter(page, decimal-leading-zero); }
 
-/* 상자: 왼쪽 초록 세로줄 + 연한 초록 바탕, 모서리 4px */
-.cards { display: flex; gap: 32px; margin-top: 64px; }
-.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; margin-top: 48px; }
-.card { flex: 1; background: var(--green-soft); border-left: 6px solid var(--green); border-radius: 4px; padding: 44px 48px; }
-.card .k { font-size: 28px; font-weight: 700; color: var(--green); }
-.card h3 { font-size: 32px; font-weight: 700; line-height: 1.35; margin-top: 8px; color: var(--ink); }
+/* 상자: 반투명 남색 판 + 왼쪽 하늘색 막대 */
+.cards { display: flex; gap: 32px; margin-top: 48px; }
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; margin-top: 40px; }
+.card { flex: 1; background: var(--panel); border: 1px solid var(--panel-line); border-left: 6px solid var(--cyan);
+  border-radius: 4px; padding: 40px 44px; box-shadow: 0 18px 48px rgba(0, 0, 0, 0.28); }
+.card .k { font-size: 28px; font-weight: 700; color: var(--cyan); }
+.card h3 { font-size: 32px; font-weight: 700; line-height: 1.35; margin-top: 8px; color: #FFFFFF; }
 .card .body { font-size: 32px; line-height: 1.5; color: var(--ink-2); margin-top: 20px; }
-.grid2 .card .body { font-size: 28px; line-height: 1.55; }
+.grid2 .card { padding: 32px 44px; }
+.grid2 .card .body { font-size: 28px; line-height: 1.55; margin-top: 14px; }
 .card .small { font-size: 28px; line-height: 1.5; color: var(--ink-2); margin-top: 16px; }
 
 /* 한 줄 결론 */
-.says { font-size: 32px; font-weight: 700; color: var(--green); margin-top: 64px; line-height: 1.45; }
+.says { font-size: 32px; font-weight: 700; color: var(--cyan); margin-top: 64px; line-height: 1.45; }
 
-/* 큰 숫자 */
+/* 큰 숫자: Exo 2, 하늘색 빛 */
 .nums { display: flex; gap: 32px; margin-top: 56px; }
-.num { flex: 1; border-top: 4px solid var(--green); padding-top: 24px; }
-.num .v { font-size: 120px; font-weight: 700; line-height: 1; color: var(--green); }
+.num { flex: 1; border-top: 4px solid var(--cyan); padding-top: 24px; }
+.num .v { font-family: 'Exo 2', 'Noto Sans KR', sans-serif; font-size: 120px; font-weight: 800; line-height: 1; color: var(--cyan);
+  text-shadow: 0 0 32px rgba(47, 212, 245, 0.45); }
 .num .vrow { display: flex; align-items: flex-end; gap: 12px; }
-.num .u { font-size: 56px; font-weight: 700; color: var(--green); line-height: 1.2; }
+.num .u { font-family: 'Exo 2', 'Noto Sans KR', sans-serif; font-size: 56px; font-weight: 700; color: var(--ink-2); line-height: 1.2; }
 .num .l { font-size: 28px; line-height: 1.4; color: var(--ink); margin-top: 16px; }
 
-/* 표: 머리는 초록 글자 + 연한 초록 바탕 */
-.tbl { width: 1664px; margin-top: 48px; font-size: 28px; color: var(--ink); line-height: 1.45; }
-.tbl td, .tbl th { padding: 22px 24px; }
+/* 표: 머리는 하늘색 글자 + 옅은 하늘색 바탕, 줄은 옅은 파랑 */
+.tbl { width: 1664px; margin-top: 48px; font-size: 28px; color: var(--ink); line-height: 1.45;
+  border-collapse: collapse !important; border: 0 !important; }
+.tbl td, .tbl th { padding: 22px 24px; border: 0 !important; border-bottom: 1px solid var(--rule) !important; }
 .tbl.dense { font-size: 26px; }
 .tbl.dense td, .tbl.dense th { padding: 16px 20px; }
-.tbl thead tr { background: var(--green-soft); }
-.tbl th { color: var(--green); font-weight: 700; text-align: left; }
+.tbl thead tr { background: rgba(47, 212, 245, 0.12); }
+.tbl th { color: var(--cyan); font-weight: 700; text-align: left; border-bottom: 2px solid var(--cyan) !important; }
+.tbl tbody tr:nth-child(even) { background: rgba(255, 255, 255, 0.03); }
 
 /* 흐름 상자 */
 .flow { display: flex; align-items: stretch; gap: 16px; margin-top: 72px; }
-.step { flex: 1; background: var(--green-soft); border-top: 6px solid var(--green); border-radius: 4px; padding: 36px 28px; }
-.step .k { font-size: 24px; font-weight: 700; color: var(--green); }
-.step h3 { font-size: 32px; font-weight: 700; margin-top: 8px; color: var(--ink); }
+.step { flex: 1; background: var(--panel); border: 1px solid var(--panel-line); border-top: 6px solid var(--cyan);
+  border-radius: 4px; padding: 36px 28px; }
+.step .k { font-family: 'Exo 2', 'Noto Sans KR', sans-serif; font-size: 24px; font-weight: 700; color: var(--cyan); letter-spacing: 0.06em; }
+.step h3 { font-size: 32px; font-weight: 700; margin-top: 8px; color: #FFFFFF; }
 .step .body { font-size: 28px; line-height: 1.5; color: var(--ink-2); margin-top: 16px; }
-.arrow { width: 32px; height: 16px; align-self: center; background: var(--green); }
+.arrow { width: 32px; height: 16px; align-self: center; background: var(--cyan);
+  clip-path: polygon(0 30%, 60% 30%, 60% 0, 100% 50%, 60% 100%, 60% 70%, 0 70%); }
 
-/* 화면 사진 */
-.shot { border: 1px solid var(--rule); border-radius: 4px; background: #FFFFFF; }
+/* 화면 사진: 하늘색 테두리 빛 */
+.shot { border: 2px solid rgba(47, 212, 245, 0.55); border-radius: 4px; background: #FFFFFF;
+  box-shadow: 0 0 0 8px rgba(47, 212, 245, 0.08), 0 24px 60px rgba(0, 0, 0, 0.45); }
 
 /* 점 목록 */
 .list { font-size: 32px; line-height: 1.5; color: var(--ink); margin-top: 48px; padding-left: 44px; }
 .list li { margin-top: 32px; }
+.list li::marker { color: var(--cyan); }
 
-/* 초록 강조 쪽 */
-section.accent { background: var(--green); color: var(--on-green); }
-section.accent .eyebrow { color: var(--on-green); }
-section.accent .title { color: var(--on-green); }
-section.accent .lead { color: var(--on-green); }
-section.accent .foot, section.accent .pg { color: var(--on-green); }
+/* 강조 쪽: 밝은 파랑 그러데이션 */
+section.accent {
+  background:
+    radial-gradient(1200px 800px at 100% 0%, rgba(47, 212, 245, 0.30), transparent 60%),
+    linear-gradient(135deg, #0B3A9C 0%, #08215A 55%, #061433 100%);
+  color: var(--on-accent);
+}
+section.accent .eyebrow { color: var(--cyan); }
+section.accent .title { color: #FFFFFF; }
+section.accent .lead { color: #D6E4FF; }
+section.accent .foot { color: #A9C1EA; }
+section.accent .card, section.accent .step { background: rgba(6, 20, 51, 0.55); }
 
-/* 표지 */
-.cover-band { position: absolute; left: 0; top: 0; width: 1920px; height: 48px; background: var(--green); }
-.cover-title { font-size: 120px; font-weight: 700; line-height: 1.1; color: var(--ink); margin-top: 200px; }
-.cover-sub { font-size: 56px; font-weight: 500; line-height: 1.3; color: var(--ink); margin-top: 32px; }
-.cover-meta { font-size: 28px; color: var(--ink-2); margin-top: 72px; line-height: 1.6; }
+/* 표지: 원근 점 바닥 + 큰 제목 */
+.cover-band { position: absolute; left: -25%; right: -25%; bottom: 0; height: 58%; z-index: -1; pointer-events: none;
+  background-image: radial-gradient(circle, rgba(47, 212, 245, 1) 2.6px, rgba(30, 107, 255, 0.45) 3.8px, transparent 4.8px);
+  background-size: 30px 30px;
+  transform: perspective(520px) rotateX(58deg); transform-origin: 50% 100%;
+  -webkit-mask-image: linear-gradient(to top, #000 0%, rgba(0, 0, 0, 0.85) 30%, transparent 96%);
+  mask-image: linear-gradient(to top, #000 0%, rgba(0, 0, 0, 0.85) 30%, transparent 96%); }
+.cover-net { position: absolute; right: -60px; top: 110px; width: 900px; height: 756px; z-index: -1; pointer-events: none; opacity: 0.95; }
+#cover { background:
+    radial-gradient(900px 420px at 50% 100%, rgba(47, 212, 245, 0.25), transparent 70%),
+    radial-gradient(1100px 700px at 100% 0%, rgba(30, 107, 255, 0.35), transparent 62%),
+    linear-gradient(180deg, #050D22 0%, #08193D 100%); }
+#cover::before { display: none; }
+.cover-title { font-size: 120px; font-weight: 900; line-height: 1.1; color: #FFFFFF; margin-top: 150px;
+  text-shadow: 0 0 40px rgba(47, 212, 245, 0.35); }
+.cover-sub { font-size: 56px; font-weight: 500; line-height: 1.3; color: var(--ink); margin-top: 32px;
+  border-left: 10px solid var(--cyan); padding-left: 30px; margin-left: -40px; }
+.cover-meta { font-size: 28px; color: var(--ink-2); margin-top: 64px; line-height: 1.6; }
 
 /* 도착할 때 상자가 차례로 떠오름 */
 @keyframes rise { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: translateY(0); } }

@@ -950,7 +950,17 @@ def rt_mainnet_text():
     return (f"메인넷 측정(2026-12-01 {start}~{end}, 알림 끔): 민트 계정 알림 {l['n']:,}건이 블록 시각보다 중앙값 {l['p50']:.1f}초, "
             f"99%는 {l['p99']:.1f}초 안에, 가장 늦은 것은 {l['max']:.1f}초 뒤에 왔다(블록 시각은 초 단위 추정값이라 1초 안쪽은 가려 읽는다). "
             f"다만 전체 비교가 도는 동안 온 알림은 비교가 끝날 때까지 기다려, 처리까지 최대 {h['max']:.0f}초 걸린 때가 있다"
-            "(한 시간마다 하는 상대 주소 다시 찾기와 겹친 경우, 이 일은 측정 뒤 따로 돌게 고쳤다). 이 시간에 Squads 제안 거래는 없어 Squads 알림 지연은 메인넷에서 재지 못했다")
+            "(한 시간마다 하는 상대 주소 다시 찾기와 겹친 경우, 이 일은 측정 뒤 따로 돌게 고쳤다). " + squads_mainnet_text())
+
+
+def squads_mainnet_text():
+    """메인넷 Squads 실시간 포착(2026-12-02 01:08, rt_latency_20261201b/squads_mainnet_20261202.json). 없으면 '재지 못했다'."""
+    s = load("rt_latency_20261201b/squads_mainnet_20261202.json", None)
+    if not s:
+        return "이 시간에 Squads 제안 거래는 없어 Squads 알림 지연은 메인넷에서 재지 못했다"
+    return (f"이 시간에 Squads 제안 거래는 없었다. 그 뒤 {s['block_time_kst'][:16]} {s['holder']}에 새 제안(#{s['proposal']})이 올라왔을 때 "
+            f"블록 {s['note_after_block_s']:.1f}초 뒤 알림을 받아 {s['logged_after_block_s']}초 뒤 사전 경보를 기록했다"
+            "(1건, 블록 시각은 초 단위 추정값)")
 
 
 def prewarn_table():

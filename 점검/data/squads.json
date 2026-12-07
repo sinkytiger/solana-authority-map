@@ -1,7 +1,47 @@
 {
  "2LoNg8b8wYneseTQ4FYEVQxSJWp12tsLE799oUdYPDHB": {
-  "status": "squads_거래_없음",
-  "n_sigs": 25
+  "status": "squads_확인",
+  "multisig": "4ZgdJx4KHZiGfBkj2MM3gRZAGV3vz9JWhoabs1GRQwaS",
+  "vault_index": 0,
+  "n_sigs": 25,
+  "multisig_addr_recomputed_ok": true,
+  "create_key": "4Lds3kiaAv6ptHZYfWaLLYxrUGEYBVyDiadAvPk8u6tq",
+  "config_authority": null,
+  "threshold": 3,
+  "time_lock_sec": 0,
+  "members": [
+   {
+    "key": "2x6Uhxmaot1cpiRisNwUcaQFPJCryGE4aTdpTYhYLENS",
+    "mask": 7,
+    "vote": true,
+    "on_curve": true
+   },
+   {
+    "key": "5fmUBb1Rx3t6RmsqmmtkgR4FskzStmDUBRf9WbDQwy1A",
+    "mask": 7,
+    "vote": true,
+    "on_curve": true
+   },
+   {
+    "key": "6EeYrsTVhRMWCPQS3yxp29htvWHTbGKaX1SukqLuPTkL",
+    "mask": 7,
+    "vote": true,
+    "on_curve": true
+   },
+   {
+    "key": "AY5zXpRBs5ATBgb4iDAsH77nZ6dkdrt9LJbtLMsTmhuF",
+    "mask": 7,
+    "vote": true,
+    "on_curve": true
+   },
+   {
+    "key": "DLZrJWv8QQuS4F9bdiLnFoZCVyoWfqPUFk1LxQ6tvNj9",
+    "mask": 7,
+    "vote": true,
+    "on_curve": true
+   }
+  ],
+  "voters": 5
  },
  "2qMmvHtRyRHSnhHPBUE5j9B77i4ryF8s6cN2iMyfZuNY": {
   "status": "squads_거래_없음",
@@ -53,7 +93,7 @@
  "3LNxAhNnQpbCPcvgiamZhUbBugZTzxbjhcMwJ5jE65r5": {
   "status": "squads_거래_있으나_금고_불일치",
   "n_sigs": 25,
-  "candidates": 46
+  "candidates": 17
  },
  "3QaqDJS5angcPhW1HsMbB74vJbzWNcy1r5bwtATUro7d": {
   "status": "squads_거래_없음",
@@ -74,6 +114,10 @@
  "4x3oQtX4MhjTKGBeXDZbtTSLZ9cUWo5waN2UChAuthtS": {
   "status": "squads_거래_없음",
   "n_sigs": 25
+ },
+ "4x9udXzGKa3q8QrhaC3SpKWTrRuWfU9JLxG2jE2yvBxP": {
+  "status": "squads_거래_없음",
+  "n_sigs": 4
  },
  "5SzrLr36oiHijsGkPi9YsnirbryJBhd8Sz1ehFkJSpK3": {
   "status": "squads_거래_없음",
@@ -97,7 +141,7 @@
  },
  "6R6zRZFntspps31cCJEFwWuM6o8G9exMSDbkt5tbFGoV": {
   "status": "squads_거래_없음",
-  "n_sigs": 5
+  "n_sigs": 15
  },
  "6sM9u78x4XpUbaJnJfNVaGW8mSd41ACQ2jt861r3SvDy": {
   "status": "squads_거래_없음",
@@ -194,6 +238,10 @@
  "8TqFPwpcwoo8QwvdtqrWw5jsKW17C7DKfUbnRYGUoYpF": {
   "status": "squads_거래_없음",
   "n_sigs": 25
+ },
+ "8rjAiCX71uGK7FQLkfbMLvikLkB6HfNjnX81VnYY2Z3X": {
+  "status": "squads_거래_없음",
+  "n_sigs": 4
  },
  "8wX49KNNCPqfMUb8F1x3XipDEfqZnsCP5dDqxaxHjLCw": {
   "status": "squads_거래_없음",
@@ -368,7 +416,7 @@
  "CFyeujXVymxgP2YR9kLbPsaCv2rKrtXMWtJ3EbAN2pdc": {
   "status": "squads_거래_있으나_금고_불일치",
   "n_sigs": 25,
-  "candidates": 45
+  "candidates": 17
  },
  "CdxPHbQjNbxyaDBjA92Bbka3YFC9t3JVyQ2cA1mSbNBR": {
   "status": "squads_거래_없음",
@@ -429,7 +477,7 @@
  },
  "E6ZSahbyZhgat4f2UCVvErurgJbC2LjKH9jPTcG1FKbv": {
   "status": "squads_거래_없음",
-  "n_sigs": 17
+  "n_sigs": 25
  },
  "EZvJTg31xML6hWatc1r4kAmkEJp71fA7eVRUWaYFc93a": {
   "status": "squads_거래_없음",
@@ -565,7 +613,7 @@
  },
  "HVU44QhbeMGuMvmnqsjsoRmZiSB6iFp1z2rXEiJnpgEU": {
   "status": "squads_거래_없음",
-  "n_sigs": 11
+  "n_sigs": 15
  },
  "HW77HECsPDRYsMNbu3aXwXxXB1chqsUNoFQXvcQFoKkt": {
   "status": "squads_확인",
@@ -678,13 +726,5 @@
  "Ssq3uBqU9zNAJYyxpajjPg2D9eoCdL1uKecSMpbjqNK": {
   "status": "squads_거래_없음",
   "n_sigs": 25
- },
- "4x9udXzGKa3q8QrhaC3SpKWTrRuWfU9JLxG2jE2yvBxP": {
-  "status": "squads_거래_없음",
-  "n_sigs": 3
- },
- "8rjAiCX71uGK7FQLkfbMLvikLkB6HfNjnX81VnYY2Z3X": {
-  "status": "squads_거래_없음",
-  "n_sigs": 3
  }
 }

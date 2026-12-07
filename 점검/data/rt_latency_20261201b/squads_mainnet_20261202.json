@@ -1,0 +1,22 @@
+{
+ "measured": "2026-12-02, 노트북 감시(--rt-trace data/rt_latency_20261201b/trace.jsonl), 메인넷 Squads 실시간 포착 1건",
+ "squads": "FXyzyVsmPRuZjbe97tsCpDqPAPPhBny4dr2hemo8XmL1",
+ "holder": "프로그램 circuit_breaker(HNT) 업그레이드 권한 Squads",
+ "sig": "2XSYWvG9vgkWAbLkV36kmcPw23e9aJSfdSxDzG5bM1FF1R6LpQ8c4wbffMkUcBR92AMGpqXzzVtoQs3bMgGHykEr",
+ "slot": 476227462,
+ "block_time": 1796141314,
+ "block_time_kst": "2026-12-02 01:08:34",
+ "squads_ix": [
+  "VaultTransactionCreate",
+  "ProposalCreate"
+ ],
+ "proposal": 192,
+ "note_t": 1796141316.1399632,
+ "note_after_block_s": 2.14,
+ "head_minus_slot": 1,
+ "handled_t": 1796141319.35524,
+ "logged_kst": "2026-12-02 01:08:39",
+ "logged_after_block_s": 5,
+ "event": "[정보] 사전 경보: Squads 제안 #192 투표 중(승인 0/3): 기타 프로그램 tukt…7zVA 명령",
+ "caveat": "블록 시각은 초 단위 추정값이라 1초 안쪽은 가려 읽는다. 1건뿐이다. 정보 등급(다른 프로그램 명령) 제안이라 알림 대상은 아니었다(알림은 꺼 둠)."
+}

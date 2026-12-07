@@ -171,14 +171,14 @@ has("발표 verify 시험 수", SLIDES / "verify.html", f"감시 규칙 시험 {
 # G. 대기 제안 수와 영상
 import build_dashboard as bd  # noqa: E402
 chk("진행 중 높음·중간 제안(대시보드 표)", int(re.search(r"실행 전 제안\(Squads\) (\d+)건", (ROOT / "대시보드" / "index.html").read_text(encoding="utf-8")).group(1)), 45, "대시보드 index.html(읽는 범위 넓힌 뒤)")
-srt = (ROOT / "발표" / "영상_20261130" / "권한지도_데모_자막판_20261130_v7.srt").read_text(encoding="utf-8")
+srt = (ROOT / "발표" / "영상_20261130" / "권한지도_데모_자막판_20261130_v8.srt").read_text(encoding="utf-8")
 for s in (f"민트 계정 알림 {len(notes):,}건이 블록보다 중앙값 {p50}초, 99%는 {p99}초 안에", "7초 뒤 감시가 제안을 풀고, 실행되면 최소 서명이 2명에서 1명이 된다고",
           "최소 서명이 5명에서 4명이 됩니다", "높음·중간 제안 45건 중 15건은 실행 뒤 최소 서명을 계산하고", "3초 뒤 「사전 경보 없이 실행됨」을, 6초 뒤",
           "SOON 제안 3건은 내용대로면 최소 서명 3명 → 1명이지만, 모의 실행에서 실패해 치명으로 올리지 않습니다",
-          "권한 이전은 4초, 50% 추가 발행은 14초", "Squads 알림의 메인넷 지연은 아직 재지 못했습니다"):
-    checks.append({"check": f"영상 자막: {s[:20]}…", "got": s in srt, "want": True, "ok": s in srt, "source": "v7.srt"})
+          "권한 이전은 4초, 50% 추가 발행은 14초", "12월 2일 새벽에는 메인넷 Squads 제안 1건을 블록 2초 뒤 받아, 5초 뒤 사전 경보로 남겼습니다"):
+    checks.append({"check": f"영상 자막: {s[:20]}…", "got": s in srt, "want": True, "ok": s in srt, "source": "v8.srt"})
 last = re.findall(r"(\d\d):(\d\d):(\d\d),\d+\n", srt)[-1]
-chk("영상 길이 3분 이내", int(last[1]) * 60 + int(last[2]) <= 180, True, "v7.srt 마지막 시각")
+chk("영상 길이 3분 이내", int(last[1]) * 60 + int(last[2]) <= 180, True, "v8.srt 마지막 시각")
 
 # H. 감사 반영분(12-01 오후)
 go = [r for r in rows if r["ev"] == "handled" and r["go"]]
@@ -226,7 +226,7 @@ has("README 기준 시각(대시보드 비교 시각)", ROOT / "README.md", f"20
 has("README 실패 제안 문장", ROOT / "README.md", "(OFT 위임자 명령의 계정 순서가 틀린 SOON 3건, 무효 제안, Squads 실행 검사 거부)은 그 이유를 적고 치명으로 올리지 않습니다")
 has("발표 limits 모의 실행", SLIDES / "limits.html", "성공 여부는 Squads 밖 모의 실행(근사)으로 본다")
 srt_t = re.search(r"(\d+)월 (\d+)일 (\d+)시 (\d+)분 기준 높음·중간 제안", srt)
-chk("영상 v7 기준 시각 = 대시보드 비교 시각", srt_t and f"{int(srt_t.group(3)):02d}:{int(srt_t.group(4)):02d}", DT[11:16], "v7.srt / 대시보드")
+chk("영상 v8 기준 시각 = 대시보드 비교 시각", srt_t and f"{int(srt_t.group(3)):02d}:{int(srt_t.group(4)):02d}", DT[11:16], "v8.srt / 대시보드")
 
 # I. 실행 가능성(12-01 저녁): 모의 실행·Squads 실행 검사·무효 제안, SOON 키 하나 기간, devnet 대조
 import base64  # noqa: E402
@@ -359,9 +359,31 @@ chk("대시보드 실행 가능성 줄(모의 실행·실행 검사·무효로 �
                                                 len(re.findall(r"실행되면 같은 Squads의 다른 진행 중 제안 \d+건이 무효", _dash)), _dash.count("무효 표시지만 무효가 되기 전에 승인 완료돼 실행할 수 있음")),
     (33, 11, 10, 14), "대시보드 index.html(표 줄만)")
 
+# J. 메인넷 Squads 실시간 포착 1건(2026-12-02 01:08): 기록 파일·체인에서 다시 계산(못 읽으면 멈춤)
+SQM = json.loads((DATA / "rt_latency_20261201b" / "squads_mainnet_20261202.json").read_text(encoding="utf-8"))
+_tx = _ra.rpc("getTransaction", [SQM["sig"], {"encoding": "json", "maxSupportedTransactionVersion": 1, "commitment": "confirmed"}])
+if not _tx:
+    sys.exit("Squads 포착 거래를 못 읽음 → 멈춤")
+_tr = [json.loads(x) for x in (DATA / "rt_latency_20261201b" / "trace.jsonl").read_text(encoding="utf-8").splitlines() if x.strip()]
+_nt = [r for r in _tr if r.get("ev") == "note" and r.get("sig") == SQM["sig"]]
+if len(_nt) != 1:
+    sys.exit(f"trace에서 포착 알림을 {len(_nt)}건 찾음 → 멈춤")
+_ml = (DATA / "monitor_loop.log").read_text(encoding="utf-8").splitlines()
+_lg = next((x for x in _ml if x.startswith("2026-12-02T01:08:39+09:00 실시간 비교: 사건 1건")), None)
+_i = _ml.index(_lg) if _lg else -1
+chk("Squads 포착: 거래 성공·슬롯·블록 시각", (_tx["meta"]["err"] is None, _tx["slot"], _tx["blockTime"]), (True, SQM["slot"], SQM["block_time"]), "메인넷 getTransaction / squads_mainnet_20261202.json")
+chk("Squads 포착: 알림 = 블록 뒤 초(소수 둘째)", round(_nt[0]["t"] - _tx["blockTime"], 2), SQM["note_after_block_s"], "trace.jsonl note / 체인 블록 시각")
+chk("Squads 포착: 기록 = 블록 뒤 초", (_lg is not None, round(datetime(2026, 12, 2, 1, 8, 39).timestamp() - _tx["blockTime"])), (True, SQM["logged_after_block_s"]), "monitor_loop.log / 체인 블록 시각")
+chk("Squads 포착: 기록 줄 다음이 제안 #192 사전 경보(정보)", _i >= 0 and _ml[_i + 1].startswith("[정보]") and f"사전 경보: Squads 제안 #{SQM['proposal']} 투표 중(승인 0/3)" in _ml[_i + 1], True, "monitor_loop.log")
+chk("Squads 포착: 실시간 줄의 거래·Squads 명령", any(SQM["sig"][:8] in x and "VaultTransactionCreate, ProposalCreate" in x for x in _ml), True, "monitor_loop.log")
+for s_ in ("메인넷 Squads 제안 1건은 블록 2초 뒤 알림을 받아 5초 뒤 사전 경보로 기록)", "감시는 블록(01:08:34) 2.1초 뒤 알림을 받아 블록 5초 뒤 「사전 경보」를 기록했습니다(1건뿐이고"):
+    has(f"README Squads 포착: {s_[:20]}…", ROOT / "README.md", s_)
+has("발표 prewarn Squads 포착", SLIDES / "prewarn.html", "12월 2일 새벽 HNT 프로그램 업그레이드 권한 Squads에 올라온 제안 1건을 블록 2초 뒤 받아 5초 뒤 사전 경보로 남겼습니다")
+chk("대시보드 방법 문장(Squads 포착)", "블록 2.1초 뒤 알림을 받아 5초 뒤 사전 경보를 기록했다" in bd.squads_mainnet_text(), True, "build_dashboard.squads_mainnet_text")
+
 vtxt = (SLIDES / "verify.html").read_text(encoding="utf-8")
-mm = re.search(r"(\d+)건\(12/1 저녁\)", vtxt)
-checks.append({"check": "발표 verify의 12/1 저녁 숫자 건수 = 이 검토 건수", "got": int(mm.group(1)) if mm else None, "want": len(checks) + 1,
+mm = re.search(r"(\d+)건\(12/2\)", vtxt)
+checks.append({"check": "발표 verify의 12/2 숫자 건수 = 이 검토 건수", "got": int(mm.group(1)) if mm else None, "want": len(checks) + 1,
                "ok": bool(mm) and int(mm.group(1)) == len(checks) + 1, "source": "verify.html / 이 파일"})
 bad = [c for c in checks if not c["ok"]]
 (DATA / "review_20261201_numbers.json").write_text(json.dumps({"checks": checks, "n": len(checks), "mismatch": len(bad)},

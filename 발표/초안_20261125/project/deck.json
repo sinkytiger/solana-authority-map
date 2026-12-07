@@ -15,47 +15,59 @@
   "order": [
     "cover",
     "problem",
+    "who",
     "rules",
+    "why",
     "gap",
     "what",
-    "how",
     "dash",
     "numbers",
     "shape",
-    "live",
     "prewarn",
-    "noise",
-    "dvn",
+    "mainnet",
     "sheet",
-    "demo",
     "verify",
     "limits",
-    "next",
+    "busan",
     "biz",
-    "end"
+    "next",
+    "end",
+    "how",
+    "live",
+    "noise",
+    "dvn",
+    "demo"
   ],
   "sections": {
     "s1": {
-      "description": "왜 필요한가: 권한은 양날이고, 규정은 심사를 요구하지만 상장 목록 전체를 묶어 주는 도구가 없다",
+      "description": "왜 필요한가와 누가 쓰나: 권한은 양날이고, 발행사와 거래소가 같은 근거로 권한을 본다. 거래소 규정과 토큰증권 시행, 빈자리",
       "start": "cover"
     },
     "s2": {
-      "description": "권한 지도가 하는 일과 체인에서 읽는 방법",
+      "description": "권한 지도가 하는 일과 첫 결과: 대시보드, 숫자, 끝까지 읽어야 보이는 보유 구조",
       "start": "what"
     },
     "s3": {
-      "description": "결과: 첫 숫자, 끝까지 읽어야 보이는 보유 구조, 감시가 잡은 실제 변화, 실행 전 경보, 알림 소음 줄이기, 브릿지 검증 경로, 검토 자료",
-      "start": "numbers"
+      "description": "실행 전 경보와 메인넷 실제 기록, 검토 자료, 검증, 한계",
+      "start": "prewarn"
     },
     "s4": {
-      "description": "시연, 검증, 한계, 다음 단계, 사업(고객·시기·크기)",
-      "start": "demo"
+      "description": "사업: 부산 토큰증권 사업과 맞닿는 지점, 사업 모델(가설), 다음 단계",
+      "start": "busan"
+    },
+    "s5": {
+      "description": "부록: 읽는 방법, 감시가 처음 잡은 변화와 지연, 알림 소음, 브릿지 검증 경로, devnet 시연",
+      "start": "how"
     }
   },
   "faces": {
     "noto-sans-kr": {
       "family": "Noto Sans KR",
-      "href": "https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap"
+      "href": "https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800;900&display=swap"
+    },
+    "exo-2": {
+      "family": "Exo 2",
+      "href": "https://fonts.googleapis.com/css2?family=Exo+2:wght@500;700;800&display=swap"
     }
   },
   "designSystems": []

@@ -1,7 +1,7 @@
 {
  "_note": "LayerZero OFT 설정 22개의 관리자·위임자·직접 발행 주소와 서명 모양. 만든 법은 oft_paths.py 머리말",
- "checked_at": "2026-11-30T18:32:01",
- "state_taken_at": "2026-11-30T18:24:39+09:00",
+ "checked_at": "2026-12-07T08:59:46",
+ "state_taken_at": "2026-12-07T08:54:48+09:00",
  "resolved_squads": {
   "2ZgW3Y7o9Ws3CCWWUF2TBry5wSVuM4M98s7xD4XWDUda": {
    "status": "squads_확인",
@@ -209,9 +209,27 @@
    "multisig_addr_recomputed_ok": true,
    "create_key": "JCb1xAfcDzocQahieauRZP25irsCD1TiDtKg6H45kCbD",
    "config_authority": null,
-   "threshold": 1,
-   "time_lock_sec": 0,
+   "threshold": 2,
+   "time_lock_sec": 43200,
    "members": [
+    {
+     "key": "24jb7QqbUZDLJ2KXbqYadPaQiDNnRf7FJxjSa8JWWMDp",
+     "mask": 7,
+     "vote": true,
+     "on_curve": true
+    },
+    {
+     "key": "41Ruqd2jdW2ZSdEpihHs3uhDNofyxgjn2XRwzTwm7uBQ",
+     "mask": 7,
+     "vote": true,
+     "on_curve": true
+    },
+    {
+     "key": "6HR3yzS4swNWTgz1GHMA29CZu663KnrnPWJvJyHjDDCN",
+     "mask": 7,
+     "vote": true,
+     "on_curve": true
+    },
     {
      "key": "9eUvDL74DVFpM4cHqxBFCfFuowWTNQQtUkqSgdSdENap",
      "mask": 7,
@@ -219,7 +237,7 @@
      "on_curve": true
     }
    ],
-   "voters": 1
+   "voters": 4
   },
   "Bki281PWosCBLYpCPzAACSXsCU6CHykuxazkUCxCu5qy": {
    "status": "squads_확인",
@@ -264,6 +282,10 @@
     }
    ],
    "voters": 5
+  },
+  "8pvYwZhuSY2GdW6zZ3PennYnRCuGtdK3BzBkGRmQbpeN": {
+   "status": "squads_거래_없음",
+   "n_sigs": 25
   }
  },
  "paths": {
@@ -623,18 +645,18 @@
    "admin": "GTDGNHKGF3VdUDHWHfNNwo8cFbJZsFtm7H9pUu7m2xW4",
    "admin_shape": {
     "kind": "squads",
-    "threshold": 1,
-    "voters": 1,
-    "time_lock": 0,
+    "threshold": 2,
+    "voters": 4,
+    "time_lock": 43200,
     "multisig": "G97eJFX7rsdYRUQDWyV75Y9paLKwGKeAReBncRSTqBSs",
     "source": "Squads 금고 재계산"
    },
    "delegate": "GTDGNHKGF3VdUDHWHfNNwo8cFbJZsFtm7H9pUu7m2xW4",
    "delegate_shape": {
     "kind": "squads",
-    "threshold": 1,
-    "voters": 1,
-    "time_lock": 0,
+    "threshold": 2,
+    "voters": 4,
+    "time_lock": 43200,
     "multisig": "G97eJFX7rsdYRUQDWyV75Y9paLKwGKeAReBncRSTqBSs",
     "source": "Squads 금고 재계산"
    },
@@ -797,13 +819,15 @@
    "layout": "OFTStore",
    "program": "woo98ny1QLULqdTzpNM8PiJpwfzL5MJ9pAmLw1rfvk7",
    "token_mint": "Dz8VutERqbHR2aFL5A3s1Ky4dG1unJT1jUFXXPaY9ytX",
-   "admin": "8ATsKQ16gNa3M9hXF7zAPvkjEREmzyhrXGHM6aKPPPDm",
+   "admin": "8pvYwZhuSY2GdW6zZ3PennYnRCuGtdK3BzBkGRmQbpeN",
    "admin_shape": {
-    "kind": "key"
+    "kind": "unknown",
+    "note": "squads_거래_없음"
    },
-   "delegate": "8ATsKQ16gNa3M9hXF7zAPvkjEREmzyhrXGHM6aKPPPDm",
+   "delegate": "8pvYwZhuSY2GdW6zZ3PennYnRCuGtdK3BzBkGRmQbpeN",
    "delegate_shape": {
-    "kind": "key"
+    "kind": "unknown",
+    "note": "squads_거래_없음"
    },
    "minter": null,
    "minter_shape": null,

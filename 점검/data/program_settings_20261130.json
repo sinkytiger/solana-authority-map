@@ -5069,7 +5069,7 @@
   },
   "8wX49KNNCPqfMUb8F1x3XipDEfqZnsCP5dDqxaxHjLCw": {
    "mint": "Dz8VutERqbHR2aFL5A3s1Ky4dG1unJT1jUFXXPaY9ytX",
-   "admin": "8ATsKQ16gNa3M9hXF7zAPvkjEREmzyhrXGHM6aKPPPDm",
+   "admin": "8pvYwZhuSY2GdW6zZ3PennYnRCuGtdK3BzBkGRmQbpeN",
    "paused": false,
    "pauser": null,
    "unpauser": null,
@@ -8909,7 +8909,7 @@
    "timeout": null
   },
   "2LyUv1RZEraJXVKki4LymuzYCRbiwhWD31cYnRDhV5Pg": {
-   "delegate": "8ATsKQ16gNa3M9hXF7zAPvkjEREmzyhrXGHM6aKPPPDm"
+   "delegate": "8pvYwZhuSY2GdW6zZ3PennYnRCuGtdK3BzBkGRmQbpeN"
   },
   "GyzZmA2PkZuwLXtSDaA65r4ypnauWqL7wUZjJpKhJfiG": {
    "confirmations": 15,

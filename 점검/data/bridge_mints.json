@@ -1,6 +1,6 @@
 {
  "_note": "추가 발행 권한이 브릿지 프로그램 주소인 상장 토큰. 판정 규칙과 원문은 identify_bridges.py 머리말. 브릿지 구조라는 것이지 매번 정상 브릿지 물량이라는 뜻은 아니다(브릿지 취약점으로 담보 없이 발행된 사례가 있다).",
- "checked_at": "2026-11-30T08:14:34+09:00",
+ "checked_at": "2026-12-07T08:50:37+09:00",
  "sources": {
   "wormhole_wtt": "https://wormhole.com/docs/reference/contract-addresses/ · wormhole/solana/modules/token_bridge/program/src/accounts.rs",
   "wormhole_ntt": "native-token-transfers/solana/programs/example-native-token-transfers/src/lib.rs·config.rs",
@@ -312,8 +312,8 @@
   {
    "symbol": "FLOCK",
    "mint": "FmysnoAQ7ifx3La6C7D9cM5tcpoTxEnakbnZPhrC2pJi",
-   "program": null,
-   "why": "발행 권한 PDA의 프로그램을 찾지 못함"
+   "program": "HNCne2FkVaNghhjKXapxJzPaBvAKDG1Ge3gqhZyfVWLM",
+   "why": "알려진 브릿지 구조와 맞지 않음"
   },
   {
    "symbol": "GHX",
@@ -336,8 +336,8 @@
   {
    "symbol": "HOLO",
    "mint": "69RX85eQoEsnZvXGmLNjYcWgVkp9r2JjahVm99KbJETU",
-   "program": null,
-   "why": "발행 권한 PDA의 프로그램을 찾지 못함"
+   "program": "CJVjRp7ndm14RhwGoLFMBWMS2EZ6vCsGhB3YMXaPcPHb",
+   "why": "알려진 브릿지 구조와 맞지 않음"
   },
   {
    "symbol": "LAYER",

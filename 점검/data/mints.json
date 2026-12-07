@@ -12,7 +12,7 @@
   "program": "SPL Token",
   "mintAuthority": "J1oN2xq9VWKWspfwmKvycszmKf8sTG32RYtBVGo2b6F2",
   "freezeAuthority": null,
-  "supply": "999571541486022203",
+  "supply": "999486264623000011",
   "decimals": 8,
   "extensions": ""
  },
@@ -29,7 +29,7 @@
   "program": "SPL Token",
   "mintAuthority": "2qMmvHtRyRHSnhHPBUE5j9B77i4ryF8s6cN2iMyfZuNY",
   "freezeAuthority": null,
-  "supply": "398189163005",
+  "supply": "420424621110",
   "decimals": 8,
   "extensions": ""
  },
@@ -46,7 +46,7 @@
   "program": "SPL Token",
   "mintAuthority": "4vBB5HyZPUasfC4b7oTmJarE6rxLYNm6E6g9zPnAgKPC",
   "freezeAuthority": null,
-  "supply": "90687066713659691",
+  "supply": "90753129590766157",
   "decimals": 6,
   "extensions": ""
  },
@@ -63,7 +63,7 @@
   "program": "SPL Token",
   "mintAuthority": "BCD75RNBHrJJpW4dXVagL5mPjzRLnVZq4YirJdjEYMV7",
   "freezeAuthority": null,
-  "supply": "974268249531688",
+  "supply": "1017631912923614",
   "decimals": 8,
   "extensions": ""
  },
@@ -80,7 +80,7 @@
   "program": "SPL Token",
   "mintAuthority": "Gy6X83nN8ENZhfzZ6yjRoYwDSk4QMg3x5dNv8b2RhvdG",
   "freezeAuthority": null,
-  "supply": "3087121913168087",
+  "supply": "2694274839675434",
   "decimals": 9,
   "extensions": ""
  },
@@ -97,7 +97,7 @@
   "program": "SPL Token",
   "mintAuthority": null,
   "freezeAuthority": null,
-  "supply": "999999963206495491",
+  "supply": "999999962196574802",
   "decimals": 9,
   "extensions": ""
  },
@@ -114,7 +114,7 @@
   "program": "SPL Token",
   "mintAuthority": "2dCh45Dr1HX4ZBe1izo8fyspp1YAJdRFYEijrM238AD2",
   "freezeAuthority": "2dCh45Dr1HX4ZBe1izo8fyspp1YAJdRFYEijrM238AD2",
-  "supply": "18438555497465252408",
+  "supply": "18438555444806429973",
   "decimals": 9,
   "extensions": ""
  },
@@ -131,7 +131,7 @@
   "program": "SPL Token",
   "mintAuthority": "BCD75RNBHrJJpW4dXVagL5mPjzRLnVZq4YirJdjEYMV7",
   "freezeAuthority": null,
-  "supply": "2376523444104701",
+  "supply": "2374939446656237",
   "decimals": 8,
   "extensions": ""
  },
@@ -148,7 +148,7 @@
   "program": "SPL Token",
   "mintAuthority": "BCD75RNBHrJJpW4dXVagL5mPjzRLnVZq4YirJdjEYMV7",
   "freezeAuthority": null,
-  "supply": "48011942002878",
+  "supply": "49836219082533",
   "decimals": 8,
   "extensions": ""
  },
@@ -165,7 +165,7 @@
   "program": "SPL Token",
   "mintAuthority": "BCD75RNBHrJJpW4dXVagL5mPjzRLnVZq4YirJdjEYMV7",
   "freezeAuthority": null,
-  "supply": "114005470673369",
+  "supply": "122523919464980",
   "decimals": 8,
   "extensions": ""
  },
@@ -182,7 +182,7 @@
   "program": "SPL Token",
   "mintAuthority": "DTzepPogzbqp9s49tLDtXWB2jun7ZwDQGc7SThFKk8M8",
   "freezeAuthority": null,
-  "supply": "748170716342535",
+  "supply": "802062351880353",
   "decimals": 8,
   "extensions": ""
  },
@@ -199,7 +199,7 @@
   "program": "Token-2022",
   "mintAuthority": "9DibuWf7HEomcDcLMZEaAE3bsXtMLhXUBMSVXvNAqvBE",
   "freezeAuthority": null,
-  "supply": "209483788020525772",
+  "supply": "210919786753172084",
   "decimals": 9,
   "extensions": "metadataPointer|tokenMetadata"
  },
@@ -216,7 +216,7 @@
   "program": "SPL Token",
   "mintAuthority": null,
   "freezeAuthority": null,
-  "supply": "999998962627247",
+  "supply": "999998918651541",
   "decimals": 6,
   "extensions": ""
  },
@@ -233,7 +233,7 @@
   "program": "Token-2022",
   "mintAuthority": "BWsnyEa1XtsNRdgPaDoA1WVUonF7BBGZTd2zc72NQsWT",
   "freezeAuthority": null,
-  "supply": "15346500776037173",
+  "supply": "14806382022854913",
   "decimals": 9,
   "extensions": "metadataPointer|tokenMetadata"
  },
@@ -250,7 +250,7 @@
   "program": "SPL Token",
   "mintAuthority": "9xNEePFZEiSW4V8UMpg2JHREw6pJBM1ZHc8qkWvQK8Ys",
   "freezeAuthority": null,
-  "supply": "540926687895521689",
+  "supply": "539639885257449182",
   "decimals": 9,
   "extensions": ""
  },
@@ -267,7 +267,7 @@
   "program": "SPL Token",
   "mintAuthority": null,
   "freezeAuthority": null,
-  "supply": "8799429046467341142",
+  "supply": "8799426276254790066",
   "decimals": 5,
   "extensions": ""
  },
@@ -284,7 +284,7 @@
   "program": "SPL Token",
   "mintAuthority": "GMHPeJLJcVe52iYnw5CAbGzsXYR2Jfe9cyD5x8k7fPGc",
   "freezeAuthority": null,
-  "supply": "2673475127324",
+  "supply": "2673475113856",
   "decimals": 6,
   "extensions": ""
  },
@@ -301,7 +301,7 @@
   "program": "SPL Token",
   "mintAuthority": "2r1KQ7hAPLpuWLVKpNVhKyxxCQ36mLhE74sRsa2z39Ax",
   "freezeAuthority": "B8QbApqemf987jBEusvtc9vFnpsnDFNm1mQRmZtjv4wV",
-  "supply": "224458212660467",
+  "supply": "233057696019682",
   "decimals": 9,
   "extensions": ""
  },
@@ -318,7 +318,7 @@
   "program": "SPL Token",
   "mintAuthority": null,
   "freezeAuthority": null,
-  "supply": "1972174810714136",
+  "supply": "1971164725421690",
   "decimals": 6,
   "extensions": ""
  },
@@ -352,7 +352,7 @@
   "program": "SPL Token",
   "mintAuthority": "8TqFPwpcwoo8QwvdtqrWw5jsKW17C7DKfUbnRYGUoYpF",
   "freezeAuthority": null,
-  "supply": "14447788622961432",
+  "supply": "14458555907004877",
   "decimals": 9,
   "extensions": ""
  },
@@ -369,7 +369,7 @@
   "program": "SPL Token",
   "mintAuthority": "ER5dRbG8FAW7kPTbDCd15XZ2YTR24HvqaGkiDUr1tJZu",
   "freezeAuthority": "ER5dRbG8FAW7kPTbDCd15XZ2YTR24HvqaGkiDUr1tJZu",
-  "supply": "1598600281140093",
+  "supply": "1587474879436200",
   "decimals": 8,
   "extensions": ""
  },
@@ -386,7 +386,7 @@
   "program": "SPL Token",
   "mintAuthority": "BCtWmFRmrRB7WqjdX3FXK34TybwKu89Uzqne1ZbdYogb",
   "freezeAuthority": null,
-  "supply": "3747459856741720",
+  "supply": "3588135659824720",
   "decimals": 9,
   "extensions": ""
  },
@@ -403,7 +403,7 @@
   "program": "SPL Token",
   "mintAuthority": "BCD75RNBHrJJpW4dXVagL5mPjzRLnVZq4YirJdjEYMV7",
   "freezeAuthority": null,
-  "supply": "80034368882771",
+  "supply": "84728655083578",
   "decimals": 8,
   "extensions": ""
  },
@@ -420,7 +420,7 @@
   "program": "SPL Token",
   "mintAuthority": null,
   "freezeAuthority": null,
-  "supply": "9999945361378537",
+  "supply": "9999944885424323",
   "decimals": 6,
   "extensions": ""
  },
@@ -437,7 +437,7 @@
   "program": "SPL Token",
   "mintAuthority": null,
   "freezeAuthority": null,
-  "supply": "9999614348913402740",
+  "supply": "9999611829085107160",
   "decimals": 9,
   "extensions": ""
  },
@@ -454,7 +454,7 @@
   "program": "SPL Token",
   "mintAuthority": "D2hZiYnFqNS9YgNRoDtK7zajKjxc68139niZ1MmD8aae",
   "freezeAuthority": null,
-  "supply": "4793206829876034",
+  "supply": "5224040759517677",
   "decimals": 9,
   "extensions": ""
  },
@@ -471,7 +471,7 @@
   "program": "SPL Token",
   "mintAuthority": "Hy9168u7b2Toujh8SJKtKK8DWbyaBbXPzxm337R4o4XY",
   "freezeAuthority": "6FF2CPcL6fat16QVJH6W27DeBcX7TSqbwY3a5wtyVJLC",
-  "supply": "116868221319105",
+  "supply": "133330090835776",
   "decimals": 6,
   "extensions": ""
  },
@@ -488,7 +488,7 @@
   "program": "Token-2022",
   "mintAuthority": "FmysnoAQ7ifx3La6C7D9cM5tcpoTxEnakbnZPhrC2pJi",
   "freezeAuthority": null,
-  "supply": "848910131845513",
+  "supply": "854418754950392",
   "decimals": 9,
   "extensions": "metadataPointer|tokenMetadata"
  },
@@ -505,7 +505,7 @@
   "program": "SPL Token",
   "mintAuthority": "GtbZc2G4319RTN6BcAe3tkjkhAwpc7eWd3X8nowPtSxW",
   "freezeAuthority": "GoFoFfEDgALWRTw5dSY3VZQSwbFpvBEhDv1sFAWzYpbf",
-  "supply": "368623588554248",
+  "supply": "418937562840991",
   "decimals": 9,
   "extensions": ""
  },
@@ -539,7 +539,7 @@
   "program": "SPL Token",
   "mintAuthority": "AJihE2yBYmC8kTDRtj2oDGcDQduSvPQekkXZ1LSAwA5F",
   "freezeAuthority": null,
-  "supply": "300053223453184923",
+  "supply": "302419999902311060",
   "decimals": 9,
   "extensions": ""
  },
@@ -556,7 +556,7 @@
   "program": "SPL Token",
   "mintAuthority": "9esm7E4WZ94XWRm5i69yYjmZDjn86Q8eBKdAtervuFEZ",
   "freezeAuthority": null,
-  "supply": "1588002224632321",
+  "supply": "1594469958529447",
   "decimals": 8,
   "extensions": ""
  },
@@ -573,7 +573,7 @@
   "program": "SPL Token",
   "mintAuthority": null,
   "freezeAuthority": null,
-  "supply": "1577083513518043640",
+  "supply": "1574715757956933121",
   "decimals": 9,
   "extensions": ""
  },
@@ -590,7 +590,7 @@
   "program": "SPL Token",
   "mintAuthority": "31rYartQwHeBMjAe2MgGpffGV57fQY3kug4BDN8tLGqQ",
   "freezeAuthority": null,
-  "supply": "999992729285985854",
+  "supply": "999992310404243819",
   "decimals": 9,
   "extensions": ""
  },
@@ -607,7 +607,7 @@
   "program": "SPL Token",
   "mintAuthority": "3QqEkX1juz4bW8mCQBMJLWjEpHqYawvbEUvpc6iwYom3",
   "freezeAuthority": null,
-  "supply": "20345834401598287",
+  "supply": "20634615080986542",
   "decimals": 8,
   "extensions": ""
  },
@@ -624,7 +624,7 @@
   "program": "Token-2022",
   "mintAuthority": "69RX85eQoEsnZvXGmLNjYcWgVkp9r2JjahVm99KbJETU",
   "freezeAuthority": null,
-  "supply": "1085735745523685666",
+  "supply": "1085794596555883262",
   "decimals": 9,
   "extensions": "metadataPointer|tokenMetadata"
  },
@@ -641,7 +641,7 @@
   "program": "SPL Token",
   "mintAuthority": "CBWft1bvyCX3UEVtN4FQMfYSAUoUVY7VCz9vK1mXo6rR",
   "freezeAuthority": null,
-  "supply": "3030356755498713253",
+  "supply": "3030334208524383702",
   "decimals": 9,
   "extensions": ""
  },
@@ -658,7 +658,7 @@
   "program": "SPL Token",
   "mintAuthority": null,
   "freezeAuthority": null,
-  "supply": "9999994183052736",
+  "supply": "9999994112070918",
   "decimals": 6,
   "extensions": ""
  },
@@ -675,7 +675,7 @@
   "program": "SPL Token",
   "mintAuthority": "5uVJjzgHV5a3o7cn9ynR2wXDA9i3dXwiBxBMRG5wYYKn",
   "freezeAuthority": null,
-  "supply": "202246669012270",
+  "supply": "243157829693799",
   "decimals": 9,
   "extensions": ""
  },
@@ -709,7 +709,7 @@
   "program": "SPL Token",
   "mintAuthority": null,
   "freezeAuthority": null,
-  "supply": "79675174719587366",
+  "supply": "79664894412140887",
   "decimals": 8,
   "extensions": ""
  },
@@ -726,7 +726,7 @@
   "program": "SPL Token",
   "mintAuthority": null,
   "freezeAuthority": null,
-  "supply": "985840395204242653",
+  "supply": "985840285280492906",
   "decimals": 9,
   "extensions": ""
  },
@@ -743,7 +743,7 @@
   "program": "SPL Token",
   "mintAuthority": null,
   "freezeAuthority": null,
-  "supply": "6861485642608859",
+  "supply": "6861485378121951",
   "decimals": 6,
   "extensions": ""
  },
@@ -777,7 +777,7 @@
   "program": "SPL Token",
   "mintAuthority": null,
   "freezeAuthority": null,
-  "supply": "9999956524955214",
+  "supply": "9999954253996915",
   "decimals": 6,
   "extensions": ""
  },
@@ -794,7 +794,7 @@
   "program": "SPL Token",
   "mintAuthority": "7671j7qpSf9X5KbQDraXReGK8Dxg5xGjr9n913BWhqru",
   "freezeAuthority": "7671j7qpSf9X5KbQDraXReGK8Dxg5xGjr9n913BWhqru",
-  "supply": "999998111293779539",
+  "supply": "999998058975579769",
   "decimals": 9,
   "extensions": ""
  },
@@ -811,7 +811,7 @@
   "program": "SPL Token",
   "mintAuthority": "BCk1GxBKRdoPX3hGXfKxbe6cLENAikuMts9eLxsM7A9S",
   "freezeAuthority": "GoFoFfEDgALWRTw5dSY3VZQSwbFpvBEhDv1sFAWzYpbf",
-  "supply": "41260870196420",
+  "supply": "46450357876760",
   "decimals": 9,
   "extensions": ""
  },
@@ -828,7 +828,7 @@
   "program": "SPL Token",
   "mintAuthority": "11111111111111111111111111111111",
   "freezeAuthority": "11111111111111111111111111111111",
-  "supply": "999996809460457647",
+  "supply": "999995529580669712",
   "decimals": 9,
   "extensions": ""
  },
@@ -845,7 +845,7 @@
   "program": "SPL Token",
   "mintAuthority": null,
   "freezeAuthority": null,
-  "supply": "999989810681258",
+  "supply": "999989729171605",
   "decimals": 6,
   "extensions": ""
  },
@@ -862,7 +862,7 @@
   "program": "SPL Token",
   "mintAuthority": null,
   "freezeAuthority": null,
-  "supply": "997722990190276",
+  "supply": "997722830920007",
   "decimals": 6,
   "extensions": ""
  },
@@ -879,7 +879,7 @@
   "program": "SPL Token",
   "mintAuthority": "BfzJzFUeE54zv6Q2QdAZR4yx7UXuYRsfkeeirrRcxDvk",
   "freezeAuthority": null,
-  "supply": "22684684664594",
+  "supply": "22684684628745",
   "decimals": 6,
   "extensions": ""
  },
@@ -896,7 +896,7 @@
   "program": "SPL Token",
   "mintAuthority": null,
   "freezeAuthority": null,
-  "supply": "8888541043542886",
+  "supply": "8888537079364471",
   "decimals": 5,
   "extensions": ""
  },
@@ -913,7 +913,7 @@
   "program": "SPL Token",
   "mintAuthority": null,
   "freezeAuthority": null,
-  "supply": "989936198255207",
+  "supply": "989936168770407",
   "decimals": 6,
   "extensions": ""
  },
@@ -930,7 +930,7 @@
   "program": "SPL Token",
   "mintAuthority": "BHkk3RTd4Ue6JnqXpa9QHTXbn575ycR8hxVmYx4E254k",
   "freezeAuthority": null,
-  "supply": "999981283363612",
+  "supply": "999981273512590",
   "decimals": 6,
   "extensions": ""
  },
@@ -947,7 +947,7 @@
   "program": "SPL Token",
   "mintAuthority": "GwH3Hiv5mACLX3ufTw1pFsrhSPon5tdw252DBs4Rx4PV",
   "freezeAuthority": null,
-  "supply": "74999496806395",
+  "supply": "74999495522043",
   "decimals": 6,
   "extensions": ""
  },
@@ -964,7 +964,7 @@
   "program": "SPL Token",
   "mintAuthority": "Efvf2QfcPAJc8XCd1MV1MN1JLNDZRKj2ZbJ3xg6pAf7",
   "freezeAuthority": "Efvf2QfcPAJc8XCd1MV1MN1JLNDZRKj2ZbJ3xg6pAf7",
-  "supply": "35012740297146486",
+  "supply": "37844118527975594",
   "decimals": 10,
   "extensions": ""
  },
@@ -981,7 +981,7 @@
   "program": "Token-2022",
   "mintAuthority": "vrmi2ELTKnUYZnNMiv6nkZv5SKptA2uu9nFSYrehgj1",
   "freezeAuthority": "2apBGMsS6ti9RyF5TwQTDswXBWskiJP2LD4cUEDqYJjk",
-  "supply": "4367414834",
+  "supply": "4923865884",
   "decimals": 6,
   "extensions": "confidentialTransferFeeConfig|confidentialTransferMint|metadataPointer|mintCloseAuthority|permanentDelegate|tokenMetadata|transferFeeConfig|transferHook",
   "ext.mintCloseAuthority": "2apBGMsS6ti9RyF5TwQTDswXBWskiJP2LD4cUEDqYJjk",
@@ -1004,7 +1004,7 @@
   "program": "SPL Token",
   "mintAuthority": "Hd6dAx5G2SJ1cxyXJvvaXdfCgn9mYLfvAcPYk9xXy2Gt",
   "freezeAuthority": null,
-  "supply": "39134201849857809",
+  "supply": "38427573722523292",
   "decimals": 9,
   "extensions": ""
  },
@@ -1021,7 +1021,7 @@
   "program": "SPL Token",
   "mintAuthority": null,
   "freezeAuthority": null,
-  "supply": "76722776598719167",
+  "supply": "76722767869703520",
   "decimals": 6,
   "extensions": ""
  },
@@ -1038,7 +1038,7 @@
   "program": "SPL Token",
   "mintAuthority": "BCD75RNBHrJJpW4dXVagL5mPjzRLnVZq4YirJdjEYMV7",
   "freezeAuthority": null,
-  "supply": "13513091849777",
+  "supply": "13841035510227",
   "decimals": 6,
   "extensions": ""
  },
@@ -1055,7 +1055,7 @@
   "program": "SPL Token",
   "mintAuthority": "11111111111111111111111111111111",
   "freezeAuthority": null,
-  "supply": "555532773240156068",
+  "supply": "555531737187837181",
   "decimals": 9,
   "extensions": ""
  },
@@ -1072,7 +1072,7 @@
   "program": "SPL Token",
   "mintAuthority": null,
   "freezeAuthority": null,
-  "supply": "979930994250094500",
+  "supply": "979930452440378021",
   "decimals": 9,
   "extensions": ""
  },
@@ -1089,7 +1089,7 @@
   "program": "Token-2022",
   "mintAuthority": null,
   "freezeAuthority": null,
-  "supply": "99999998582518096",
+  "supply": "99999998519789009",
   "decimals": 8,
   "extensions": "metadataPointer|tokenMetadata"
  },
@@ -1106,7 +1106,7 @@
   "program": "Token-2022",
   "mintAuthority": null,
   "freezeAuthority": null,
-  "supply": "821414655428317044",
+  "supply": "818474851868229862",
   "decimals": 6,
   "extensions": "metadataPointer|tokenMetadata|transferHook",
   "ext.transferHook.authority": "DMdBa812dBW1CHVhmTyUyVcrBnSbZbfoFC7U14k4riH1",
@@ -1125,7 +1125,7 @@
   "program": "SPL Token",
   "mintAuthority": "5SzrLr36oiHijsGkPi9YsnirbryJBhd8Sz1ehFkJSpK3",
   "freezeAuthority": null,
-  "supply": "99983012558200872",
+  "supply": "99983012558200871",
   "decimals": 6,
   "extensions": ""
  },
@@ -1142,7 +1142,7 @@
   "program": "SPL Token",
   "mintAuthority": null,
   "freezeAuthority": null,
-  "supply": "9999958665315257",
+  "supply": "9999957739362298",
   "decimals": 6,
   "extensions": ""
  },
@@ -1159,7 +1159,7 @@
   "program": "Token-2022",
   "mintAuthority": "DRXA1H9SjZPyPCEeuAWpfwk8GqVW6dZsKFAtdfpFwApX",
   "freezeAuthority": "2apBGMsS6ti9RyF5TwQTDswXBWskiJP2LD4cUEDqYJjk",
-  "supply": "722304575318117",
+  "supply": "757906813431654",
   "decimals": 6,
   "extensions": "confidentialTransferFeeConfig|confidentialTransferMint|metadataPointer|mintCloseAuthority|permanentDelegate|tokenMetadata|transferFeeConfig|transferHook",
   "ext.mintCloseAuthority": "2apBGMsS6ti9RyF5TwQTDswXBWskiJP2LD4cUEDqYJjk",
@@ -1182,7 +1182,7 @@
   "program": "SPL Token",
   "mintAuthority": null,
   "freezeAuthority": null,
-  "supply": "554997301833483",
+  "supply": "554997252111346",
   "decimals": 6,
   "extensions": ""
  },
@@ -1199,7 +1199,7 @@
   "program": "SPL Token",
   "mintAuthority": "CFyeujXVymxgP2YR9kLbPsaCv2rKrtXMWtJ3EbAN2pdc",
   "freezeAuthority": "3LNxAhNnQpbCPcvgiamZhUbBugZTzxbjhcMwJ5jE65r5",
-  "supply": "48719202842427630",
+  "supply": "48749525389269305",
   "decimals": 8,
   "extensions": ""
  },
@@ -1216,7 +1216,7 @@
   "program": "SPL Token",
   "mintAuthority": "EZvJTg31xML6hWatc1r4kAmkEJp71fA7eVRUWaYFc93a",
   "freezeAuthority": "82jpnJi1vZb82YbikAbpXuxr2VjS7ZfrTvuuYFqcue6V",
-  "supply": "5559297376630219",
+  "supply": "5796453791505071",
   "decimals": 9,
   "extensions": ""
  },
@@ -1233,7 +1233,7 @@
   "program": "SPL Token",
   "mintAuthority": null,
   "freezeAuthority": null,
-  "supply": "949511289456083583",
+  "supply": "949511269456083583",
   "decimals": 9,
   "extensions": ""
  },
@@ -1250,7 +1250,7 @@
   "program": "SPL Token",
   "mintAuthority": null,
   "freezeAuthority": null,
-  "supply": "729960951743893992",
+  "supply": "729960736808867072",
   "decimals": 9,
   "extensions": ""
  },
@@ -1267,7 +1267,7 @@
   "program": "SPL Token",
   "mintAuthority": "3t9Fga3wrEUymQAqk7Dsv1ki5pNhRKCbyktNbPLJebpn",
   "freezeAuthority": null,
-  "supply": "4877319387777",
+  "supply": "5364554480793",
   "decimals": 8,
   "extensions": ""
  },
@@ -1284,7 +1284,7 @@
   "program": "SPL Token",
   "mintAuthority": "FMNn5sorEBbEoGQGrh7y3xSbYGt116F12FpL2VTsohiw",
   "freezeAuthority": null,
-  "supply": "10739065827285889",
+  "supply": "10768009172574116",
   "decimals": 6,
   "extensions": ""
  },
@@ -1301,7 +1301,7 @@
   "program": "SPL Token",
   "mintAuthority": null,
   "freezeAuthority": null,
-  "supply": "999999490780972",
+  "supply": "999998935460903",
   "decimals": 6,
   "extensions": ""
  },
@@ -1318,7 +1318,7 @@
   "program": "SPL Token",
   "mintAuthority": null,
   "freezeAuthority": null,
-  "supply": "2399995873596048107",
+  "supply": "2399995843664040587",
   "decimals": 9,
   "extensions": ""
  },
@@ -1335,7 +1335,7 @@
   "program": "SPL Token",
   "mintAuthority": "HizhG4ReokRRjtGe16yD5J5nVbZiZ3BZG5X3HnVxCdXN",
   "freezeAuthority": null,
-  "supply": "317319816398299584",
+  "supply": "317296238196319962",
   "decimals": 9,
   "extensions": ""
  },
@@ -1352,7 +1352,7 @@
   "program": "SPL Token",
   "mintAuthority": "BCD75RNBHrJJpW4dXVagL5mPjzRLnVZq4YirJdjEYMV7",
   "freezeAuthority": null,
-  "supply": "7777550136262647",
+  "supply": "7789913492626043",
   "decimals": 8,
   "extensions": ""
  },
@@ -1369,7 +1369,7 @@
   "program": "SPL Token",
   "mintAuthority": "FvULawNPGBbuwYus74ECaQoV1oH9Tk6XPN7VPN51NYds",
   "freezeAuthority": null,
-  "supply": "32074668162106655",
+  "supply": "38309644416763478",
   "decimals": 9,
   "extensions": ""
  },
@@ -1386,7 +1386,7 @@
   "program": "SPL Token",
   "mintAuthority": "BCD75RNBHrJJpW4dXVagL5mPjzRLnVZq4YirJdjEYMV7",
   "freezeAuthority": null,
-  "supply": "4367980239275",
+  "supply": "4605792837615",
   "decimals": 8,
   "extensions": ""
  },
@@ -1403,7 +1403,7 @@
   "program": "SPL Token",
   "mintAuthority": "BCD75RNBHrJJpW4dXVagL5mPjzRLnVZq4YirJdjEYMV7",
   "freezeAuthority": null,
-  "supply": "10068577296869",
+  "supply": "10068406245627",
   "decimals": 8,
   "extensions": ""
  },
@@ -1420,7 +1420,7 @@
   "program": "SPL Token",
   "mintAuthority": null,
   "freezeAuthority": null,
-  "supply": "999998777978272",
+  "supply": "999998708973831",
   "decimals": 6,
   "extensions": ""
  },
@@ -1437,7 +1437,7 @@
   "program": "SPL Token",
   "mintAuthority": "BCD75RNBHrJJpW4dXVagL5mPjzRLnVZq4YirJdjEYMV7",
   "freezeAuthority": null,
-  "supply": "15191734959622841",
+  "supply": "15236996284798159",
   "decimals": 8,
   "extensions": ""
  },
@@ -1454,7 +1454,7 @@
   "program": "SPL Token",
   "mintAuthority": "BQh68x9D7TDqgJUXiJX1BsD1eR7kkV978owqwBEftpwK",
   "freezeAuthority": "84ssq8Ud2WRzxVCuEmPa9xLPBUt4odmB8wuE8svZkh71",
-  "supply": "890236547952738",
+  "supply": "571896425726934",
   "decimals": 6,
   "extensions": ""
  },
@@ -1471,7 +1471,7 @@
   "program": "SPL Token",
   "mintAuthority": "BJE5MMbqXjVwjAF7oxwPYXnTXDyspzZyt4vwenNw5ruG",
   "freezeAuthority": "7dGbd2QZcCKcTndnHcTL8q7SMVXAkp688NTQYwrRCrar",
-  "supply": "8301934846407209",
+  "supply": "8189241576812845",
   "decimals": 6,
   "extensions": ""
  },
@@ -1488,7 +1488,7 @@
   "program": "SPL Token",
   "mintAuthority": "4x3oQtX4MhjTKGBeXDZbtTSLZ9cUWo5waN2UChAuthtS",
   "freezeAuthority": null,
-  "supply": "253163871947540283",
+  "supply": "268871770565146761",
   "decimals": 9,
   "extensions": ""
  },
@@ -1505,7 +1505,7 @@
   "program": "Token-2022",
   "mintAuthority": "8kC6WyMQvcKynL3oXxJdH1aH6sEpuL4KQHX2tY8nDkwy",
   "freezeAuthority": "2apBGMsS6ti9RyF5TwQTDswXBWskiJP2LD4cUEDqYJjk",
-  "supply": "444266297423752",
+  "supply": "362629003989809",
   "decimals": 6,
   "extensions": "confidentialTransferFeeConfig|confidentialTransferMint|metadataPointer|mintCloseAuthority|permanentDelegate|tokenMetadata|transferFeeConfig|transferHook",
   "ext.mintCloseAuthority": "2apBGMsS6ti9RyF5TwQTDswXBWskiJP2LD4cUEDqYJjk",
@@ -1528,7 +1528,7 @@
   "program": "SPL Token",
   "mintAuthority": "BEvTHkTyXooyaJzP8egDUC7WQK8cyRrq5WvERZNWhuah",
   "freezeAuthority": "AYPtjx4Hc8us1ikULUedkmZ3wtiD6tmL7gK3qe4V3oHt",
-  "supply": "4182900612307",
+  "supply": "3911844780075",
   "decimals": 6,
   "extensions": ""
  },
@@ -1545,7 +1545,7 @@
   "program": "SPL Token",
   "mintAuthority": "Q6XprfkF8RQQKoQVG33xT88H7wi8Uk1B1CC7YAs69Gi",
   "freezeAuthority": "Q6XprfkF8RQQKoQVG33xT88H7wi8Uk1B1CC7YAs69Gi",
-  "supply": "3839903016646799",
+  "supply": "3839902949153440",
   "decimals": 6,
   "extensions": ""
  },
@@ -1562,7 +1562,7 @@
   "program": "SPL Token",
   "mintAuthority": null,
   "freezeAuthority": null,
-  "supply": "999077682514800",
+  "supply": "999076790710753",
   "decimals": 6,
   "extensions": ""
  },
@@ -1579,7 +1579,7 @@
   "program": "SPL Token",
   "mintAuthority": "73M3HYPrymxxahrpDWoi3PTVkyyihn8PaDsdU7gHR78m",
   "freezeAuthority": "CseLuNiqshU7H76PYQTNdtxeztUx6iZUZmWXa2DvAJfF",
-  "supply": "31612768413296477",
+  "supply": "31719535076105476",
   "decimals": 9,
   "extensions": ""
  },
@@ -1596,7 +1596,7 @@
   "program": "SPL Token",
   "mintAuthority": null,
   "freezeAuthority": null,
-  "supply": "9999956943272408",
+  "supply": "9999956774606291",
   "decimals": 6,
   "extensions": ""
  },
@@ -1613,7 +1613,7 @@
   "program": "SPL Token",
   "mintAuthority": "Ssq3uBqU9zNAJYyxpajjPg2D9eoCdL1uKecSMpbjqNK",
   "freezeAuthority": null,
-  "supply": "13919370797738469",
+  "supply": "13905361530988545",
   "decimals": 9,
   "extensions": ""
  },
@@ -1630,7 +1630,7 @@
   "program": "SPL Token",
   "mintAuthority": null,
   "freezeAuthority": null,
-  "supply": "999999695382685",
+  "supply": "999999695211706",
   "decimals": 6,
   "extensions": ""
  },
@@ -1647,7 +1647,7 @@
   "program": "SPL Token",
   "mintAuthority": null,
   "freezeAuthority": null,
-  "supply": "998836492517368",
+  "supply": "998836245257856",
   "decimals": 6,
   "extensions": ""
  },
@@ -1664,7 +1664,7 @@
   "program": "SPL Token",
   "mintAuthority": "9K2KxrYBDQSUTWqPfg2rv4U9ewVbGkbLP4DoSNVXiw6X",
   "freezeAuthority": "2LoNg8b8wYneseTQ4FYEVQxSJWp12tsLE799oUdYPDHB",
-  "supply": "784270397823719",
+  "supply": "774144857968810",
   "decimals": 6,
   "extensions": ""
  },
@@ -1681,7 +1681,7 @@
   "program": "SPL Token",
   "mintAuthority": "7GjWQNVEKAekGX5fwJcJaGbBXr49sFdfZ6DMZbg88PUW",
   "freezeAuthority": "7GjWQNVEKAekGX5fwJcJaGbBXr49sFdfZ6DMZbg88PUW",
-  "supply": "2554287185538246",
+  "supply": "2554265935768967",
   "decimals": 9,
   "extensions": ""
  },
@@ -1698,7 +1698,7 @@
   "program": "SPL Token",
   "mintAuthority": "H9UdnuUqDJ5RV2GguybxsQb7CBQN7kQGBpKxk2dzQzx3",
   "freezeAuthority": null,
-  "supply": "18468489833162673",
+  "supply": "19096417224967957",
   "decimals": 9,
   "extensions": ""
  }

@@ -1,0 +1,1901 @@
+{
+ "checked_at": "2026-12-07T23:32:43+09:00",
+ "basis": "2026-12-07T09:07:44+09:00",
+ "n": 225,
+ "fail": 0,
+ "checks": [
+  {
+   "check": "민트 수",
+   "got": 99,
+   "want": 99,
+   "ok": true,
+   "source": "mints.json"
+  },
+  {
+   "check": "권한 주소 수(재스캔 전과 같은 69개)",
+   "got": 69,
+   "want": 69,
+   "ok": true,
+   "source": "authorities.json"
+  },
+  {
+   "check": "권한 주소 집합이 재스캔 전과 같음",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "authorities.json / 보관_스냅샷_20261207_0904"
+  },
+  {
+   "check": "기본 체인 솔라나",
+   "got": 45,
+   "want": 45,
+   "ok": true,
+   "source": "mints.json native_solana"
+  },
+  {
+   "check": "45개 중 발행 권한 살아 있음",
+   "got": 12,
+   "want": 12,
+   "ok": true,
+   "source": "mints.json"
+  },
+  {
+   "check": "45개 중 동결 권한 살아 있음",
+   "got": [
+    "LAYER",
+    "USDG"
+   ],
+   "want": [
+    "LAYER",
+    "USDG"
+   ],
+   "ok": true,
+   "source": "mints.json"
+  },
+  {
+   "check": "99개 중 살아 있는 권한이 있는 토큰",
+   "got": 67,
+   "want": 67,
+   "ok": true,
+   "source": "mints.json (발행·동결·확장 권한, 폐기 주소 제외)"
+  },
+  {
+   "check": "재스캔 전 45개 발행 살아 있음(같음)",
+   "got": 12,
+   "want": 12,
+   "ok": true,
+   "source": "보관_스냅샷 mints.json"
+  },
+  {
+   "check": "재스캔 전 45개 동결 살아 있음(같음)",
+   "got": 2,
+   "want": 2,
+   "ok": true,
+   "source": "보관_스냅샷 mints.json"
+  },
+  {
+   "check": "영구 위임 = 동결 주소",
+   "got": [
+    "PAXG",
+    "PYUSD",
+    "USDG"
+   ],
+   "want": [
+    "PAXG",
+    "PYUSD",
+    "USDG"
+   ],
+   "ok": true,
+   "source": "mints.json ext.permanentDelegate"
+  },
+  {
+   "check": "대시보드 표 행 수",
+   "got": 99,
+   "want": 99,
+   "ok": true,
+   "source": "대시보드/index.html"
+  },
+  {
+   "check": "대시보드 살아 있는 권한 행",
+   "got": 67,
+   "want": 67,
+   "ok": true,
+   "source": "대시보드 data-live"
+  },
+  {
+   "check": "대시보드 미확인",
+   "got": 25,
+   "want": 25,
+   "ok": true,
+   "source": "대시보드 최소 서명 칸"
+  },
+  {
+   "check": "대시보드 최소 서명 1명",
+   "got": 11,
+   "want": 11,
+   "ok": true,
+   "source": "대시보드 최소 서명 칸"
+  },
+  {
+   "check": "기본 체인 솔라나 중 키 하나로 바로 실행(경로 표시 없는 1명)",
+   "got": [
+    "USDG"
+   ],
+   "want": [
+    "USDG"
+   ],
+   "ok": true,
+   "source": "대시보드"
+  },
+  {
+   "check": "대시보드 숫자 상자",
+   "got": [
+    12,
+    2,
+    1,
+    1
+   ],
+   "want": [
+    12,
+    2,
+    1,
+    1
+   ],
+   "ok": true,
+   "source": "대시보드 숫자 상자"
+  },
+  {
+   "check": "숫자 상자 3·4 토큰",
+   "got": [
+    "USDG",
+    "BMT"
+   ],
+   "want": [
+    "USDG",
+    "BMT"
+   ],
+   "ok": true,
+   "source": "대시보드"
+  },
+  {
+   "check": "재스캔 전 최소 서명 1명",
+   "got": 13,
+   "want": 13,
+   "ok": true,
+   "source": "rows_old.json"
+  },
+  {
+   "check": "재스캔 뒤 최소 서명 1명(대시보드와 같은 토큰)",
+   "got": [
+    "ATH",
+    "BMT",
+    "C98",
+    "CAKE",
+    "CARV",
+    "GEOD",
+    "PAXG",
+    "PYBOBO",
+    "PYUSD",
+    "USD1",
+    "USDG"
+   ],
+   "want": [
+    "ATH",
+    "BMT",
+    "C98",
+    "CAKE",
+    "CARV",
+    "GEOD",
+    "PAXG",
+    "PYBOBO",
+    "PYUSD",
+    "USD1",
+    "USDG"
+   ],
+   "ok": true,
+   "source": "rows_new.json / 대시보드"
+  },
+  {
+   "check": "1명에서 빠진 토큰",
+   "got": [
+    "PEAQ",
+    "WOO"
+   ],
+   "want": [
+    "PEAQ",
+    "WOO"
+   ],
+   "ok": true,
+   "source": "rows_old/new"
+  },
+  {
+   "check": "재스캔 전 미확인",
+   "got": 26,
+   "want": 26,
+   "ok": true,
+   "source": "rows_old.json"
+  },
+  {
+   "check": "재스캔 전 살아 있는 권한",
+   "got": 67,
+   "want": 67,
+   "ok": true,
+   "source": "rows_old.json"
+  },
+  {
+   "check": "squads.json Squads 확인",
+   "got": 10,
+   "want": 10,
+   "ok": true,
+   "source": "squads.json"
+  },
+  {
+   "check": "재스캔 전 squads.json Squads 확인",
+   "got": 9,
+   "want": 9,
+   "ok": true,
+   "source": "보관_스냅샷 squads.json"
+  },
+  {
+   "check": "감시 상태 시각",
+   "got": "2026-12-07T09:07",
+   "want": "2026-12-07T09:07",
+   "ok": true,
+   "source": "monitor_state.json"
+  },
+  {
+   "check": "감시 Squads",
+   "got": 27,
+   "want": 27,
+   "ok": true,
+   "source": "monitor_state squads"
+  },
+  {
+   "check": "감시 민트",
+   "got": 99,
+   "want": 99,
+   "ok": true,
+   "source": "monitor_state mints"
+  },
+  {
+   "check": "토큰 내장 멀티시그",
+   "got": 15,
+   "want": 15,
+   "ok": true,
+   "source": "monitor_state token_multisigs"
+  },
+  {
+   "check": "권한을 쥔 프로그램",
+   "got": 39,
+   "want": 39,
+   "ok": true,
+   "source": "monitor_state programs"
+  },
+  {
+   "check": "서버 기록 마지막 구독 시작 줄 있음",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "monitor_loop_server_20261207_0924.log"
+  },
+  {
+   "check": "구독 계정 수(서버 기록 줄의 합계)",
+   "got": 180,
+   "want": 180,
+   "ok": true,
+   "source": "실시간 구독 시작: Squads 27개, 민트 99개, 토큰 내장 멀티시그 15개, 프로그램 데이터 39개(계정 읽기 confirmed)"
+  },
+  {
+   "check": "구독 줄 숫자 = 감시 상태 키 수",
+   "got": [
+    27,
+    99,
+    15,
+    39
+   ],
+   "want": [
+    27,
+    99,
+    15,
+    39
+   ],
+   "ok": true,
+   "source": "서버 기록 / monitor_state"
+  },
+  {
+   "check": "구독 = 민트+내장 멀티시그+Squads+프로그램 데이터",
+   "got": 180,
+   "want": 180,
+   "ok": true,
+   "source": "monitor_state 키 수"
+  },
+  {
+   "check": "타임락 없음",
+   "got": 24,
+   "want": 24,
+   "ok": true,
+   "source": "monitor_state squads time_lock_sec"
+  },
+  {
+   "check": "타임락 24시간",
+   "got": 2,
+   "want": 2,
+   "ok": true,
+   "source": "monitor_state"
+  },
+  {
+   "check": "타임락 12시간",
+   "got": 1,
+   "want": 1,
+   "ok": true,
+   "source": "monitor_state"
+  },
+  {
+   "check": "1명 승인 Squads 수",
+   "got": 1,
+   "want": 1,
+   "ok": true,
+   "source": "monitor_state"
+  },
+  {
+   "check": "1명 승인 Squads가 1/1",
+   "got": [
+    [
+     1,
+     1
+    ]
+   ],
+   "want": [
+    [
+     1,
+     1
+    ]
+   ],
+   "ok": true,
+   "source": "monitor_state"
+  },
+  {
+   "check": "PEAQ Squads 2/4",
+   "got": [
+    [
+     2,
+     4
+    ]
+   ],
+   "want": [
+    [
+     2,
+     4
+    ]
+   ],
+   "ok": true,
+   "source": "monitor_state"
+  },
+  {
+   "check": "높음·중간 제안 행 수",
+   "got": 42,
+   "want": 42,
+   "ok": true,
+   "source": "exec_check rows"
+  },
+  {
+   "check": "요약 pending_mid_up",
+   "got": 42,
+   "want": 42,
+   "ok": true,
+   "source": "exec_check"
+  },
+  {
+   "check": "높음/중간",
+   "got": [
+    13,
+    29
+   ],
+   "want": [
+    13,
+    29
+   ],
+   "ok": true,
+   "source": "exec_check rows"
+  },
+  {
+   "check": "종류 vault/config/batch",
+   "got": [
+    20,
+    8,
+    14
+   ],
+   "want": [
+    20,
+    8,
+    14
+   ],
+   "ok": true,
+   "source": "exec_check rows"
+  },
+  {
+   "check": "금고·배치",
+   "got": 34,
+   "want": 34,
+   "ok": true,
+   "source": "exec_check rows"
+  },
+  {
+   "check": "모의 실행 성공/실패/못 함",
+   "got": [
+    5,
+    28,
+    1
+   ],
+   "want": [
+    5,
+    28,
+    1
+   ],
+   "ok": true,
+   "source": "exec_check rows sim"
+  },
+  {
+   "check": "무효지만 승인 완료(실행 가능)",
+   "got": 14,
+   "want": 14,
+   "ok": true,
+   "source": "exec_check rows stale"
+  },
+  {
+   "check": "무효 14건 모두 모의 실행 실패",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "exec_check rows"
+  },
+  {
+   "check": "구성 변경 실행 검사 통과",
+   "got": 8,
+   "want": 8,
+   "ok": true,
+   "source": "exec_check rows check"
+  },
+  {
+   "check": "다른 제안을 무효로 만드는 구성 변경",
+   "got": 7,
+   "want": 7,
+   "ok": true,
+   "source": "exec_check rows"
+  },
+  {
+   "check": "읽은 거래 번호 합",
+   "got": 2235,
+   "want": 2235,
+   "ok": true,
+   "source": "exec_check / monitor_state proposals"
+  },
+  {
+   "check": "거래 번호 합 2,235",
+   "got": 2235,
+   "want": 2235,
+   "ok": true,
+   "source": "exec_check"
+  },
+  {
+   "check": "진행 중 / 무효",
+   "got": [
+    93,
+    148
+   ],
+   "want": [
+    93,
+    148
+   ],
+   "ok": true,
+   "source": "exec_check"
+  },
+  {
+   "check": "감시 상태 제안 멀티시그 수",
+   "got": 27,
+   "want": 27,
+   "ok": true,
+   "source": "monitor_state proposals"
+  },
+  {
+   "check": "12-01 45건 → 12-07 42건: 새로 생긴 것",
+   "got": [],
+   "want": [],
+   "ok": true,
+   "source": "exec_check 12-01/12-07"
+  },
+  {
+   "check": "빠진 3건(같은 멀티시그, 번호 3·4·5)",
+   "got": [
+    1,
+    [
+     3,
+     4,
+     5
+    ]
+   ],
+   "want": [
+    1,
+    [
+     3,
+     4,
+     5
+    ]
+   ],
+   "ok": true,
+   "source": "exec_check 12-01/12-07"
+  },
+  {
+   "check": "미리보기 계산 제안",
+   "got": 12,
+   "want": 12,
+   "ok": true,
+   "source": "impact_check live_preview"
+  },
+  {
+   "check": "HOME 미리보기 제안 수",
+   "got": 1,
+   "want": 1,
+   "ok": true,
+   "source": "impact_check"
+  },
+  {
+   "check": "HOME 제안 승인 / 기준",
+   "got": [
+    4,
+    5
+   ],
+   "want": [
+    4,
+    5
+   ],
+   "ok": true,
+   "source": "impact_check / monitor_state"
+  },
+  {
+   "check": "HOME 제안 투표 시작일(status_ts)",
+   "got": "2026-03-10",
+   "want": "2026-03-10",
+   "ok": true,
+   "source": "monitor_state proposals"
+  },
+  {
+   "check": "HOME 미리보기 5명 → 4명",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "impact_check"
+  },
+  {
+   "check": "SOON 관리자·위임자 변경 제안 수",
+   "got": 3,
+   "want": 3,
+   "ok": true,
+   "source": "exec_check rows"
+  },
+  {
+   "check": "SOON 위임자 제안 승인0·거부1",
+   "got": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "want": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "ok": true,
+   "source": "exec_check rows"
+  },
+  {
+   "check": "거래 수",
+   "got": 49,
+   "want": 49,
+   "ok": true,
+   "source": "check.json rows"
+  },
+  {
+   "check": "실패 거래",
+   "got": 0,
+   "want": 0,
+   "ok": true,
+   "source": "check.json rows"
+  },
+  {
+   "check": "읽은 멀티시그",
+   "got": 25,
+   "want": 25,
+   "ok": true,
+   "source": "check.json"
+  },
+  {
+   "check": "per_multisig 수",
+   "got": 25,
+   "want": 25,
+   "ok": true,
+   "source": "check.json per_multisig"
+  },
+  {
+   "check": "실시간으로 받음",
+   "got": 44,
+   "want": 44,
+   "ok": true,
+   "source": "check.json rows"
+  },
+  {
+   "check": "중앙값(초, 소수 첫째)",
+   "got": 1.5,
+   "want": 1.5,
+   "ok": true,
+   "source": "check.json note_delay"
+  },
+  {
+   "check": "2초 안",
+   "got": 35,
+   "want": 35,
+   "ok": true,
+   "source": "check.json"
+  },
+  {
+   "check": "5초 안",
+   "got": 43,
+   "want": 43,
+   "ok": true,
+   "source": "check.json"
+  },
+  {
+   "check": "가장 늦은 것(초)",
+   "got": 24.7,
+   "want": 24.7,
+   "ok": true,
+   "source": "check.json"
+  },
+  {
+   "check": "가장 늦은 것 시각·멀티시그",
+   "got": [
+    "12-03 22:52",
+    "BQsDWkL4"
+   ],
+   "want": [
+    "12-03 22:52",
+    "BQsDWkL4"
+   ],
+   "ok": true,
+   "source": "check.json"
+  },
+  {
+   "check": "놓친 5건 시각",
+   "got": [
+    "12-03 00:35:19",
+    "12-04 02:03:06",
+    "12-04 02:49:53",
+    "12-04 06:27:01",
+    "12-04 14:08:56"
+   ],
+   "want": [
+    "12-03 00:35:19",
+    "12-04 02:03:06",
+    "12-04 02:49:53",
+    "12-04 06:27:01",
+    "12-04 14:08:56"
+   ],
+   "ok": true,
+   "source": "check.json"
+  },
+  {
+   "check": "12-04 14:08:56 뒤 놓친 것",
+   "got": 0,
+   "want": 0,
+   "ok": true,
+   "source": "check.json"
+  },
+  {
+   "check": "감시 Squads 27 - 읽은 25 = 재스캔으로 더한 2",
+   "got": [
+    "4ZgdJx4K",
+    "G1pvPySr"
+   ],
+   "want": [
+    "4ZgdJx4K",
+    "G1pvPySr"
+   ],
+   "ok": true,
+   "source": "monitor_state / check.json"
+  },
+  {
+   "check": "journal 실시간 비교 줄",
+   "got": 1,
+   "want": 1,
+   "ok": true,
+   "source": "journal_zama"
+  },
+  {
+   "check": "ZAMA 승인·실행 거래 찾음",
+   "got": [
+    1,
+    1
+   ],
+   "want": [
+    1,
+    1
+   ],
+   "ok": true,
+   "source": "check.json rows (ZAMA 멀티시그)"
+  },
+  {
+   "check": "승인 블록 시각",
+   "got": "21:47:04",
+   "want": "21:47:04",
+   "ok": true,
+   "source": "check.json"
+  },
+  {
+   "check": "실행 블록 시각",
+   "got": "21:47:14",
+   "want": "21:47:14",
+   "ok": true,
+   "source": "check.json"
+  },
+  {
+   "check": "승인 블록 → 경보(초, 반올림)",
+   "got": 8,
+   "want": 8,
+   "ok": true,
+   "source": "journal / check.json"
+  },
+  {
+   "check": "경보 → 실행 블록(초, 반올림)",
+   "got": 2,
+   "want": 2,
+   "ok": true,
+   "source": "journal / check.json"
+  },
+  {
+   "check": "승인 → 실행(초)",
+   "got": 10,
+   "want": 10,
+   "ok": true,
+   "source": "check.json"
+  },
+  {
+   "check": "ZAMA Squads 지금 4/7, 타임락 0",
+   "got": [
+    4,
+    7,
+    0
+   ],
+   "want": [
+    4,
+    7,
+    0
+   ],
+   "ok": true,
+   "source": "monitor_state"
+  },
+  {
+   "check": "ORCA #102 승인 거래 놓침",
+   "got": [
+    false
+   ],
+   "want": [
+    false
+   ],
+   "ok": true,
+   "source": "check.json"
+  },
+  {
+   "check": "사건 마지막 시각이 기준 전",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "events.jsonl"
+  },
+  {
+   "check": "사건 첫 시각",
+   "got": "2026-11-20T16:41",
+   "want": "2026-11-20T16:41",
+   "ok": true,
+   "source": "events.jsonl"
+  },
+  {
+   "check": "치명·높음",
+   "got": 55,
+   "want": 55,
+   "ok": true,
+   "source": "events.jsonl"
+  },
+  {
+   "check": "그중 공급 증가",
+   "got": 46,
+   "want": 46,
+   "ok": true,
+   "source": "events.jsonl"
+  },
+  {
+   "check": "브릿지 토큰",
+   "got": 33,
+   "want": 33,
+   "ok": true,
+   "source": "bridge_mints.json"
+  },
+  {
+   "check": "브릿지 종류",
+   "got": {
+    "Wormhole NTT": 7,
+    "Wormhole 토큰 브릿지": 11,
+    "LayerZero OFT": 12,
+    "Chainlink CCIP": 3
+   },
+   "want": {
+    "LayerZero OFT": 12,
+    "Wormhole 토큰 브릿지": 11,
+    "Wormhole NTT": 7,
+    "Chainlink CCIP": 3
+   },
+   "ok": true,
+   "source": "bridge_mints.json"
+  },
+  {
+   "check": "지금 기준이면 중간(따로 판정)",
+   "got": 19,
+   "want": 19,
+   "ok": true,
+   "source": "events.jsonl + bridge_mints.json"
+  },
+  {
+   "check": "19건 모두 기준 변경(11-30 08:18) 전",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "events.jsonl"
+  },
+  {
+   "check": "11-20~11-30 08:18 치명·높음",
+   "got": 27,
+   "want": 27,
+   "ok": true,
+   "source": "events.jsonl"
+  },
+  {
+   "check": "그 창의 공급 증가",
+   "got": 25,
+   "want": 25,
+   "ok": true,
+   "source": "events.jsonl"
+  },
+  {
+   "check": "그 창의 보유자 변경 토큰",
+   "got": [
+    "PYUSD",
+    "USDG"
+   ],
+   "want": [
+    "PYUSD",
+    "USDG"
+   ],
+   "ok": true,
+   "source": "events.jsonl"
+  },
+  {
+   "check": "WOO 12-03 높음 기록",
+   "got": [
+    2,
+    "22:03"
+   ],
+   "want": [
+    2,
+    "22:03"
+   ],
+   "ok": true,
+   "source": "events.jsonl"
+  },
+  {
+   "check": "브릿지 설정",
+   "got": 32,
+   "want": 32,
+   "ok": true,
+   "source": "monitor_state prog_settings targets"
+  },
+  {
+   "check": "브릿지 설정 종류",
+   "got": {
+    "oft_store": 19,
+    "oft_config": 3,
+    "ntt_config": 7,
+    "ccip_state": 3
+   },
+   "want": {
+    "oft_store": 19,
+    "oft_config": 3,
+    "ntt_config": 7,
+    "ccip_state": 3
+   },
+   "ok": true,
+   "source": "monitor_state"
+  },
+  {
+   "check": "OFT 설정(oft_store+oft_config)",
+   "got": 22,
+   "want": 22,
+   "ok": true,
+   "source": "monitor_state"
+  },
+  {
+   "check": "상대 체인 주소 계정 / 소속 확인 / 체인까지",
+   "got": [
+    382,
+    114,
+    104
+   ],
+   "want": [
+    382,
+    114,
+    104
+   ],
+   "ok": true,
+   "source": "monitor_state peer_meta"
+  },
+  {
+   "check": "검증 경로 계정",
+   "got": 285,
+   "want": 285,
+   "ok": true,
+   "source": "monitor_state verify_meta"
+  },
+  {
+   "check": "11-30 조사 검증 경로 계정",
+   "got": 285,
+   "want": 285,
+   "ok": true,
+   "source": "program_settings_20261130.json"
+  },
+  {
+   "check": "받기 경로",
+   "got": 93,
+   "want": 93,
+   "ok": true,
+   "source": "verify_paths"
+  },
+  {
+   "check": "필요 검증자 2/3/4곳",
+   "got": {
+    "2": 45,
+    "3": 40,
+    "4": 8
+   },
+   "want": {
+    "2": 45,
+    "3": 40,
+    "4": 8
+   },
+   "ok": true,
+   "source": "verify_paths"
+  },
+  {
+   "check": "1곳뿐인 경로",
+   "got": 0,
+   "want": 0,
+   "ok": true,
+   "source": "verify_paths"
+  },
+  {
+   "check": "기본 검증 라이브러리 아닌 경로",
+   "got": 0,
+   "want": 0,
+   "ok": true,
+   "source": "verify_paths"
+  },
+  {
+   "check": "위임자가 개인 키 하나",
+   "got": [
+    "BMT",
+    "CAKE",
+    "CARV",
+    "PAXG",
+    "PYBOBO",
+    "PYUSD",
+    "USDG"
+   ],
+   "want": [
+    "BMT",
+    "CAKE",
+    "CARV",
+    "PAXG",
+    "PYBOBO",
+    "PYUSD",
+    "USDG"
+   ],
+   "ok": true,
+   "source": "verify_paths + on_curve"
+  },
+  {
+   "check": "위임자 키 하나인데 관리자는 키 아님",
+   "got": [
+    "CAKE",
+    "CARV",
+    "PYBOBO"
+   ],
+   "want": [
+    "CAKE",
+    "CARV",
+    "PYBOBO"
+   ],
+   "ok": true,
+   "source": "settings admin"
+  },
+  {
+   "check": "관리자가 개인 키 하나인 브릿지(12-07)",
+   "got": [
+    "BMT",
+    "GEOD",
+    "PAXG",
+    "PYUSD",
+    "USDG"
+   ],
+   "want": [
+    "BMT",
+    "GEOD",
+    "PAXG",
+    "PYUSD",
+    "USDG"
+   ],
+   "ok": true,
+   "source": "settings admin/owner"
+  },
+  {
+   "check": "11-30 위임자 키 하나(8개, WOO 포함)",
+   "got": [
+    "BMT",
+    "CAKE",
+    "CARV",
+    "PAXG",
+    "PYBOBO",
+    "PYUSD",
+    "USDG",
+    "WOO"
+   ],
+   "want": [
+    "BMT",
+    "CAKE",
+    "CARV",
+    "PAXG",
+    "PYBOBO",
+    "PYUSD",
+    "USDG",
+    "WOO"
+   ],
+   "ok": true,
+   "source": "program_settings_20261130.json"
+  },
+  {
+   "check": "실행 제안",
+   "got": 112,
+   "want": 112,
+   "ok": true,
+   "source": "squads_history rows"
+  },
+  {
+   "check": "5분 안 실행",
+   "got": 14,
+   "want": 14,
+   "ok": true,
+   "source": "squads_history"
+  },
+  {
+   "check": "1분 안",
+   "got": 10,
+   "want": 10,
+   "ok": true,
+   "source": "squads_history"
+  },
+  {
+   "check": "가장 짧은 것(초)",
+   "got": 12,
+   "want": 12,
+   "ok": true,
+   "source": "squads_history"
+  },
+  {
+   "check": "한 거래로 끝난 것",
+   "got": 0,
+   "want": 0,
+   "ok": true,
+   "source": "squads_history"
+  },
+  {
+   "check": "지난 기록 조사 대상 멀티시그(proposals_scan)",
+   "got": 25,
+   "want": 25,
+   "ok": true,
+   "source": "proposals_scan_20261130.json"
+  },
+  {
+   "check": "실행 제안이 있는 멀티시그",
+   "got": 21,
+   "want": 21,
+   "ok": true,
+   "source": "squads_history per_multisig"
+  },
+  {
+   "check": "민트 알림 수",
+   "got": 2275,
+   "want": 2275,
+   "ok": true,
+   "source": "rt_latency_20261201/analysis.json"
+  },
+  {
+   "check": "중앙값·99%",
+   "got": [
+    0.5,
+    1.3
+   ],
+   "want": [
+    0.5,
+    1.3
+   ],
+   "ok": true,
+   "source": "analysis.json"
+  },
+  {
+   "check": "문장: 12 / 45",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "장표"
+  },
+  {
+   "check": "문장: 2 / 45",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "장표"
+  },
+  {
+   "check": "문장: 67개 가운데 25개",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "장표"
+  },
+  {
+   "check": "문장: 최소 서명이 1명인 토큰은 11개",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "장표"
+  },
+  {
+   "check": "문장: 11월 30일에는 13개",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "장표"
+  },
+  {
+   "check": "문장: Squads 27개와 민트 99개 등 180개",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "장표"
+  },
+  {
+   "check": "문장: 감시 27개 중 24개는 타임락 없음",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "장표"
+  },
+  {
+   "check": "문장: 112건 중 14건",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "장표"
+  },
+  {
+   "check": "문장: 가장 짧은 것 12초",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "장표"
+  },
+  {
+   "check": "문장: 42건",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "장표"
+  },
+  {
+   "check": "문장: 14건이 들어 있습니다",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "장표"
+  },
+  {
+   "check": "문장: 12월 1일 45건에서 ZAMA 제안 3건",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "장표"
+  },
+  {
+   "check": "문장: 12건은 미리보기",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "장표"
+  },
+  {
+   "check": "문장: 금고·배치 34건 중 28건",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "장표"
+  },
+  {
+   "check": "문장: 승인 4/5",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "장표"
+  },
+  {
+   "check": "문장: 2026-03-10부터",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "장표"
+  },
+  {
+   "check": "문장: 약 8초 뒤",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "장표"
+  },
+  {
+   "check": "문장: 약 2초 뒤",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "장표"
+  },
+  {
+   "check": "문장: 4/6 → 4/7",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "장표"
+  },
+  {
+   "check": "문장: 다른 진행 중 제안 2건 무효",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "장표"
+  },
+  {
+   "check": "문장: 다른 진행 중 제안 4건 무효",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "장표"
+  },
+  {
+   "check": "문장: Squads 25개의 거래 49건 중 44건",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "장표"
+  },
+  {
+   "check": "문장: 중앙값 1.5초",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "장표"
+  },
+  {
+   "check": "문장: 43건은 5초 안",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "장표"
+  },
+  {
+   "check": "문장: 가장 늦은 것 25초",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "장표"
+  },
+  {
+   "check": "문장: 토큰 25개는 「미확인」",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "장표"
+  },
+  {
+   "check": "문장: 치명·높음 27건 가운데 19건",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "장표"
+  },
+  {
+   "check": "문장: 27건 가운데 25건이 공급 증가",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "장표"
+  },
+  {
+   "check": "문장: 권한 보유자 변경은 2건(USDG·PYUSD)",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "장표"
+  },
+  {
+   "check": "문장: 33개(Wormhole·LayerZero OFT·Chainlink CCIP)",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "장표"
+  },
+  {
+   "check": "문장: 받기 경로 93개",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "장표"
+  },
+  {
+   "check": "문장: 2곳 45개, 3곳 40개, 4곳 8개",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "장표"
+  },
+  {
+   "check": "문장: 1곳뿐인 경로 0개",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "장표"
+  },
+  {
+   "check": "문장: BMT, CAKE, CARV, PAXG, PYBOBO, PYUSD, USDG",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "장표"
+  },
+  {
+   "check": "문장: 7개",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "장표"
+  },
+  {
+   "check": "문장: WOO까지 8개",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "장표"
+  },
+  {
+   "check": "문장: 검증 경로 계정 285개",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "장표"
+  },
+  {
+   "check": "문장: 브릿지 설정 32개",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "장표"
+  },
+  {
+   "check": "문장: 토큰 33개",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "장표"
+  },
+  {
+   "check": "문장: 2,275건",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "장표"
+  },
+  {
+   "check": "문장: 중앙값 0.5초, 99%가 1.3초",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "장표"
+  },
+  {
+   "check": "문장: PAXG·PYUSD·USDG",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "장표"
+  },
+  {
+   "check": "문장: 27건 중 19건",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "장표"
+  },
+  {
+   "check": "문장: 67개 가운데 25개",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "소개"
+  },
+  {
+   "check": "문장: 180개 계정",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "소개"
+  },
+  {
+   "check": "문장: 중앙값 0.5초",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "소개"
+  },
+  {
+   "check": "문장: Squads 25개의 거래 49건 중 44건",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "소개"
+  },
+  {
+   "check": "문장: 중앙값 1.5초, 43건은 5초 안, 가장 늦은 것 25초",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "소개"
+  },
+  {
+   "check": "문장: 약 8초 뒤",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "소개"
+  },
+  {
+   "check": "문장: 약 2초 뒤",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "소개"
+  },
+  {
+   "check": "문장: 4/6 → 4/7, 다른 진행 중 제안 2건 무효",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "소개"
+  },
+  {
+   "check": "문장: 높음·중간 제안 42건",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "소개"
+  },
+  {
+   "check": "문장: 금고·배치 34건 중 28건",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "소개"
+  },
+  {
+   "check": "문장: PAXG·PYUSD·USDG",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "소개"
+  },
+  {
+   "check": "문장: 180개",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "README"
+  },
+  {
+   "check": "문장: 49건 중 44건",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "README"
+  },
+  {
+   "check": "문장: 중앙값 1.5초",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "README"
+  },
+  {
+   "check": "문장: 45개입니다",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "README"
+  },
+  {
+   "check": "문장: 12개, 동결 권한이 살아 있는 토큰은 2개",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "README"
+  },
+  {
+   "check": "문장: 1개(USDG)",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "README"
+  },
+  {
+   "check": "문장: 1개(BMT)",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "README"
+  },
+  {
+   "check": "문장: Squads 멀티시그 9개",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "README"
+  },
+  {
+   "check": "문장: 재스캔에서 10개",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "README"
+  },
+  {
+   "check": "문장: 토큰 33개(LayerZero OFT 12, Wormhole 토큰 브릿지 11, Wormhole NTT 7, Chainlink CCIP 3)",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "README"
+  },
+  {
+   "check": "문장: 27건 가운데 19건",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "README"
+  },
+  {
+   "check": "문장: 지난 실행 제안 112건",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "README"
+  },
+  {
+   "check": "문장: 14건(1분 안 10건, 가장 짧은 것 12초",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "README"
+  },
+  {
+   "check": "문장: 설정 32개(LayerZero OFT 22, Wormhole NTT 7, CCIP 풀 3)",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "README"
+  },
+  {
+   "check": "문장: 계정 382개(그중 감시 대상 설정 것으로 확인한 것 114개, 체인까지 주소를 다시 계산해 확인한 것 104개)",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "README"
+  },
+  {
+   "check": "문장: 12-07 기준 5개",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "README"
+  },
+  {
+   "check": "문장: 검증 경로 계정 285개",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "README"
+  },
+  {
+   "check": "문장: 2곳 45개·3곳 40개·4곳 8개",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "README"
+  },
+  {
+   "check": "문장: 12-07 기준 7개",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "README"
+  },
+  {
+   "check": "문장: 권한 주소 69개는 그대로",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "README"
+  },
+  {
+   "check": "문장: 26개에서 25개로",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "README"
+  },
+  {
+   "check": "문장: 13개에서 11개로",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "README"
+  },
+  {
+   "check": "문장: Squads 25개에서 27개",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "README"
+  },
+  {
+   "check": "문장: 37개에서 39개",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "README"
+  },
+  {
+   "check": "문장: 176개에서 180개",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "README"
+  },
+  {
+   "check": "문장: 거래 번호 2,235개",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "README"
+  },
+  {
+   "check": "문장: 진행 중 제안 93건",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "README"
+  },
+  {
+   "check": "문장: 148건은 뺌",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "README"
+  },
+  {
+   "check": "문장: 42건(높음 13·중간 29)",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "README"
+  },
+  {
+   "check": "문장: 14건 그대로",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "README"
+  },
+  {
+   "check": "문장: 성공 5건·실패 28건·빈 배치 1건",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "README"
+  },
+  {
+   "check": "문장: 구성 변경 8건",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "README"
+  },
+  {
+   "check": "문장: 그중 7건",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "README"
+  },
+  {
+   "check": "문장: 미리보기를 계산한 제안은 12건",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "README"
+  },
+  {
+   "check": "문장: 35건은 2초·43건은 5초 안",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "README"
+  },
+  {
+   "check": "문장: 24.7초(ORCA 발행 권한 Squads, 2026-12-03 22:52)",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "README"
+  },
+  {
+   "check": "문장: 12-03 00:35, 12-04 02:03·02:49·06:27·14:08",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "README"
+  },
+  {
+   "check": "문장: 민트 계정 알림 2,275건",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "README"
+  },
+  {
+   "check": "문장: Squads 27개, 민트 99개 등 180개",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "자막"
+  },
+  {
+   "check": "문장: Squads 25개의 거래 49건 중 44건",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "자막"
+  },
+  {
+   "check": "문장: 중앙값 1.5초",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "자막"
+  },
+  {
+   "check": "문장: 약 10초",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "자막"
+  },
+  {
+   "check": "문장: 약 2초 전",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "자막"
+  },
+  {
+   "check": "문장: 42건 중 12건",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "자막"
+  },
+  {
+   "check": "문장: 7개",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "자막"
+  },
+  {
+   "check": "문장: 55건 중 19건",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "자막"
+  },
+  {
+   "check": "문장: 112건",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "자막"
+  },
+  {
+   "check": "문장: 실행 전 제안(Squads) 42건",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "대시보드"
+  },
+  {
+   "check": "문장: 받기 경로 93개",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "대시보드"
+  },
+  {
+   "check": "문장: 2곳 45개·3곳 40개·4곳 8개",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "대시보드"
+  },
+  {
+   "check": "문장: 개인 키 하나인 토큰 7개",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "대시보드"
+  },
+  {
+   "check": "문장: 상대 체인 주소 계정 382개",
+   "got": true,
+   "want": true,
+   "ok": true,
+   "source": "대시보드"
+  }
+ ]
+}

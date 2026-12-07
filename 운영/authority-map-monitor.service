@@ -12,7 +12,8 @@ Type=simple
 User=authmap
 WorkingDirectory=/opt/authority-map
 Environment=LANG=C.UTF-8 PYTHONUTF8=1
-ExecStart=/bin/sh /opt/authority-map/운영/run_monitor.sh loop --no-alert --log data/monitor_loop.log
+# 메인넷 Squads 알림 지연을 재려고 실시간 알림 기록을 남긴다(2026-12-02, 서버). 민트 알림 포함 하루 수 MB 정도 쌓인다.
+ExecStart=/bin/sh /opt/authority-map/운영/run_monitor.sh loop --no-alert --log data/monitor_loop.log --rt-trace data/rt_latency_server/trace.jsonl
 # 프로세스가 죽으면 1분 뒤 다시 켠다. 주기 안의 RPC 오류는 monitor.py가 다음 주기에 다시 시도한다.
 Restart=always
 RestartSec=60
